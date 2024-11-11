@@ -1,0 +1,59 @@
+{
+	"storyName": "TRICKS N' TREATS",
+	"difficulties": "Basic",
+	"hideFreeplay": false,
+	"weekBackground": "PWEEK1",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "weekDDHF1",
+	"startUnlocked": false,
+	"songs": [
+		[
+			"Foolish",
+			"get-out",
+			[
+				105,
+				42,
+				0
+			]
+		],
+		[
+			"Bee-Kay",
+			"bK",
+			[
+				160,
+				80,
+				100
+			]
+		],
+		[
+			"To-Be-Honest",
+			"Scramblo",
+			[
+				20,
+				20,
+				20
+			]
+		],
+		[
+			"Hey-you",
+			"dad",
+			[
+				55,
+				55,
+				55
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": true,
+	"weekName": "free shit",
+	"hiddenUntilUnlocked": true
+}

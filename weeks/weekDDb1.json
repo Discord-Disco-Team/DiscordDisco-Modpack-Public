@@ -1,16 +1,20 @@
 {
 	"storyName": "Musician Monarchy",
 	"difficulties": "Basic",
-	"hideFreeplay": false,
+	"hideFreeplay": true,
 	"weekBackground": "Mweek1",
-	"weekBefore": "WeekDD1",
 	"freeplayColor": [
 		146,
 		113,
 		253
 	],
-	"startUnlocked": true,
-	"hideStoryMode": false,
+	"weekBefore": "WeekDD1",
+	"startUnlocked": false,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
 	"songs": [
 		[
 			"Gocky",
@@ -31,10 +35,6 @@
 			]
 		]
 	],
-	"weekCharacters": [
-		"",
-		"",
-		""
-	],
+	"hideStoryMode": false,
 	"weekName": "Disco"
 }

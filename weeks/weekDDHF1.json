@@ -1,21 +1,15 @@
 {
 	"storyName": "TRICKS N' TREATS",
 	"difficulties": "Basic",
-	"hideFreeplay": false,
+	"hideFreeplay": true,
 	"weekBackground": "PWEEK1",
-	"weekBefore": "weekDD1",
 	"freeplayColor": [
 		146,
 		113,
 		253
 	],
-	"startUnlocked": true,
-	"hideStoryMode": false,
-	"weekCharacters": [
-		"",
-		"",
-		""
-	],
+	"weekBefore": "weekDD1",
+	"startUnlocked": false,
 	"songs": [
 		[
 			"Foolish",
@@ -54,6 +48,12 @@
 			]
 		]
 	],
-	"hiddenUntilUnlocked": true,
-	"weekName": "free shit"
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": false,
+	"weekName": "free shit",
+	"hiddenUntilUnlocked": false
 }
