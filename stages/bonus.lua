@@ -15,9 +15,6 @@
 		luaSpriteAddAnimationByPrefix('yotsobaa', 'aaaa', 'yotsuscaled' ,24,false)
 	makeAnimatedLuaSprite('botbro', 'V/bonus/bg/r9k', -290, 0);
 		luaSpriteAddAnimationByPrefix('botbro', 'ded', 'r9k' ,24,false)
-	makeAnimatedLuaSprite('blackbro', 'V/bonus/bg/black', -150,-10);
-		luaSpriteAddAnimationByPrefix('blackbro', 'ded', 'black' ,24,false)
-		scaleLuaSprite('blackbro', 1.2, 1.2)
 	makeAnimatedLuaSprite('smilebro', 'V/bonus/bg/smile', -190, 290);
 		luaSpriteAddAnimationByPrefix('smilebro','ded', 'crawling' ,24,false)
 	makeAnimatedLuaSprite('catbro', 'V/bonus/bg/cat', -200, -10);
@@ -49,10 +46,6 @@ end
 	addLuaSprite('botbro', false)
 	setObjectOrder('botbro', 8)
 	end,
-	[150] = function()
-	addLuaSprite('blackbro', false)
-	setObjectOrder('blackbro', 7)
-	end,
 	[260] = function()
 	addLuaSprite('smilebro', false)
 	setObjectOrder('smilebro', 9)
@@ -73,7 +66,6 @@ end
 function onBeatHit()
 	if beatHitFuncs[curBeat] then 
 		beatHitFuncs[curBeat]()
-	
 	end
 end
 
