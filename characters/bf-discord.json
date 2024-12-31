@@ -1,114 +1,153 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				112,
 				311
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 24,
-			"name": "left",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				114,
 				293
 			],
-			"anim": "singDOWN",
+			"loop": false,
 			"fps": 24,
-			"name": "down",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				89,
 				339
 			],
-			"anim": "singUP",
+			"loop": false,
 			"fps": 24,
-			"name": "up",
-			"indices": []
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				88,
 				314
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 24,
-			"name": "right",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				103,
 				317
 			],
-			"anim": "idle",
+			"loop": false,
 			"fps": 24,
-			"name": "idle",
-			"indices": []
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				112,
 				311
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singLEFtmiss",
-			"indices": [],
-			"name": "lMiss"
+			"fps": 24,
+			"name": "lMiss",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				114,
 				293
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWNmiss",
-			"indices": [],
-			"name": "dMiss"
+			"fps": 24,
+			"name": "dMiss",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				89,
 				339
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singUPmiss",
-			"indices": [],
-			"name": "uMiss"
+			"fps": 24,
+			"name": "uMiss",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				88,
 				314
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singRIGHTmiss",
-			"indices": [],
-			"name": "rMiss"
+			"fps": 24,
+			"name": "rMiss",
+			"indices": []
 		},
 		{
-			"loop": false,
 			"offsets": [
 				213,
 				867
 			],
-			"anim": "Fly",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				29,
+				29,
+				29,
+				29,
+				29,
+				29,
+				29,
+				29
+			],
 			"fps": 24,
-			"name": "float",
-			"indices": []
+			"anim": "Fly",
+			"loop": false,
+			"name": "float"
 		}
 	],
 	"vocals_file": "BF",

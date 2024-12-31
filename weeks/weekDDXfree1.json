@@ -3,13 +3,19 @@
 	"difficulties": "Basic",
 	"hideFreeplay": false,
 	"weekBackground": "the origin",
+	"weekBefore": "weekDD1",
 	"freeplayColor": [
 		146,
 		113,
 		253
 	],
-	"weekBefore": "weekDD1",
 	"startUnlocked": true,
+	"hideStoryMode": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
 	"songs": [
 		[
 			"Bazinga",
@@ -17,6 +23,24 @@
 			[
 				200,
 				200,
+				160
+			]
+		],
+		[
+			"Frenzy",
+			"luigifan",
+			[
+				40,
+				60,
+				60
+			]
+		],
+		[
+			"Catharsis",
+			"Luigifan",
+			[
+				160,
+				120,
 				160
 			]
 		],
@@ -46,14 +70,26 @@
 				60,
 				80
 			]
+		],
+		[
+			"Infineighbor",
+			"dad",
+			[
+				206,
+				173,
+				133
+			]
+		],
+		[
+			"17cucks",
+			"dad",
+			[
+				235,
+				255,
+				253
+			]
 		]
 	],
-	"weekCharacters": [
-		"",
-		"",
-		""
-	],
-	"hideStoryMode": true,
-	"weekName": "free shit",
-	"hiddenUntilUnlocked": true
+	"hiddenUntilUnlocked": true,
+	"weekName": "free shit"
 }
