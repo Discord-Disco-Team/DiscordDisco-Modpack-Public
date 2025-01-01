@@ -5,9 +5,16 @@ function onCreate()
 	setLuaSpriteScrollFactor('Scimblstage', 1.0, 1.0);
 	scaleObject('Scimblstage', 5, 5);
 
+	makeLuaSprite('feddyland', 'feddyland', -900, -575);
+	setLuaSpriteScrollFactor('feddyland', 1.0, 1.0);
+	scaleObject('feddyland', 3, 3);
 
-	
 	addLuaSprite('Scimblstage', false);
-	
-	close(true); --For performance reasons, close this script once the stage is fully loaded, as this script won't be used anymore after loading the stage
+end
+
+function onStepHit()
+	if curStep == 1300 then
+		removeLuaSprite('Scimblstage', false);
+		addLuaSprite('feddyland', false);
+	end
 end

@@ -1,0 +1,9 @@
+Taunt Gimmick
+
+Value 1: Type "open" to open the
+window in which you can taunt, and
+type "close" to close the window
+
+Value 2: Which character gimmick
+to apply (Ex: "boyfriend", "pico",
+"girlfriend", "player")
