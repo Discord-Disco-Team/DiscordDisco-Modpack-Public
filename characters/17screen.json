@@ -1,55 +1,80 @@
 {
 	"animations": [
 		{
-			"offsets": [340, 747],
 			"loop": false,
-			"fps": 24,
-			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
-		},
-		{
-			"offsets": [407, 660],
-			"loop": false,
-			"fps": 24,
-			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
-		},
-		{
-			"offsets": [303, 753],
-			"loop": false,
-			"fps": 24,
-			"anim": "singUP",
-			"indices": [],
-			"name": "up"
-		},
-		{
-			"offsets": [300, 704],
-			"loop": false,
-			"fps": 24,
+			"offsets": [
+				243,
+				747
+			],
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
+			"fps": 24,
+			"name": "left",
+			"indices": []
 		},
 		{
-			"offsets": [386, 710],
 			"loop": false,
+			"offsets": [
+				232,
+				660
+			],
+			"anim": "singDOWN",
 			"fps": 24,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				226,
+				772
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				400,
+				704
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				386,
+				710
+			],
 			"anim": "idle",
-			"indices": [],
-			"name": "idle"
+			"fps": 24,
+			"name": "idle",
+			"indices": []
 		}
 	],
 	"vocals_file": "",
 	"no_antialiasing": false,
 	"image": "characters/17screen",
-	"position": [180, 530],
+	"position": [
+		180,
+		530
+	],
 	"healthicon": "screen",
 	"flip_x": false,
-	"healthbar_colors": [161, 161, 161],
-	"camera_position": [-260, -760],
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		350,
+		-800
+	],
 	"sing_duration": 6.1,
 	"scale": 1.1,
-	"_editor_isPlayer": false
+	"_editor_isPlayer": true
 }
