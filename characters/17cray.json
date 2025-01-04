@@ -64,7 +64,7 @@
 		550
 	],
 	"healthicon": "cray",
-	"flip_x": true,
+	"flip_x": false,
 	"healthbar_colors": [
 		161,
 		161,
