@@ -13,7 +13,7 @@ function onCreate()
 end
 
 function onStepHit()
-	if curStep == 1300 then
+	if curStep == 1400 then
 		removeLuaSprite('Scimblstage', false);
 		addLuaSprite('feddyland', false);
 	end
