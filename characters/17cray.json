@@ -2,8 +2,8 @@
 	"animations": [
 		{
 			"offsets": [
-				137,
-				492
+				145,
+				491
 			],
 			"loop": false,
 			"fps": 24,
@@ -13,8 +13,8 @@
 		},
 		{
 			"offsets": [
-				135,
-				492
+				141,
+				474
 			],
 			"loop": false,
 			"fps": 24,
@@ -24,8 +24,8 @@
 		},
 		{
 			"offsets": [
-				135,
-				503
+				137,
+				514
 			],
 			"loop": false,
 			"fps": 24,
@@ -35,8 +35,8 @@
 		},
 		{
 			"offsets": [
-				136,
-				491
+				133,
+				494
 			],
 			"loop": false,
 			"fps": 24,
@@ -54,13 +54,35 @@
 			"anim": "idle",
 			"indices": [],
 			"name": "idle"
+		},
+		{
+			"offsets": [
+				1930,
+				924
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "iron",
+			"indices": [],
+			"name": "iron"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				309,
+				920
+			],
+			"anim": "i-idle",
+			"fps": 24,
+			"name": "i-idle",
+			"indices": []
 		}
 	],
 	"vocals_file": "",
 	"no_antialiasing": false,
 	"image": "characters/17cray",
 	"position": [
-		400,
+		580,
 		550
 	],
 	"healthicon": "cray",
@@ -71,8 +93,8 @@
 		161
 	],
 	"camera_position": [
-		-50,
-		-600
+		-100,
+		-840
 	],
 	"sing_duration": 6.1,
 	"scale": 1,
