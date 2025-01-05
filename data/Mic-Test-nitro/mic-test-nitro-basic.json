@@ -1,7 +1,12 @@
 {
 	"song": {
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 		"player1": "cyan",
 		"player2": "blocks",
+=======
+		"player1": "bf",
+		"player2": "dad",
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 		"events": [],
 		"notes": [
 			{
@@ -212,12 +217,20 @@
 					[
 						27000,
 						0,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						281.25
+=======
+						0
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					],
 					[
 						27750,
 						3,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						281.25
+=======
+						0
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					]
 				],
 				"sectionBeats": 4,
@@ -233,12 +246,20 @@
 					[
 						28500,
 						2,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						281.25
+=======
+						0
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					],
 					[
 						29250,
 						1,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						656.25
+=======
+						564
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					]
 				],
 				"sectionBeats": 4,
@@ -262,7 +283,11 @@
 						0
 					],
 					[
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						31125,
+=======
+						31031.25,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 						3,
 						0
 					]
@@ -301,12 +326,21 @@
 					[
 						33000,
 						0,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						234.375
 					],
 					[
 						33750,
 						2,
 						234.375
+=======
+						189
+					],
+					[
+						33750,
+						1,
+						188
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					],
 					[
 						34125,
@@ -315,7 +349,11 @@
 					],
 					[
 						34312.5,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						0,
+=======
+						1,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 						0
 					]
 				],
@@ -330,6 +368,7 @@
 				"typeOfSection": 0,
 				"sectionNotes": [
 					[
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						34875,
 						3,
 						234.375
@@ -348,6 +387,26 @@
 						35625,
 						1,
 						234.375
+=======
+						34500,
+						2,
+						282
+					],
+					[
+						34875,
+						1,
+						282
+					],
+					[
+						35250,
+						3,
+						282
+					],
+					[
+						35625,
+						0,
+						282
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					]
 				],
 				"sectionBeats": 4,
@@ -361,6 +420,7 @@
 				"sectionBeats": 4,
 				"sectionNotes": [
 					[
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						36750,
 						3,
 						234.375
@@ -374,11 +434,30 @@
 						36000,
 						2,
 						609.375
+=======
+						36000,
+						2,
+						659
+					],
+					[
+						36750,
+						3,
+						282
+					],
+					[
+						37125,
+						2,
+						0
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					],
 					[
 						37312.5,
 						3,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						234.375
+=======
+						188
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					]
 				],
 				"typeOfSection": 0,
@@ -393,11 +472,16 @@
 				"sectionNotes": [
 					[
 						37687.5,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						1,
+=======
+						2,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 						0
 					],
 					[
 						37875,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 						0,
 						234.375
 					],
@@ -410,6 +494,20 @@
 						38625,
 						3,
 						234.375
+=======
+						3,
+						282
+					],
+					[
+						38250,
+						0,
+						282
+					],
+					[
+						38625,
+						1,
+						282
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 					]
 				],
 				"sectionBeats": 4,
@@ -417,7 +515,11 @@
 				"gfSection": false,
 				"bpm": 102,
 				"changeBPM": false,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 				"mustHitSection": true
+=======
+				"mustHitSection": false
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 			},
 			{
 				"typeOfSection": 0,
@@ -457,6 +559,7 @@
 						40875,
 						3,
 						0
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 					],
 					[
 						41250,
@@ -472,6 +575,81 @@
 						41718.75,
 						3,
 						0
+=======
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+=======
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						45000,
+						0,
+						470
+					],
+					[
+						45562.5,
+						1,
+						282
+					],
+					[
+						45937.5,
+						2,
+						188
+					],
+					[
+						46218.75,
+						3,
+						282
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						46687.5,
+						1,
+						376
 					]
 				],
 				"sectionBeats": 4,
@@ -489,6 +667,7 @@
 				"gfSection": false,
 				"bpm": 102,
 				"changeBPM": false,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 				"mustHitSection": true
 			},
 			{
@@ -554,8 +733,100 @@
 			{
 				"typeOfSection": 0,
 				"sectionNotes": [],
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
+=======
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
 				"sectionBeats": 4,
 				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
+				"sectionBeats": 4,
+				"altAnim": false,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
+=======
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 				"gfSection": false,
 				"bpm": 102,
 				"changeBPM": false,
@@ -572,6 +843,7 @@
 				"mustHitSection": true
 			},
 			{
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 				"sectionBeats": 4,
 				"sectionNotes": [],
 				"typeOfSection": 0,
@@ -612,11 +884,27 @@
 				"bpm": 102
 			},
 			{
+=======
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 				"typeOfSection": 0,
 				"sectionNotes": [],
 				"sectionBeats": 4,
 				"altAnim": false,
 				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
+				"gfSection": false,
+=======
+				"gfSection": true,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 				"bpm": 102,
 				"changeBPM": false,
 				"mustHitSection": false
@@ -625,16 +913,7 @@
 				"typeOfSection": 0,
 				"sectionNotes": [],
 				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 102,
-				"changeBPM": false,
-				"mustHitSection": false
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 				"altAnim": false,
 				"gfSection": false,
 				"bpm": 102,
@@ -690,6 +969,53 @@
 				"bpm": 102,
 				"changeBPM": false,
 				"mustHitSection": false
+=======
+				"altAnim": false,
+				"gfSection": true,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 102,
+				"changeBPM": false,
+				"mustHitSection": true
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 			},
 			{
 				"sectionBeats": 4,
@@ -749,64 +1075,135 @@
 				"gfSection": false,
 				"bpm": 102,
 				"changeBPM": false,
-				"mustHitSection": true
+				"mustHitSection": false
 			},
 			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
 				"sectionBeats": 4,
-				"altAnim": false,
+				"sectionNotes": [],
+				"typeOfSection": 0,
 				"gfSection": false,
-				"bpm": 102,
+				"altAnim": false,
+				"mustHitSection": false,
 				"changeBPM": false,
-				"mustHitSection": true
+				"bpm": 102
 			},
 			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
 				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
 				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 102
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
 				"gfSection": true,
-				"bpm": 102,
-				"changeBPM": false,
-				"mustHitSection": false
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
 				"altAnim": false,
-				"gfSection": true,
-				"bpm": 102,
-				"changeBPM": false,
-				"mustHitSection": false
-			},
-			{
-				"sectionBeats": 4,
-				"sectionNotes": [],
-				"typeOfSection": 0,
-				"gfSection": false,
-				"altAnim": false,
-				"mustHitSection": true,
-				"changeBPM": false,
-				"bpm": 102
-			},
-			{
-				"sectionBeats": 4,
-				"sectionNotes": [],
-				"typeOfSection": 0,
-				"gfSection": false,
-				"altAnim": false,
-				"mustHitSection": true,
-				"changeBPM": false,
-				"bpm": 102
-			},
-			{
-				"sectionBeats": 4,
-				"sectionNotes": [],
-				"typeOfSection": 0,
-				"gfSection": true,
-				"altAnim": false,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 				"mustHitSection": false,
 				"changeBPM": false,
 				"bpm": 102
@@ -828,6 +1225,10 @@
 				"altAnim": false,
 				"gfSection": false,
 				"bpm": 102,
+=======
+				"gfSection": false,
+				"bpm": 188,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 				"changeBPM": false,
 				"mustHitSection": true
 			},
@@ -836,6 +1237,7 @@
 				"sectionNotes": [],
 				"typeOfSection": 0,
 				"gfSection": false,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 				"altAnim": false,
 				"mustHitSection": true,
 				"changeBPM": false,
@@ -948,6 +1350,9 @@
 				"altAnim": false,
 				"gfSection": false,
 				"bpm": 102,
+=======
+				"bpm": 188,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 				"changeBPM": false,
 				"mustHitSection": true
 			},
@@ -999,87 +1404,11 @@
 				"gfSection": false,
 				"bpm": 188,
 				"changeBPM": false,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 				"mustHitSection": false
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 188,
-				"changeBPM": false,
-				"mustHitSection": false
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 188,
-				"changeBPM": false,
-				"mustHitSection": false
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 188,
-				"changeBPM": false,
-				"mustHitSection": false
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 188,
-				"changeBPM": false,
-				"mustHitSection": false
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 188,
-				"changeBPM": false,
+=======
 				"mustHitSection": true
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 188,
-				"changeBPM": false,
-				"mustHitSection": true
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 188,
-				"changeBPM": false,
-				"mustHitSection": true
-			},
-			{
-				"typeOfSection": 0,
-				"sectionNotes": [],
-				"sectionBeats": 4,
-				"altAnim": false,
-				"gfSection": false,
-				"bpm": 188,
-				"changeBPM": false,
-				"mustHitSection": true
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 			},
 			{
 				"typeOfSection": 0,
@@ -1152,14 +1481,14 @@
 				"mustHitSection": true
 			},
 			{
-				"sectionBeats": 4,
-				"sectionNotes": [],
 				"typeOfSection": 0,
-				"gfSection": false,
+				"sectionNotes": [],
+				"sectionBeats": 4,
 				"altAnim": false,
-				"mustHitSection": true,
+				"gfSection": false,
+				"bpm": 188,
 				"changeBPM": false,
-				"bpm": 188
+				"mustHitSection": true
 			},
 			{
 				"typeOfSection": 0,
@@ -1200,6 +1529,16 @@
 				"bpm": 188,
 				"changeBPM": false,
 				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": true
 			},
 			{
 				"typeOfSection": 0,
@@ -1232,6 +1571,162 @@
 				"bpm": 188
 			},
 			{
+				"typeOfSection": 0,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+=======
+				"sectionNotes": [
+					[
+						144000,
+						0,
+						0
+					],
+					[
+						144750,
+						3,
+						0
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						145500,
+						2,
+						0
+					],
+					[
+						146250,
+						1,
+						0
+					]
+				],
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
+=======
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						150000,
+						0,
+						0
+					],
+					[
+						150750,
+						2,
+						0
+					],
+					[
+						151125,
+						3,
+						0
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						151500,
+						2,
+						0
+					],
+					[
+						152625,
+						1,
+						0
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 188,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 188
+			},
+			{
 				"sectionBeats": 4,
 				"sectionNotes": [],
 				"typeOfSection": 0,
@@ -1249,7 +1744,11 @@
 				"gfSection": false,
 				"bpm": 188,
 				"changeBPM": false,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 				"mustHitSection": false
+=======
+				"mustHitSection": true
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 			},
 			{
 				"typeOfSection": 0,
@@ -1259,11 +1758,60 @@
 				"gfSection": false,
 				"bpm": 188,
 				"changeBPM": false,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
 				"mustHitSection": false
 			},
 			{
 				"sectionBeats": 4,
 				"sectionNotes": [],
+=======
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						159000,
+						2,
+						0
+					],
+					[
+						159750,
+						3,
+						0
+					],
+					[
+						160125,
+						1,
+						0
+					]
+				],
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 188
+			},
+			{
+				"sectionBeats": 4,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
+				"sectionNotes": [],
+=======
+				"sectionNotes": [
+					[
+						160500,
+						0,
+						0
+					],
+					[
+						160875,
+						3,
+						0
+					]
+				],
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 				"typeOfSection": 0,
 				"gfSection": false,
 				"altAnim": false,
@@ -1277,45 +1825,78 @@
 				"typeOfSection": 0,
 				"gfSection": false,
 				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 188
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 188
+			},
+			{
+				"sectionBeats": 4,
+<<<<<<< Updated upstream:example_mods/Discord Disco/data/Mic-Test-nitro/mic-test-nitro-basic.json
+				"sectionNotes": [],
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 188
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+=======
+				"sectionNotes": [
+					[
+						165000,
+						0,
+						470
+					],
+					[
+						165562.5,
+						1,
+						282
+					],
+					[
+						165937.5,
+						2,
+						189
+					],
+					[
+						166218.75,
+						3,
+						282
+					]
+				],
+				"gfSection": false,
+				"altAnim": false,
 				"mustHitSection": false,
 				"changeBPM": false,
 				"bpm": 188
 			},
 			{
 				"sectionBeats": 4,
-				"sectionNotes": [],
-				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						166687.5,
+						1,
+						0
+					]
+				],
 				"gfSection": false,
 				"altAnim": false,
-				"mustHitSection": true,
-				"changeBPM": false,
-				"bpm": 188
-			},
-			{
-				"sectionBeats": 4,
-				"sectionNotes": [],
-				"typeOfSection": 0,
-				"gfSection": false,
-				"altAnim": false,
-				"mustHitSection": true,
-				"changeBPM": false,
-				"bpm": 188
-			},
-			{
-				"sectionBeats": 4,
-				"sectionNotes": [],
-				"gfSection": false,
-				"altAnim": false,
-				"mustHitSection": true,
-				"changeBPM": false,
-				"bpm": 188
-			},
-			{
-				"sectionBeats": 4,
-				"sectionNotes": [],
-				"gfSection": false,
-				"altAnim": false,
-				"mustHitSection": true,
+				"mustHitSection": false,
+>>>>>>> Stashed changes:example_mods/Discord Disco/data/Mic-Test/mic-test-nitro.json
 				"changeBPM": false,
 				"bpm": 188
 			},
