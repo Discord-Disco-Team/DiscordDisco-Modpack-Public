@@ -1,81 +1,81 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				145,
 				491
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
+			"fps": 24,
+			"name": "left",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				141,
 				474
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
+			"fps": 24,
+			"name": "down",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				137,
 				514
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singUP",
-			"indices": [],
-			"name": "up"
+			"fps": 24,
+			"name": "up",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				133,
 				494
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
+			"fps": 24,
+			"name": "right",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				311,
 				549
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
-			"indices": [],
-			"name": "idle"
+			"fps": 24,
+			"name": "idle",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				1930,
 				924
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "iron",
-			"indices": [],
-			"name": "iron"
+			"fps": 24,
+			"name": "iron",
+			"indices": []
 		},
 		{
-			"loop": true,
 			"offsets": [
 				309,
 				920
 			],
-			"anim": "i-idle",
+			"loop": true,
 			"fps": 24,
-			"name": "i-idle",
-			"indices": []
+			"anim": "i-idle",
+			"indices": [],
+			"name": "i-idle"
 		}
 	],
 	"vocals_file": "",
@@ -94,7 +94,7 @@
 	],
 	"camera_position": [
 		-100,
-		-840
+		-600
 	],
 	"sing_duration": 6.1,
 	"scale": 1,
