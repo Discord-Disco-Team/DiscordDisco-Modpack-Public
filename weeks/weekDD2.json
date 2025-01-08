@@ -1,15 +1,21 @@
 {
 	"storyName": "Quirked up white boys!",
-	"difficulties": "Basic, Nitro",
+	"difficulties": "Basic",
 	"hideFreeplay": false,
 	"weekBackground": "the origin",
+	"weekBefore": "weekDD1",
 	"freeplayColor": [
 		146,
 		113,
 		253
 	],
-	"weekBefore": "weekDD1",
 	"startUnlocked": false,
+	"hideStoryMode": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
 	"songs": [
 		[
 			"Pull Up",
@@ -39,12 +45,6 @@
 			]
 		]
 	],
-	"weekCharacters": [
-		"",
-		"",
-		""
-	],
-	"hideStoryMode": true,
-	"weekName": "Weekdd2",
-	"hiddenUntilUnlocked": true
+	"hiddenUntilUnlocked": true,
+	"weekName": "Weekdd2"
 }
