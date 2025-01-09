@@ -1,6 +1,6 @@
 {
 	"song": {
-		"player1": "ritz-player",
+		"player1": "ritz",
 		"player2": "Cray",
 		"notes": [
 			{
@@ -5795,7 +5795,18 @@
 			}
 		],
 		"gfVersion": "Nitro gf",
-		"events": [],
+		"events": [
+			[
+				9111.11111111111,
+				[
+					[
+						"Play Animation",
+						"hi guys",
+						"Bf"
+					]
+				]
+			]
+		],
 		"player3": null,
 		"song": "CRAYzy",
 		"needsVoices": true,
