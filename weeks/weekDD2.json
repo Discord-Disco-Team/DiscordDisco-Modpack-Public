@@ -3,19 +3,13 @@
 	"difficulties": "Basic",
 	"hideFreeplay": false,
 	"weekBackground": "the origin",
-	"weekBefore": "weekDD1",
 	"freeplayColor": [
 		146,
 		113,
 		253
 	],
+	"weekBefore": "weekDD1",
 	"startUnlocked": false,
-	"hideStoryMode": true,
-	"weekCharacters": [
-		"",
-		"",
-		""
-	],
 	"songs": [
 		[
 			"Pull Up",
@@ -43,8 +37,23 @@
 				60,
 				40
 			]
+		],
+		[
+			"Crash Out",
+			"dabcat",
+			[
+				40,
+				40,
+				40
+			]
 		]
 	],
-	"hiddenUntilUnlocked": true,
-	"weekName": "Weekdd2"
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": true,
+	"weekName": "Weekdd2",
+	"hiddenUntilUnlocked": true
 }
