@@ -2,7 +2,10 @@
 	"animations": [
 		{
 			"loop": false,
-			"offsets": [102, -56],
+			"offsets": [
+				102,
+				-56
+			],
 			"anim": "idle",
 			"fps": 24,
 			"name": "idle",
@@ -10,7 +13,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [109, -145],
+			"offsets": [
+				109,
+				-145
+			],
 			"anim": "singLEFT",
 			"fps": 24,
 			"name": "left",
@@ -18,7 +24,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [-23, -168],
+			"offsets": [
+				-23,
+				-168
+			],
 			"anim": "singDOWN",
 			"fps": 24,
 			"name": "down",
@@ -26,7 +35,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [-11, -115],
+			"offsets": [
+				-11,
+				-115
+			],
 			"anim": "singUP",
 			"fps": 24,
 			"name": "up",
@@ -34,7 +46,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [43, -131],
+			"offsets": [
+				43,
+				-131
+			],
 			"anim": "singRIGHT",
 			"fps": 24,
 			"name": "right",
@@ -44,11 +59,21 @@
 	"vocals_file": "",
 	"no_antialiasing": false,
 	"image": "characters/cray",
-	"position": [0, -20],
+	"position": [
+		0,
+		-20
+	],
 	"healthicon": "cray",
 	"flip_x": false,
-	"healthbar_colors": [69, 69, 69],
-	"camera_position": [20, 130],
+	"healthbar_colors": [
+		69,
+		69,
+		69
+	],
+	"camera_position": [
+		80,
+		120
+	],
 	"sing_duration": 6.1,
 	"scale": 1,
 	"_editor_isPlayer": false
