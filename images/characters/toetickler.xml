@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="toetickler.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="0" y="0" width="904" height="680" frameX="-157" frameY="-466" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="idle0001" x="904" y="0" width="937" height="653" frameX="-159" frameY="-493" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="idle0002" x="0" y="2519" width="837" height="613" frameX="-161" frameY="-525" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="idle0003" x="1841" y="0" width="801" height="662" frameX="-166" frameY="-475" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singLEFT0000" x="881" y="680" width="891" height="662" frameX="-52" frameY="-468" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singLEFT0001" x="0" y="680" width="881" height="674" frameX="-30" frameY="-458" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singRIGHT0000" x="0" y="1354" width="916" height="578" frameX="-182" frameY="-560" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singRIGHT0001" x="0" y="1932" width="896" height="587" frameX="-177" frameY="-551" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singUP0000" x="2642" y="0" width="672" height="783" frameX="-240" frameY="-347" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singUP0001" x="2642" y="783" width="637" height="787" frameX="-234" frameY="-342" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singDOWN0000" x="916" y="1354" width="912" height="556" frameX="-193" frameY="-580" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singDOWN0001" x="896" y="1932" width="939" height="521" frameX="-195" frameY="-617" frameWidth="1280" frameHeight="1280"/>
+</TextureAtlas>

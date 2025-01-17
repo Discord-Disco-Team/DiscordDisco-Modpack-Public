@@ -69,6 +69,11 @@
 						"luigilyrics",
 						"Wait",
 						"1"
+					],
+					[
+						"Alter Visibility",
+						"camGame",
+						"false"
 					]
 				]
 			],
@@ -79,6 +84,26 @@
 						"luigilyrics",
 						"Wait what?",
 						"0.34"
+					]
+				]
+			],
+			[
+				54301.6759776537,
+				[
+					[
+						"Change Character",
+						"Dad",
+						"toetickler"
+					],
+					[
+						"whiteflash",
+						"",
+						""
+					],
+					[
+						"Alter Visibility",
+						"camGame",
+						"true"
 					]
 				]
 			]
@@ -186,9 +211,9 @@
 						0
 					]
 				],
-				"changeBPM": false,
 				"mustHitSection": false,
-				"bpm": 0
+				"bpm": 0,
+				"changeBPM": false
 			},
 			{
 				"lengthInSteps": 16,
@@ -5358,7 +5383,7 @@
 		],
 		"player3": null,
 		"song": "Tweakin",
-		"stage": "luigiStageLUIPLAYER",
+		"stage": "DDbg",
 		"needsVoices": true,
 		"validScore": true,
 		"speed": 3,
