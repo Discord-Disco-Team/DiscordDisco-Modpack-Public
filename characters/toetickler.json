@@ -20,7 +20,7 @@
 			"anim": "singLEFT",
 			"fps": 12,
 			"name": "singLEFT",
-			"indices": []
+			"indices": [1,0]
 		},
 		{
 			"loop": false,
@@ -31,7 +31,7 @@
 			"anim": "singDOWN",
 			"fps": 12,
 			"name": "singDOWN",
-			"indices": []
+			"indices": [1,0]
 		},
 		{
 			"loop": false,
@@ -42,7 +42,7 @@
 			"anim": "singUP",
 			"fps": 12,
 			"name": "singUP",
-			"indices": []
+			"indices": [1,0]
 		},
 		{
 			"loop": false,
@@ -53,7 +53,7 @@
 			"anim": "singRIGHT",
 			"fps": 12,
 			"name": "singRIGHT",
-			"indices": []
+			"indices": [1,0]
 		}
 	],
 	"vocals_file": "",

@@ -9,5 +9,8 @@ function onCreate()
   if songName == "Stainless-nitro" then
     removeLuaScript('scripts/ghostNoteTrail')
   end
+  if songName == "tweakin" then
+    removeLuaScript('scripts/ghostNoteTrail')
+  end
   
 end

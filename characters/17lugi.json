@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				431,
+				624
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				420,
+				603
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				434,
+				615
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				413,
+				619
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				293,
+				630
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		}
+	],
+	"vocals_file": "Lui",
+	"no_antialiasing": false,
+	"image": "characters/17lugi",
+	"position": [
+		1070,
+		660
+	],
+	"healthicon": "luigi",
+	"flip_x": false,
+	"healthbar_colors": [
+		121,
+		255,
+		148
+	],
+	"camera_position": [
+		-700,
+		-650
+	],
+	"sing_duration": 6.1,
+	"scale": 0.85,
+	"_editor_isPlayer": true
+}
