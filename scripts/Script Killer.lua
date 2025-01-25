@@ -1,16 +1,10 @@
 function onCreate()
   
-  if songName == "Gaylord" then
+  if songName == "Gaylord" or "Stainless" or "Stainless-nitro" or "tweakin" then
     removeLuaScript('scripts/ghostNoteTrail')
   end
-  if songName == "Stainless" then
-    removeLuaScript('scripts/ghostNoteTrail')
-  end
-  if songName == "Stainless-nitro" then
-    removeLuaScript('scripts/ghostNoteTrail')
-  end
-  if songName == "tweakin" then
-    removeLuaScript('scripts/ghostNoteTrail')
+  if hideHud == true then 
+    removeLuaScript('scripts/PAUSE')
   end
   
 end

@@ -218,7 +218,7 @@ function onUpdatePost(e)
           setTextString('scoreTxt', 'Bitrate: '..getProperty('songScore')..'  //  Ping: '..getProperty('songMisses')..'  //  Accuracy: '..(math.floor(getProperty('ratingPercent') * 10000) / 100)..'%  //  N/A');
       end
     elseif hideHud == true then
-      setTextString('scoreTxt',  'Bitrate: '..getProperty('songScore')..'  //  Ping: '..getProperty('songMisses')..'');
+          setTextString('scoreTxt',  'Score: '..getProperty('songScore')..'  |  Misses: '..getProperty('songMisses')..'  |  Rating: '..ratingFC..'  |  ('..(math.floor(getProperty('ratingPercent') * 10000) / 100)..'%)');
     end
 end
 function onEndSong()

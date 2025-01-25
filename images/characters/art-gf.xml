@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="art-gf.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="sad0000" x="0" y="1496" width="466" height="647" frameX="-407" frameY="-551" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="sad0001" x="536" y="0" width="536" height="636" frameX="-372" frameY="-558" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="sad0002" x="0" y="0" width="536" height="636" frameX="-372" frameY="-560" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="cheer0000" x="2206" y="794" width="318" height="872" frameX="-481" frameY="-342" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="cheer0001" x="1850" y="0" width="356" height="858" frameX="-462" frameY="-357" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="cheer0002" x="0" y="636" width="380" height="860" frameX="-450" frameY="-355" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="left0000" x="2569" y="0" width="319" height="786" frameX="-476" frameY="-422" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="left0001" x="1460" y="0" width="390" height="799" frameX="-404" frameY="-400" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="left0002" x="2206" y="0" width="363" height="794" frameX="-447" frameY="-403" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="right0000" x="2569" y="0" width="319" height="786" frameX="-476" frameY="-422" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="right0001" x="1072" y="0" width="388" height="804" frameX="-491" frameY="-398" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="right0002" x="380" y="636" width="394" height="817" frameX="-473" frameY="-401" frameWidth="1280" frameHeight="1280"/>
+</TextureAtlas>

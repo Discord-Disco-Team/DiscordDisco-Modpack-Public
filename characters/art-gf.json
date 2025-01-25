@@ -1,0 +1,69 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				581,
+				628
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "sad",
+			"loop": false,
+			"name": "sad"
+		},
+		{
+			"offsets": [
+				581,
+				628
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "left"
+		},
+		{
+			"offsets": [
+				581,
+				628
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "right"
+		},
+		{
+			"offsets": [
+				581,
+				628
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "cheer",
+			"loop": false,
+			"name": "cheer"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/art-gf",
+	"position": [
+		200,
+		200
+	],
+	"healthicon": "gf",
+	"flip_x": false,
+	"healthbar_colors": [
+		237,
+		0,
+		110
+	],
+	"camera_position": [
+		-400,
+		-300
+	],
+	"sing_duration": 4,
+	"scale": 0.8,
+	"_editor_isPlayer": false
+}

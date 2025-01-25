@@ -1,0 +1,149 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				2,
+				1,
+				0
+			],
+			"fps": 12,
+			"anim": "idle",
+			"loop": false,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				0,
+				1
+			],
+			"fps": 12,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "singLEFT"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singLEFtmiss",
+			"loop": false,
+			"name": "singLEFTmiss"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				0,
+				1
+			],
+			"fps": 12,
+			"anim": "singUP",
+			"loop": false,
+			"name": "singUP"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				1,
+				0
+			],
+			"fps": 12,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "singUPmiss"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				0,
+				1
+			],
+			"fps": 12,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "singDOWN"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				1,
+				0
+			],
+			"fps": 12,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "singDOWNmiss"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				0,
+				1
+			],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "singRIGHT"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				1,
+				0
+			],
+			"fps": 12,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "singRIGHTmiss"
+		}
+	],
+	"vocals_file": "BF",
+	"no_antialiasing": false,
+	"image": "characters/art-bf",
+	"position": [
+		90,
+		550
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		10,
+		185,
+		255
+	],
+	"camera_position": [
+		450,
+		-550
+	],
+	"sing_duration": 6.1,
+	"scale": 0.8,
+	"_editor_isPlayer": true
+}
