@@ -2,13 +2,14 @@ local pauseMusic = 'breakfast'
 local txtFont = 'windows.ttf'
 local songEnd = 90
 local splashText = {
+
 'wawawawawawawa', 
 ':3333', 
 'I like men', 
 'discord disco', 
 'OUGH I NEED PUSSYYYYYY', 
 'Boots with the fur!', 
-'MegazMorez like.. Goat', 
+'Megaz Morez like.. Goat', 
 'This is just splash text', 
 'This guy is a massive queer', 
 'Im blue, if i was green i would die', 
@@ -26,10 +27,13 @@ local splashText = {
 '"Can i love, but i fart?" - Weird "Al" Yankovic',
 'Oh my god I cant believe im in Discord Disco',
 'Elephant greenscreen effect',
-'Oh you got some dogshit, you the Taliban?',
 'Jackie stop talking about your penis',
-'Canon fact: Scrimblo can eat him',
-'dinkleberg dishsoap'
+'Canon fact: Scrimblo can eat himself',
+'dinkleberg dishsoap',
+'Go play PolandBall Fonkin merow meow :3c',
+'Im letsing my go!!!!!',
+'Boar BBC.',
+
 };
 
 
@@ -39,7 +43,7 @@ function onCreate()
     precacheSound('clickText')
 
     makeLuaSprite('bgFade', nil, 0, 0)
-    makeGraphic("bgFade", 1280, 720, '000000')
+    makeGraphic("bgFade", 1290, 720, '000000')
     setObjectCamera('bgFade', 'camOther')
     screenCenter('bgFade','xy')
     addLuaSprite('bgFade', true)
@@ -223,11 +227,6 @@ function onCustomSubstateUpdatePost(name)
                 game.paused = true; // For lua
                 game.vocals.volume = 0;
                 MusicBeatState.switchState(new BiosMenuState());
-                if (ClientPrefs.data.pauseMusic != 'None') {
-                    FlxG.sound.playMusic(Paths.music(Paths.formatToSongPath(ClientPrefs.data.pauseMusic)), game.modchartSounds('pauseMusic').volume);
-                    FlxTween.tween(FlxG.sound.music, {volume: 1}, 0.8);
-                    FlxG.sound.music.time = game.modchartSounds('pauseMusic').time;
-                }
                 BiosMenuState.onPlayState = true;
             ]])
         end
