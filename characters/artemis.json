@@ -1,0 +1,84 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "singLEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "singRIGHT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "singDOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "singUP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "idle",
+			"indices": [
+				2,
+				1,
+				0
+			]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/artemis",
+	"position": [
+		120,
+		-50
+	],
+	"healthicon": "iron",
+	"flip_x": false,
+	"healthbar_colors": [
+		95,
+		100,
+		255
+	],
+	"camera_position": [
+		-380,
+		-200
+	],
+	"sing_duration": 4,
+	"scale": 0.8,
+	"_editor_isPlayer": false
+}

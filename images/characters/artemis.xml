@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="artemis.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="idle0000" x="0" y="1107" width="803" height="1127" frameX="-246" frameY="-92" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="idle0001" x="846" y="0" width="798" height="1104" frameX="-254" frameY="-113" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="idle0002" x="1644" y="1109" width="762" height="1102" frameX="-282" frameY="-118" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="idle0003" x="1644" y="0" width="769" height="1109" frameX="-273" frameY="-108" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singLEFT0000" x="0" y="0" width="846" height="1107" frameX="-186" frameY="-107" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singLEFT0001" x="846" y="1104" width="781" height="1106" frameX="-253" frameY="-107" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singRIGHT0000" x="3187" y="0" width="754" height="1033" frameX="-268" frameY="-161" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singRIGHT0001" x="2413" y="0" width="774" height="1042" frameX="-230" frameY="-163" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singUP0000" x="3187" y="1033" width="705" height="1099" frameX="-269" frameY="-92" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singUP0001" x="3941" y="0" width="699" height="1079" frameX="-262" frameY="-113" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singDOWN0000" x="0" y="2234" width="730" height="1060" frameX="-271" frameY="-150" frameWidth="1280" frameHeight="1280"/>
+	<SubTexture name="singDOWN0001" x="2413" y="1042" width="725" height="1086" frameX="-272" frameY="-126" frameWidth="1280" frameHeight="1280"/>
+</TextureAtlas>
