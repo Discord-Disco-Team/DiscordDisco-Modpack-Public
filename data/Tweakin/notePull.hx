@@ -1,5 +1,6 @@
 var easeToUse:(t:Float)->Float = FlxEase.expoIn;
 function onSpawnNote(daNote:Note):Void {
+  if (daNote.mustPress) return;
 
   var duration:Float = daNote.strumTime - Conductor.songPosition - 250;
   if (game.songSpeed < 1) duration *= game.songSpeed;
