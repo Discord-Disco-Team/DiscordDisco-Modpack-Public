@@ -1,0 +1,59 @@
+{
+	"storyName": "Quirked up white boys!",
+	"difficulties": "Basic",
+	"hideFreeplay": false,
+	"weekBackground": "the origin",
+	"weekBefore": "weekDD2",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Pull Up",
+			"Trashboat",
+			[
+				220,
+				180,
+				100
+			]
+		],
+		[
+			"Crayzy",
+			"cray",
+			[
+				60,
+				100,
+				160
+			]
+		],
+		[
+			"Tweakin",
+			"dabcat",
+			[
+				100,
+				60,
+				40
+			]
+		],
+		[
+			"Crash Out",
+			"dabcat",
+			[
+				40,
+				40,
+				40
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "weekdd2free"
+}

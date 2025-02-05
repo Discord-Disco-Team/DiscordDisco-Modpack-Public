@@ -1,6 +1,6 @@
 Disco Team
-FurretWithATophat::credit-furret::Director / Composer / Artist / Certified Loser::https://twitter.com/FurretTophat::4595ff
-Luigifan122::credit-luigi::Co-Director / Programmer / Charter / Animator / VA / Owner of Luigifan::youtube.com/@Luigifan122::35b851
+FurretWithATophat::credit-furret::Director / Programmer / Composer / Artist / Certified Loser::https://twitter.com/FurretTophat::4595ff
+Luigifan122::credit-luigi::Co-Director / OG Creator Of DD / Programmer / Charter / Animator / VA / Owner of Luigifan::youtube.com/@Luigifan122::35b851
 Nina.Northen::credit-nina::Co-Director / Programmer / Composer / Artist / Animator / Misty's Hunny::https://twitter.com/NinaNorthenFNF::cb63ff
 
 SE-Ironed::credit-iron::VA / Owner of Ironed::https://twitter.com/SEironed::3affff
@@ -17,7 +17,7 @@ ItzJake::credit-jake::Musician::::35e3de
 Buddy_Meko::credit-meko::Artist / Animator::https://twitter.com/buddy_meko::8146cf
 MissMisty11::credit-misty::Artist / Animator / Nina's Bunny::https://twitter.com/MrMisty11::ffc078
 NiceSuperdash::credit-nice::Moral Support / Artist / Video Editor::https://twitter.com/NiceSuperDash::9dd9ff
-GoidSliver::credit-goid::Funny Fella / Artist / Video Maker::https://twitter.com/NiceSuperDash::ffffff
+GoidSliver::credit-goid::Funny Fella / Composer / Artist / Video Maker::https://twitter.com/NiceSuperDash::ffffff
 DevilishFox_::credit-devilish::Charter / Programmer::https://twitter.com/DevilishFox82::4f3fc9
 PlatexReal::credit-platex::Musician::https://twitter.com/platexreal::96d7db
 ScreenTheGoo::credit-screen::Artist / Faggot::https://twitter.com/ScreenTheGoo::58e8ff

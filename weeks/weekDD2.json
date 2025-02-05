@@ -1,7 +1,7 @@
 {
 	"storyName": "Quirked up white boys!",
 	"difficulties": "Basic",
-	"hideFreeplay": false,
+	"hideFreeplay": true,
 	"weekBackground": "the origin",
 	"freeplayColor": [
 		146,
@@ -53,7 +53,7 @@
 		"",
 		""
 	],
-	"hideStoryMode": true,
+	"hideStoryMode": false,
 	"weekName": "Weekdd2",
-	"hiddenUntilUnlocked": true
+	"hiddenUntilUnlocked": false
 }
