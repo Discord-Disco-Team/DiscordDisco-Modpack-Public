@@ -25,6 +25,8 @@ local charColors = {
   ['anti-vc-player'] = {{'770000', 'f0b4b4', 'b71c6f'}},
   ['antinerd'] = {{'770000', 'f0b4b4', 'b71c6f'}},
 
+  ['toetickler'] = {{'2d4756', 'B0D8EA', '000000'}},
+
   ['Nina'] = {{'9e440d', 'd96b0b', 'eb9346'},{'300c73', '781aa1', 'c45ee0'},{'300c73', '781aa1', 'c45ee0'},{'9e440d', 'd96b0b', 'eb9346'}},
   ['Scrimblo'] = {{'ffffff', '000000', '000000'}},
   ['scrimgoober'] = {{'ffffff', '000000', '000000'}},

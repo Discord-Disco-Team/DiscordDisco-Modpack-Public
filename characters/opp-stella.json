@@ -53,7 +53,7 @@
 	"no_antialiasing": false,
 	"image": "characters/pl-stella",
 	"position": [750, 410],
-	"healthicon": "stella",
+	"healthicon": "stellatoriel",
 	"flip_x": true,
 	"healthbar_colors": [255, 0, 255],
 	"camera_position": [-500, -280],
