@@ -6133,9 +6133,9 @@
 				65027.9329608939,
 				[
 					[
-						"Alter Visibility",
-						"camGame",
-						"false"
+						"whiteflash",
+						"",
+						""
 					]
 				]
 			],
@@ -6146,6 +6146,11 @@
 						"Hide Hud",
 						"1",
 						""
+					],
+					[
+						"Alter Visibility",
+						"camGame",
+						"false"
 					]
 				]
 			],
@@ -6158,19 +6163,9 @@
 						""
 					],
 					[
-						"Alter Visibility",
-						"camGame",
-						"true"
-					],
-					[
 						"Set Cam Zoom",
 						"0.4",
 						""
-					],
-					[
-						"Change Character",
-						"BF",
-						"luifann-tweaker"
 					],
 					[
 						"Change Character",
@@ -6181,6 +6176,11 @@
 						"Hide Hud",
 						"2",
 						""
+					],
+					[
+						"Alter Visibility",
+						"camGame",
+						"true"
 					]
 				]
 			],
@@ -6220,7 +6220,7 @@
 					[
 						"HUDRotato",
 						"0.05",
-						"-30"
+						"30"
 					],
 					[
 						"Cinema_Bars",

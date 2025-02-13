@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Eye.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Eye0001" x="1068" y="706" width="46" height="29" frameX="-433" frameY="-230" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0002" x="951" y="706" width="117" height="54" frameX="-404" frameY="-209" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0003" x="951" y="622" width="195" height="84" frameX="-383" frameY="-180" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0004" x="951" y="530" width="220" height="92" frameX="-375" frameY="-171" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0005" x="951" y="326" width="227" height="102" frameX="-372" frameY="-162" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0006" x="951" y="428" width="225" height="102" frameX="-372" frameY="-162" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0007" x="951" y="218" width="230" height="108" frameX="-369" frameY="-157" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0008" x="951" y="0" width="231" height="109" frameX="-367" frameY="-155" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0009" x="709" y="494" width="234" height="111" frameX="-364" frameY="-155" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0010" x="951" y="109" width="231" height="109" frameX="-366" frameY="-155" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0011" x="713" y="641" width="231" height="110" frameX="-368" frameY="-153" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0012" x="479" y="641" width="234" height="163" frameX="-366" frameY="-136" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0013" x="242" y="641" width="237" height="198" frameX="-363" frameY="-111" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0014" x="0" y="641" width="242" height="230" frameX="-360" frameY="-82" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0015" x="245" y="395" width="241" height="235" frameX="-360" frameY="-71" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0016" x="0" y="395" width="245" height="246" frameX="-357" frameY="-65" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0017" x="709" y="249" width="238" height="245" frameX="-362" frameY="-66" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0018" x="709" y="0" width="242" height="249" frameX="-361" frameY="-65" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0019" x="0" y="395" width="245" height="246" frameX="-357" frameY="-65" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0020" x="709" y="249" width="238" height="245" frameX="-362" frameY="-66" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0021" x="709" y="0" width="242" height="249" frameX="-361" frameY="-65" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0022" x="709" y="249" width="238" height="245" frameX="-362" frameY="-66" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0023" x="0" y="395" width="245" height="246" frameX="-357" frameY="-65" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0024" x="709" y="0" width="242" height="249" frameX="-361" frameY="-65" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0025" x="0" y="395" width="245" height="246" frameX="-357" frameY="-65" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0026" x="709" y="249" width="238" height="245" frameX="-362" frameY="-66" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0027" x="367" y="0" width="342" height="316" frameX="-261" frameY="2" frameWidth="640" frameHeight="640"/>
+	<SubTexture name="Eye0028" x="0" y="0" width="367" height="395" frameX="-235" frameY="2" frameWidth="640" frameHeight="640"/>
+</TextureAtlas>
