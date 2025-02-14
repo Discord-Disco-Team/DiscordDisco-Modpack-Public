@@ -1,8 +1,8 @@
 {
 	"name": "Discord Disco v2.5",
-	"description": "Discord Disco: THE OVERHAUL UPDATE, Rap against 5 different gay teenagers in this awesome FNF Mod!",
+	"description": "Ough im so big and rotund",
 	"restart": true,
-	"runsGlobally": false,
+	"runsGlobally": true,
 	"color": [170, 0, 255],
 	"discordRPC": "1291146966688075898" 
 }
