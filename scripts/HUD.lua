@@ -75,7 +75,7 @@ end
     --end
   --end
 
-  --longOugh = # Oops
+  --longOugh = #Oops
 
   --if found == false and Truefella == true then
     --saveFile('data/extra.txt', songName..',')

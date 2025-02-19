@@ -10,7 +10,7 @@ function onCreate()
     objectPlayAnimation('hungry', 'dance', false)
     setScrollFactor('hungry', 0.9, 0.9)
 
-	makeLuaSprite('guys', 'guys', -900, 75)
+	makeLuaSprite('guys', 'guys', -700, 75)
 	setLuaSpriteScrollFactor('guys', 1.0, 1.0)
 	scaleObject('guys', 2, 2)
 	
@@ -22,18 +22,16 @@ function onCreate()
 end
 
 function onUpdate()
-
 	if curStep == 1024 then
 		setProperty('guys.alpha', 1)
-		doTweenY('uptween', 'guys', 40, 0.5, 'expoInOut')
+		doTweenY('uptween', 'guys', 40, 0.3, 'expoInOut')
 	end
-	
 end
 
 function onTweenCompleted(tag)
 	if tag == 'uptween' then
-		doTweenY('downtween', 'guys', 60, 0.5, 'expoInOut')
+		doTweenY('downtween', 'guys', 60, 0.1, 'expoInOut')
 	elseif tag == 'downtween' then
-		doTweenY('uptween', 'guys', 40, 0.5, 'expoInOut')
+		doTweenY('uptween', 'guys', 40, 0.3, 'expoInOut')
 	end
 end
