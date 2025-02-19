@@ -1,18 +1,39 @@
 function onCreate()
 	-- background shit
 	
-	makeLuaSprite('feddyland', 'feddyland', -900, 75);
-	setLuaSpriteScrollFactor('feddyland', 1.0, 1.0);
-	scaleObject('feddyland', 2, 2);
+	makeLuaSprite('feddyland', 'feddyland', -900, 75)
+	setLuaSpriteScrollFactor('feddyland', 1.0, 1.0)
+	scaleObject('feddyland', 2, 2)
         
-        makeAnimatedLuaSprite('hungry', 'hungry', -250, 250)
+    makeAnimatedLuaSprite('hungry', 'hungry', -250, 250)
 	addAnimationByPrefix('hungry', 'dance', 'idle', 12 , true)
-        objectPlayAnimation('hungry', 'dance', false)
-        setScrollFactor('hungry', 0.9, 0.9);
+    objectPlayAnimation('hungry', 'dance', false)
+    setScrollFactor('hungry', 0.9, 0.9)
 
+	makeLuaSprite('guys', 'guys', -900, 75)
+	setLuaSpriteScrollFactor('guys', 1.0, 1.0)
+	scaleObject('guys', 2, 2)
 	
-	addLuaSprite('feddyland', false);
-	addLuaSprite('hungry', false);
+	addLuaSprite('feddyland', false)
+	addLuaSprite('guys', false)
+	addLuaSprite('hungry', false)
+	setProperty('guys.alpha', 0)
+
+end
+
+function onUpdate()
+
+	if curStep == 1024 then
+		setProperty('guys.alpha', 1)
+		doTweenY('uptween', 'guys', 40, 0.5, 'expoInOut')
+	end
 	
-	close(true); --For performance reasons, close this script once the stage is fully loaded, as this script won't be used anymore after loading the stage
+end
+
+function onTweenCompleted(tag)
+	if tag == 'uptween' then
+		doTweenY('downtween', 'guys', 60, 0.5, 'expoInOut')
+	elseif tag == 'downtween' then
+		doTweenY('uptween', 'guys', 40, 0.5, 'expoInOut')
+	end
 end
