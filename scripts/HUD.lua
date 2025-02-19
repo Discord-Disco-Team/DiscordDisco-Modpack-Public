@@ -58,7 +58,31 @@ function onGameOver()
   if isAchievementUnlocked('hundreddead') == false and keyJustPressed('reset') == false then
     addAchievementScore('hundreddead')
   end
-end
+end 
+
+--function onEndSong()
+  --if misses == 0 and not chartingMode and not practiceMode then
+    --Truefella = true
+  --end
+
+  --TextTest = getTextFromFile('data/extra.txt')
+  --Oops = stringSplit(TextTest, ',')
+  --found = false
+
+  --for _, Oops in pairs(Oops) do
+    --if Oops == songName then
+      --found = true
+    --end
+  --end
+
+  --longOugh = # Oops
+
+  --if found == false and Truefella == true then
+    --saveFile('data/extra.txt', songName..',')
+  --end
+
+  --setAchievementScore('ultimate', longOugh)
+--end
 
 function onCreatePost()
   luaDebugMode = true
