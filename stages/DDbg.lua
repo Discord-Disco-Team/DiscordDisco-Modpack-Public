@@ -22,12 +22,31 @@ function onCreatePost()
 		scaleObject("front", 2.5, 2.5)
 		setScrollFactor("front", 1, 1)
 
+		makeLuaSprite("meter", "GOONMETER", -960, -560)
+		scaleObject("meter", 2.5, 2.6)
+		setScrollFactor("meter", 0, 0)
+		setProperty("meter.alpha", 0)
+
+		addLuaSprite("meter", true)
         addLuaSprite("sky", false)
         addLuaSprite("stars", false)
         addLuaSprite("back", false)
         addLuaSprite("stage", false)
         addLuaSprite("front", true)
+end
 
+function onUpdate()
+	if songName == "Goontastic" then
+		if curStep == 1 then
+		removeLuaSprite("front", false)
+		doTweenAlpha("exit", "meter", 1, 3, "expoOut")
+		end
+
+		if curStep == 124 then
+		setProperty("meter.alpha", 0)
+		addLuaSprite("front", true)
+		end
+	end
 end
 
 function onBeatHti()

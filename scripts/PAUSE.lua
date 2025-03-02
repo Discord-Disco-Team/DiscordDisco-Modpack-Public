@@ -33,6 +33,8 @@ local splashText = {
 'Go play PolandBall Fonkin merow meow :3c',
 'Im letsing my go!!!!!',
 'Boar BBC.',
+'Why does iron become netherite in nitro, only gold can become netherite smh.',
+'I SLAP MY MEAT ON MY PS5!!!',
 
 };
 

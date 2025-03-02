@@ -360,6 +360,16 @@
 						""
 					]
 				]
+			],
+			[
+				122703.488372093,
+				[
+					[
+						"Window_position_randomizer",
+						"",
+						"return"
+					]
+				]
 			]
 		]
 	}

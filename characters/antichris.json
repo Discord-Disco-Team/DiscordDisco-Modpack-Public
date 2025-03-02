@@ -1,67 +1,67 @@
 {
 	"animations": [
 		{
-			"offsets": [
-				130,
-				266
-			],
 			"loop": false,
-			"fps": 24,
+			"offsets": [
+				150,
+				132
+			],
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
+			"fps": 24,
+			"name": "left",
+			"indices": []
 		},
 		{
-			"offsets": [
-				83,
-				236
-			],
 			"loop": false,
-			"fps": 24,
+			"offsets": [
+				356,
+				164
+			],
 			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
+			"fps": 24,
+			"name": "down",
+			"indices": []
 		},
 		{
-			"offsets": [
-				134,
-				328
-			],
 			"loop": false,
-			"fps": 24,
+			"offsets": [
+				101,
+				298
+			],
 			"anim": "singUP",
-			"indices": [],
-			"name": "up"
+			"fps": 24,
+			"name": "up",
+			"indices": []
 		},
 		{
-			"offsets": [
-				69,
-				301
-			],
 			"loop": false,
-			"fps": 24,
+			"offsets": [
+				87,
+				162
+			],
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
+			"fps": 24,
+			"name": "right",
+			"indices": []
 		},
 		{
-			"offsets": [
-				107,
-				319
-			],
 			"loop": false,
-			"fps": 24,
+			"offsets": [
+				270,
+				226
+			],
 			"anim": "idle",
-			"indices": [],
-			"name": "idle"
+			"fps": 24,
+			"name": "idle",
+			"indices": []
 		}
 	],
 	"vocals_file": "Anti",
 	"no_antialiasing": false,
-	"image": "characters/gay-lord",
+	"image": "characters/anti remake",
 	"position": [
-		30,
-		470
+		50,
+		350
 	],
 	"healthicon": "gay",
 	"flip_x": false,
@@ -71,10 +71,10 @@
 		240
 	],
 	"camera_position": [
-		-50,
-		-190
+		-130,
+		-140
 	],
 	"sing_duration": 6.1,
-	"scale": 1,
+	"scale": 1.1,
 	"_editor_isPlayer": false
 }
