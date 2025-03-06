@@ -19,7 +19,8 @@
 				255,
 				0,
 				195
-			]
+			],
+			"Nitro Remix"
 		],
 		[
 			"Stainless nitro",
@@ -28,7 +29,18 @@
 				60,
 				0,
 				135
-			]
+			],
+			"Nitro Remix"
+		],
+		[
+			"Moderator nitro",
+			"nitrocorn",
+			[
+				60,
+				0,
+				135
+			],
+			"Nitro Remix"
 		]
 	],
 	"weekCharacters": [

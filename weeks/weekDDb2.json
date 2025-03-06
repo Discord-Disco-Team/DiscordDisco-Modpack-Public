@@ -1,0 +1,40 @@
+{
+	"storyName": "Artist Anarchy",
+	"difficulties": "Basic",
+	"hideFreeplay": true,
+	"weekBackground": "Mweek1",
+	"weekBefore": "WeekDD2",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"Super Epic",
+			"dad",
+			[
+				240,
+				160,
+				20
+			]
+		],
+		[
+			"Effed Up",
+			"lotus",
+			[
+				100,
+				100,
+				115
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"weekName": "Disco"
+}

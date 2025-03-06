@@ -18,7 +18,8 @@
 				200,
 				200,
 				160
-			]
+			],
+			"Freeplay Exclusive"
 		],
 		[
 			"Catharsis",
@@ -27,43 +28,8 @@
 				160,
 				120,
 				160
-			]
-		],
-		[
-			"Midcord",
-			"midlol",
-			[
-				160,
-				80,
-				100
-			]
-		],
-		[
-			"Bouncy",
-			"charles",
-			[
-				60,
-				120,
-				80
-			]
-		],
-		[
-			"Lore",
-			"luigilore",
-			[
-				100,
-				60,
-				80
-			]
-		],
-		[
-			"Infineighbor",
-			"Corn",
-			[
-				206,
-				173,
-				133
-			]
+			],
+			"Freeplay Exclusive"
 		],
 		[
 			"17cucks",
@@ -72,7 +38,8 @@
 				235,
 				255,
 				253
-			]
+			],
+			"Freeplay Exclusive"
 		],
 		[
 			"Gift-Code",
@@ -81,16 +48,68 @@
 				235,
 				255,
 				253
-			]
+			],
+			"Freeplay Exclusive"
+		],
+		[
+			"404",
+			"dad",
+			[
+				235,
+				255,
+				253
+			],
+			"Freeplay Exclusive"
+		],
+		[
+			"Midcord",
+			"midlol",
+			[
+				160,
+				80,
+				100
+			],
+			"Collaboration"
+		],
+		[
+			"Bouncy",
+			"charles",
+			[
+				60,
+				120,
+				80
+			],
+			"Collaboration"
 		],
 		[
 			"Goontastic",
-			"dad",
+			"boner",
 			[
 				240,
 				240,
 				240
-			]
+			],
+			"Collaboration"
+		],
+		[
+			"Lore",
+			"luigilore",
+			[
+				100,
+				60,
+				80
+			],
+			"Remix"
+		],
+		[
+			"Infineighbor",
+			"Corn",
+			[
+				206,
+				173,
+				133
+			],
+			"Remix"
 		]
 	],
 	"weekCharacters": [

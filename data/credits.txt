@@ -5,6 +5,10 @@ Nina.Northen::credit-nina::Co-Director / Programmer / Composer / Artist / Animat
 
 SE-Ironed::credit-iron::VA / Owner of Ironed::https://twitter.com/SEironed::3affff
 Cornstarch Crusader::credit-chris::VA / Owner of Cornstarch::https://twitter.com/DanteWacky::ffffff
+Trashboat::credit-trash::VA / Owner of Trashboat::::3affff
+Landon::credit-cray::VA / Owner of Cray::::ffffff
+Dabcat::credit-cat::VA / Owner of Dabcat::::3affff
+
 
 Abicus_NULL::credit-abicus::Programmer / Composer / Artist / Animator::https://twitter.com/AnilmkyNikko::ff1566
 Fizzy::credit-fizzyflux::Programmer / Composer::https://twitter.com/prodfizzy::ff1e38
@@ -19,6 +23,8 @@ MissMisty11::credit-misty::Artist / Animator / Nina's Bunny::https://twitter.com
 NiceSuperdash::credit-nice::Moral Support / Artist / Video Editor::https://twitter.com/NiceSuperDash::9dd9ff
 GoidSliver::credit-goid::Funny Fella / Composer / Artist / Video Maker::https://twitter.com/NiceSuperDash::ffffff
 DevilishFox_::credit-devilish::Charter / Programmer::https://twitter.com/DevilishFox82::4f3fc9
+Lime_Glitch::credit-lime::BG Artist::https://twitter.com/AzaleaTransfem::ffffff
+Elizabeth::credit-eliza::BG Artist::https://twitter.com/ShatteredS0u1::ffffff
 PlatexReal::credit-platex::Musician::https://twitter.com/platexreal::96d7db
 ScreenTheGoo::credit-screen::Artist / Faggot::https://twitter.com/ScreenTheGoo::58e8ff
 AidenDrawzStuff::credit-aiden::Artist::https://x.com/AidenDrawzStuff::0c50d8

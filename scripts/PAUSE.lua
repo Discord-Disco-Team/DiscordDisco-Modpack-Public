@@ -1,4 +1,4 @@
-local pauseMusic = 'breakfast'
+local pauseMusicLUA = pauseMusic
 local txtFont = 'windows.ttf'
 local songEnd = 90
 local splashText = {
@@ -28,19 +28,23 @@ local splashText = {
 'Oh my god I cant believe im in Discord Disco',
 'Elephant greenscreen effect',
 'Jackie stop talking about your penis',
-'Canon fact: Scrimblo can eat himself',
 'dinkleberg dishsoap',
 'Go play PolandBall Fonkin merow meow :3c',
 'Im letsing my go!!!!!',
 'Boar BBC.',
+'Yai mem',
 'Why does iron become netherite in nitro, only gold can become netherite smh.',
 'I SLAP MY MEAT ON MY PS5!!!',
+'Fun Fact: Scrimblo tastes good when cooked in butter',
+'Fun Fact: The Discord Metropoliatin Area is as large as Texas. So many servers!',
+'Fun Fact: Ironed has a masters degree in /srs',
+'Fun Fact: Mallow is the one who runs the Metro! ...wdym you dont know who that is'
 
 };
 
 
 function onCreate()
-    precacheSound(pauseMusic)
+    precacheSound(pauseMusicLUA)
     precacheSound('scrollMenu')
     precacheSound('clickText')
 
@@ -69,14 +73,14 @@ function onPause()
 end
 function onCustomSubstateCreate(name)
     if name == 'pauseState' then
-        playSound(pauseMusic, 0, 'pauseSongTag')
+        playSound(pauseMusicLUA, 0, 'pauseSongTag')
         soundFadeIn('pauseSongTag', 15)
         runTimer('loopPauseTag', songEnd, 0)
     end
 end
 function onCustomSubstateSoundFinished(name)
     if name == 'pauseState' then
-        playSound(pauseMusic, 1, 'pauseSongTag')
+        playSound(pauseMusicLUA, 1, 'pauseSongTag')
         runTimer('loopPauseTag', songEnd, 0)
     end
 end
@@ -93,7 +97,7 @@ function onCustomSubstateCreatePost(name)
     doTweenAlpha("bgalpha", "bgFade", 0.9, 0.4, 'linear')
 
     doTweenAlpha('splashTxtAlpha', 'splashTxt', 1, 0.5, 'linear')
-    doTweenY("splashTxtMove", "splashTxt", 600, 0.5, 'sineOut')
+    doTweenY("splashTxtMove", "splashTxt", 550, 0.5, 'sineOut')
     setTextString('splashTxt', splashText[getRandomInt(1, #splashText)])
 
     makeLuaText('resumeTxt', 'Continue Game', 0, -200, 50)
@@ -165,7 +169,7 @@ end
 
 function onCustomSubstateTimerCompleted(tag, loops, loopsLeft)
 	if tag == 'loopPauseTag' then
-        playSound(pauseMusic, 1, 'pauseSongTag')
+        playSound(pauseMusicLUA, 1, 'pauseSongTag')
 	end
 end
 
@@ -214,7 +218,7 @@ function onCustomSubstateUpdatePost(name)
                 game.vocals.volume = 0;
                 MusicBeatState.switchState(new OptionsState());
                 if (ClientPrefs.data.pauseMusic != 'None') {
-                    FlxG.sound.playMusic(Paths.music(Paths.formatToSongPath(ClientPrefs.data.pauseMusic)), game.modchartSounds('pauseMusic').volume);
+                    FlxG.sound.playMusic(Paths.music(ClientPrefs.data.pauseMusic), game.modchartSounds('pauseMusic').volume);
                     FlxTween.tween(FlxG.sound.music, {volume: 1}, 0.8);
                     FlxG.sound.music.time = game.modchartSounds('pauseMusic').time;
                 }
@@ -241,7 +245,7 @@ function onCustomSubstateUpdatePost(name)
                 game.vocals.volume = 0;
                 MusicBeatState.switchState(new AchievementsMenuState());
                 if (ClientPrefs.data.pauseMusic != 'None') {
-                    FlxG.sound.playMusic(Paths.music(Paths.formatToSongPath(ClientPrefs.data.pauseMusic)), game.modchartSounds('pauseMusic').volume);
+                    FlxG.sound.playMusic(Paths.music(ClientPrefs.data.pauseMusic), game.modchartSounds('pauseMusic').volume);
                     FlxTween.tween(FlxG.sound.music, {volume: 1}, 0.8);
                     FlxG.sound.music.time = game.modchartSounds('pauseMusic').time;
                 }
@@ -365,7 +369,7 @@ end
 
 function onTimerCompleted(tag, loops, loopsLeft)
 	if tag == 'loopPauseTag' then
-		playSound(pauseMusic, 1, 'pauseSongTag')
+		playSound(pauseMusicLUA, 1, 'pauseSongTag')
 	end
 end
 
