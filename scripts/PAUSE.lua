@@ -1,6 +1,5 @@
 local pauseMusicLUA = pauseMusic
 local txtFont = 'windows.ttf'
-local songEnd = 90
 local splashText = {
 
 'wawawawawawawa', 
@@ -75,9 +74,15 @@ function onCustomSubstateCreate(name)
     if name == 'pauseState' then
         playSound(pauseMusicLUA, 0, 'pauseSongTag')
         soundFadeIn('pauseSongTag', 15)
-        runTimer('loopPauseTag', songEnd, 0)
     end
 end
+
+function onSoundFinished(tag)
+    if tag == 'pauseSongTag' then
+    playSound(pauseMusicLUA, 1, 'pauseSongTag')
+    end
+end
+
 function onCustomSubstateSoundFinished(name)
     if name == 'pauseState' then
         playSound(pauseMusicLUA, 1, 'pauseSongTag')
@@ -89,7 +94,6 @@ function onCustomSubstateUpdate(name)
         closePause()
     end
 end
-
 
 function onCustomSubstateCreatePost(name)
     if name == 'pauseState' then
@@ -165,12 +169,6 @@ function onCustomSubstateCreatePost(name)
     playSound('clickText', 0.5)
 
     end
-end
-
-function onCustomSubstateTimerCompleted(tag, loops, loopsLeft)
-	if tag == 'loopPauseTag' then
-        playSound(pauseMusicLUA, 1, 'pauseSongTag')
-	end
 end
 
 function onCustomSubstateUpdatePost(name)
@@ -365,12 +363,6 @@ function onCustomSubstateUpdatePost(name)
 	        playSound('scrollMenu')
         end
     end
-end
-
-function onTimerCompleted(tag, loops, loopsLeft)
-	if tag == 'loopPauseTag' then
-		playSound(pauseMusicLUA, 1, 'pauseSongTag')
-	end
 end
 
 optionSelected = 1
