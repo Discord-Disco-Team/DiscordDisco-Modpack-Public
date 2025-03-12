@@ -10,11 +10,5 @@ function onCreate()
 	scaleObject('feddyland', 3, 3);
 
 	addLuaSprite('Scimblstage', false);
-end
-
-function onStepHit()
-	if curStep == 1400 then
-		removeLuaSprite('Scimblstage', false);
-		addLuaSprite('feddyland', false);
-	end
+	close(true);
 end

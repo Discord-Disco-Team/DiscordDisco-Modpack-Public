@@ -1,0 +1,87 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [308, 315],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [308, 315],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "lMiss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [150, 219],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [150, 219],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "dMiss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [125, 387],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [125, 387],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "uMiss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [150, 365],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [150, 365],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "rMiss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [183, 389],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": []
+		}
+	],
+	"vocals_file": "Lui",
+	"no_antialiasing": false,
+	"image": "characters/ttfan",
+	"position": [150, 450],
+	"healthicon": "Luitweak",
+	"flip_x": true,
+	"healthbar_colors": [19, 147, 130],
+	"camera_position": [300, -240],
+	"sing_duration": 6.1,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

@@ -1,0 +1,26 @@
+{
+	"song": {
+		"events": [
+			[
+				123666.666666667,
+				[
+					[
+						"Change Character",
+						"dad",
+						"saul"
+					]
+				]
+			],
+			[
+				125555.555555556,
+				[
+					[
+						"Change Character",
+						"bf",
+						"eduardobf"
+					]
+				]
+			]
+		]
+	}
+}

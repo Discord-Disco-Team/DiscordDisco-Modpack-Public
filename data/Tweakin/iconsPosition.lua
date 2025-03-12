@@ -20,7 +20,7 @@ function onUpdate()
         setProperty('dad.alpha', 1)
         setProperty('health', 1)
         if getProperty("boyfriend.curCharacter") == 'luifann-player' then
-        triggerEvent('Change Character', 'bf', 'luifann-tweaker')
+        triggerEvent('Change Character', 'bf', 'ttfan')
         end
     end
     

@@ -56,6 +56,26 @@
 			],
 			"Old Versions"
 		]
+		[
+			"Pull-up old",
+			"trash",
+			[
+				60,
+				60,
+				195
+			],
+			"Old Versions"
+		]
+		[
+			"Crayzy old",
+			"didez",
+			[
+				60,
+				60,
+				195
+			],
+			"Old Versions"
+		]
 	],
 	"hideStoryMode": true,
 	"weekName": "Disco"
