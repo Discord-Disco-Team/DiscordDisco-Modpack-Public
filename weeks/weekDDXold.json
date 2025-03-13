@@ -24,7 +24,7 @@
 				60,
 				195
 			],
-			"Old Versions"
+			"Legacy"
 		],
 		[
 			"Lets-a-go old",
@@ -34,7 +34,7 @@
 				60,
 				195
 			],
-			"Old Versions"
+			"Legacy"
 		],
 		[
 			"Cracker old",
@@ -44,7 +44,7 @@
 				60,
 				195
 			],
-			"Old Versions"
+			"Legacy"
 		],
 		[
 			"Gaylord old",
@@ -54,7 +54,7 @@
 				60,
 				195
 			],
-			"Old Versions"
+			"Legacy"
 		]
 		[
 			"Pull-up old",
@@ -64,7 +64,7 @@
 				60,
 				195
 			],
-			"Old Versions"
+			"Legacy"
 		]
 		[
 			"Crayzy old",
@@ -74,7 +74,7 @@
 				60,
 				195
 			],
-			"Old Versions"
+			"Legacy"
 		]
 	],
 	"hideStoryMode": true,
