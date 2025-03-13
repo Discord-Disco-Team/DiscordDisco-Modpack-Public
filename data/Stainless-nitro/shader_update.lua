@@ -3,7 +3,7 @@ function onCreate()
 
     makeLuaSprite('caShader', '', 0, 0);
     setSpriteShader('caShader', 'HeatwaveShader');
-    setShaderFloat('caShader', 'amount', -0.2);
+    --setShaderFloat('caShader', 'amount', -0.2);
 
     makeLuaSprite('heatwaveShader', '', 0, 0);
     setSpriteShader('heatwaveShader', 'HeatwaveShader');
