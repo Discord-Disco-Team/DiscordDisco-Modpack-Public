@@ -19,7 +19,8 @@
 				200,
 				160
 			],
-			"Freeplay Exclusive"
+			"Freeplay Exclusive",
+			"Freeplay"
 		],
 		[
 			"Catharsis",
@@ -29,7 +30,8 @@
 				120,
 				160
 			],
-			"Freeplay Exclusive"
+			"Freeplay Exclusive",
+			"Freeplay"
 		],
 		[
 			"17cucks",
@@ -39,7 +41,8 @@
 				255,
 				253
 			],
-			"Freeplay Exclusive"
+			"Freeplay Exclusive",
+			"Freeplay"
 		],
 		[
 			"Gift-Code",
@@ -49,7 +52,8 @@
 				255,
 				253
 			],
-			"Freeplay Exclusive"
+			"Freeplay Exclusive",
+			"Freeplay"
 		],
 		[
 			"404",
@@ -59,7 +63,8 @@
 				255,
 				253
 			],
-			"Freeplay Exclusive"
+			"Freeplay Exclusive",
+			"Freeplay"
 		],
 		[
 			"Midcord",
@@ -69,7 +74,8 @@
 				80,
 				100
 			],
-			"Collaboration"
+			"Collaboration",
+			"Freeplay"
 		],
 		[
 			"Bouncy",
@@ -79,7 +85,8 @@
 				120,
 				80
 			],
-			"Collaboration"
+			"Collaboration",
+			"Freeplay"
 		],
 		[
 			"Goontastic",
@@ -89,7 +96,8 @@
 				240,
 				240
 			],
-			"Collaboration"
+			"Collaboration",
+			"Freeplay"
 		],
 		[
 			"Lore",
@@ -99,7 +107,8 @@
 				60,
 				80
 			],
-			"Remix"
+			"Remix",
+			"Remixs"
 		],
 		[
 			"Infineighbor",
@@ -109,7 +118,8 @@
 				173,
 				133
 			],
-			"Remix"
+			"Remix",
+			"Remixs"
 		]
 	],
 	"weekCharacters": [

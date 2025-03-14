@@ -24,7 +24,8 @@
 				60,
 				195
 			],
-			"Legacy"
+			"Legacy",
+			"Freeplay"
 		],
 		[
 			"Lets-a-go old",
@@ -34,7 +35,8 @@
 				60,
 				195
 			],
-			"Legacy"
+			"Legacy",
+			"Freeplay"
 		],
 		[
 			"Cracker old",
@@ -44,7 +46,8 @@
 				60,
 				195
 			],
-			"Legacy"
+			"Legacy",
+			"Freeplay"
 		],
 		[
 			"Gaylord old",
@@ -54,7 +57,8 @@
 				60,
 				195
 			],
-			"Legacy"
+			"Legacy",
+			"Freeplay"
 		]
 		[
 			"Pull-up old",
@@ -64,7 +68,8 @@
 				60,
 				195
 			],
-			"Legacy"
+			"Legacy",
+			"Freeplay"
 		]
 		[
 			"Crayzy old",
@@ -74,7 +79,8 @@
 				60,
 				195
 			],
-			"Legacy"
+			"Legacy",
+			"Freeplay"
 		]
 	],
 	"hideStoryMode": true,
