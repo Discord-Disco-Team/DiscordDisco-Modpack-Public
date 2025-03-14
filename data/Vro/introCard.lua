@@ -1,10 +1,5 @@
 -- [settings] --
 
-local videoCache = {'goober'}
---put your videoname here to cache it
---example: {'videoname','videoname2'}
---or leave it like that if you do not want to cache it.
-
 local composer = "Furret & Fizzy" -- the song's composer
 local icon = "fizzblo" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
 local disappearBeat = 8 -- the beat on which the card disappears
@@ -14,21 +9,6 @@ local discordSoundVolume = 1.0 -- change this to change the notification sound v
 -- [code] --
 
 function onCreate()
-
-    if #videoCache == 0 then
-
-    else
-        for i = 1,#videoCache do
-            local tag = videoCache[i]..'c'
-            runHaxeCode([[
-            ]]..tag..[[ = new MP4Handler();
-            ]]..tag..[[.playVideo(Paths.video("]]..videoCache[i]..[["));
-            ]]..tag..[[.finishVideo();
-            ]])
-        end
-        --debugPrint('bro the video has been cached!')
-    end
-
     makeLuaSprite("intro-notifbg", "introCard/notifBG", screenWidth + 200, screenHeight - 130)
     setObjectCamera("intro-notifbg", "other")
     addLuaSprite("intro-notifbg", false)

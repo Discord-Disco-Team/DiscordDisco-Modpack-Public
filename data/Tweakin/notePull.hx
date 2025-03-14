@@ -1,11 +1,15 @@
-var easeToUse:(t:Float)->Float = FlxEase.expoIn;
-function onSpawnNote(daNote:Note):Void {
-  if (daNote.mustPress) return;
+var easeToUse:(t:Float) -> Float = FlxEase.expoIn;
 
-  var duration:Float = daNote.strumTime - Conductor.songPosition - 250;
-  if (game.songSpeed < 1) duration *= game.songSpeed;
+function onSpawnNote(daNote:Note):Void
+{
+	if (daNote.mustPress)
+		return;
 
-  daNote.multSpeed = 2;
-  daNote.extraData['MultSpeedTween'] = FlxTween.tween(daNote, {multSpeed: 1}, duration * .001 / game.playbackRate, {ease: easeToUse});
-  return;
+	var duration:Float = daNote.strumTime - Conductor.songPosition - 250;
+	if (game.songSpeed < 1)
+		duration *= game.songSpeed;
+
+	daNote.multSpeed = 2;
+	daNote.extraData['MultSpeedTween'] = FlxTween.tween(daNote, {multSpeed: 1}, duration * .001 / game.playbackRate, {ease: easeToUse});
+	return;
 }
