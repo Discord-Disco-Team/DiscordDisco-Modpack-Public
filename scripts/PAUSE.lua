@@ -173,7 +173,7 @@ end
 
 function onCustomSubstateUpdatePost(name)
     if name == 'pauseState' then
-        if keyboardJustPressed('ENTER') and optionSelected == 1 then
+        if getPropertyFromClass('backend.Controls', 'instance.ACCEPT') and optionSelected == 1 then
             stopSound('pauseSongTag')
             cancelTimer('loopPauseTag')
             closeCustomSubstate();
@@ -202,13 +202,13 @@ function onCustomSubstateUpdatePost(name)
 
         end
 
-        if keyboardJustPressed('ENTER') and optionSelected == 2 then
+        if getPropertyFromClass('backend.Controls', 'instance.ACCEPT') and optionSelected == 2 then
             stopSound('pauseSongTag')
 	        playSound('scrollMenu')
             restartSong(false);
         end
 
-        if keyboardJustPressed('ENTER') and optionSelected == 3 then
+        if getPropertyFromClass('backend.Controls', 'instance.ACCEPT') and optionSelected == 3 then
             runHaxeCode([[
                 import options.OptionsState;
                 import backend.MusicBeatState;
@@ -224,7 +224,7 @@ function onCustomSubstateUpdatePost(name)
             ]])
         end
 
-        if keyboardJustPressed('ENTER') and optionSelected == 4 then
+        if getPropertyFromClass('backend.Controls', 'instance.ACCEPT') and optionSelected == 4 then
             runHaxeCode([[
                 import states.BiosMenuState;
                 import backend.MusicBeatState;
@@ -235,7 +235,7 @@ function onCustomSubstateUpdatePost(name)
             ]])
         end
 
-        if keyboardJustPressed('ENTER') and optionSelected == 5 then
+        if getPropertyFromClass('backend.Controls', 'instance.ACCEPT') and optionSelected == 5 then
             runHaxeCode([[
                 import states.AchievementsMenuState;
                 import backend.MusicBeatState;
@@ -251,7 +251,7 @@ function onCustomSubstateUpdatePost(name)
             ]])
         end
 
-        if keyboardJustPressed('ENTER') and optionSelected == 6 then
+        if getPropertyFromClass('backend.Controls', 'instance.ACCEPT') and optionSelected == 6 then
             stopSound('pauseSongTag')
 	        playSound('scrollMenu')
             exitSong(false);
@@ -348,17 +348,10 @@ function onCustomSubstateUpdatePost(name)
             doTweenX('exitTxtSelect', 'exitTxt', 55, 0.1, 'linear')
         end
 
-        if keyboardJustPressed('W') then
+        if getPropertyFromClass('backend.Controls', 'instance.UI_UP_P') then
             chooseOption(-1)
 	        playSound('scrollMenu')
-        elseif keyboardJustPressed('S') then
-            chooseOption(1)
-	        playSound('scrollMenu')
-        end
-        if keyboardJustPressed('UP') then
-            chooseOption(-1)
-	        playSound('scrollMenu')
-        elseif keyboardJustPressed('DOWN') then
+        elseif getPropertyFromClass('backend.Controls', 'instance.UI_DOWN_P') then
             chooseOption(1)
 	        playSound('scrollMenu')
         end

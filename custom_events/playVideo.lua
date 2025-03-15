@@ -1,8 +1,9 @@
 function onEvent(name, value1, value2)
      if name == 'playVideo' then
-          setObjectCamera(value1, 'camGame')
-          startVideo(value1)
-          setProperty('inCutscene', false);
+          startVideo(value1, false, true)
+          setProperty('inCutscene', false)
+          setObjectCamera('videoCutscene', 'camHUD')
+          setObjectOrder('videoCutscene', 0)
      end
      return Function_Continue
 end

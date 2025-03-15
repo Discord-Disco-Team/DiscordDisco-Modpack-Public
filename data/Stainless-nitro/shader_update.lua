@@ -3,7 +3,6 @@ function onCreate()
 
     makeLuaSprite('caShader', '', 0, 0);
     setSpriteShader('caShader', 'HeatwaveShader');
-    --setShaderFloat('caShader', 'amount', -0.2);
 
     makeLuaSprite('heatwaveShader', '', 0, 0);
     setSpriteShader('heatwaveShader', 'HeatwaveShader');
@@ -13,4 +12,10 @@ function onCreate()
 
         game.camGame.setFilters([filter]);
     ]]);
+end
+
+local timeElapsed = 0
+function onUpdate(elapsed)
+    timeElapsed = timeElapsed + elapsed;
+    setShaderFloat('heatwaveShader', 'iTime', timeElapsed * 0.8);
 end
