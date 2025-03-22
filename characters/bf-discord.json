@@ -61,7 +61,7 @@
 				112,
 				311
 			],
-			"anim": "singLEFtmiss",
+			"anim": "singLEFTmiss",
 			"fps": 24,
 			"name": "lMiss",
 			"indices": []

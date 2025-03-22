@@ -36,7 +36,7 @@
 			],
 			"indices": [],
 			"fps": 12,
-			"anim": "singLEFtmiss",
+			"anim": "singLEFTmiss",
 			"loop": false,
 			"name": "singLEFTmiss"
 		},
