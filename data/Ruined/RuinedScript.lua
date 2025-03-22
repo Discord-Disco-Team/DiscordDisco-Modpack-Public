@@ -6,6 +6,14 @@ runHaxeCode([[
 	//Example sounds: mods/sounds/intro2-custom.ogg
 ]])
 
+setTimeBarColors('44d844', '2e412e');
+
+local objToMove = {'healthBar', 'timeBar', 'scoreTxt'};
+
+for i=1,#objToMove do 
+	setProperty(objToMove[i]..'.x', getProperty(objToMove[i]..'.x') - 170);
+end
+
 end
 
 function onCountdownTick(a)
@@ -35,11 +43,7 @@ runHaxeCode([[
 
 end
 
-function onCreatePost()
-    setTimeBarColors('44d844', '2e412e');
-end
-
-function onCreate()
+--[[function onCreate()
 makeLuaSprite('', 'Black', -130, -1005)
 addLuaSprite('', false)
 setObjectCamera('', 'camHud')
@@ -51,17 +55,17 @@ addLuaSprite('Black1', false)
 setObjectCamera('Black1', 'camHud')
 scaleObject('Black1', 0.1, 1)
 setScrollFactor('Black1', 1, 1)
-end
+end]]
 
-function onUpdate()
-noteTweenX('Note0', 0,185,0.1, true)
-noteTweenX('Note1', 1,295,0.1, true)
-noteTweenX('Note2', 2,405,0.1, true)
-noteTweenX('Note3', 3,515,0.1, true)
-noteTweenX('Note4', 4,675,0.1, true)
-noteTweenX('Note5', 5,785,0.1, true)
-noteTweenX('Note6', 6,895,0.1, true)
-noteTweenX('Note7', 7,1005,0.1, true)
+function onStartCountdown()
+noteTweenX('Note0', 0,185-170,0.1, true)
+noteTweenX('Note1', 1,295-170,0.1, true)
+noteTweenX('Note2', 2,405-170,0.1, true)
+noteTweenX('Note3', 3,515-170,0.1, true)
+noteTweenX('Note4', 4,675-170,0.1, true)
+noteTweenX('Note5', 5,785-170,0.1, true)
+noteTweenX('Note6', 6,895-170,0.1, true)
+noteTweenX('Note7', 7,1005-170,0.1, true)
 end
 
 function noteMiss(membersIndex, noteData, noteType, isSustainNote)
