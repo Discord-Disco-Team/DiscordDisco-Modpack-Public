@@ -82,6 +82,17 @@
 			"Legacy",
 			"Legacy"
 		]
+		[
+			"Greater Evil",
+			"antchrust",
+			[
+				60,
+				60,
+				195
+			],
+			"Legacy",
+			"Legacy"
+		]
 	],
 	"hideStoryMode": true,
 	"weekName": "Disco"
