@@ -13,6 +13,10 @@ local camlock = false
 local bfturn = false
 local camon = true
 
+function onCreate()
+    setProperty("skipCountdown", true)
+end
+
 function onMoveCamera(focus)
 	if camon == true then
 	if focus == 'boyfriend' then

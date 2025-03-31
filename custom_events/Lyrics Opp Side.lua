@@ -4,7 +4,7 @@ function onEvent(name, value1, value2)
     local var length = tonumber(0 + value2)
     if name == "Lyrics Opp Side" then
 
-        makeLuaText('yappin', 'Lyrics go here!', 900, 200, 615)
+        makeLuaText('yappin', 'Lyrics go here!', 900, 200, 315)
         setTextString('yappin',  '' .. string)
         setTextFont('yappin', 'vcr.ttf')
         setTextColor('yappin', '0xffffff')
