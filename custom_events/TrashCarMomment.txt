@@ -4,5 +4,5 @@ the dodge window
 Type "Close" in the first box to Close
 the dodge window
 
-Second box is how long the car takes
-to reach boyfriend
+If second box is left empty, sounds
+will play
