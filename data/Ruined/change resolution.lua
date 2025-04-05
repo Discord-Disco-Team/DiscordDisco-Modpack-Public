@@ -1,6 +1,4 @@
-luaDebugMode = true;
-
-local lastWindowPositions = {
+--[[local lastWindowPositions = {
 	x = 0;
 	y = 0;
 	width = 0;
@@ -29,13 +27,6 @@ function onCreatePost()
 	setProperty('camGame.x', -170);
 end
 
-function onUpdate()
-	if getPropertyFromClass("openfl.Lib", "application.window.fullscreen") then
-		setPropertyFromClass("openfl.Lib", "application.window.fullscreen", false);
-		setPropertyFromClass("openfl.Lib", "current.stage.stageWidth", 1280 - (170 * 2));
-	end
-end
-
 function onDestroy()
 	setPropertyFromClass("openfl.Lib", "current.stage.stageWidth", 1280);
 	setPropertyFromClass("openfl.Lib", "application.window.x", lastWindowPositions.x);
@@ -44,4 +35,4 @@ function onDestroy()
 	setPropertyFromClass("openfl.Lib", "application.window.height", lastWindowPositions.height);
 	setPropertyFromClass("openfl.Lib", "application.window.fullscreen", lastWindowPositions.fullscreen);
 	setPropertyFromClass("openfl.Lib", "application.window.maximized", lastWindowPositions.maximized);
-end
+end]]
