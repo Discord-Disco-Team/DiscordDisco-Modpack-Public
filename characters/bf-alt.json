@@ -137,7 +137,7 @@
 	"no_antialiasing": false,
 	"image": "characters/Bfalt",
 	"position": [
-		0,
+		40,
 		0
 	],
 	"healthicon": "bf",
@@ -148,7 +148,7 @@
 		212
 	],
 	"camera_position": [
-		260,
+		240,
 		-50
 	],
 	"sing_duration": 4,
