@@ -1,3 +1,9 @@
+function onCreate()
+	if songName == "Gaylord" or "Stainless" or "Stainless-nitro" or "tweakin" then
+		close()
+	end
+end
+
 local json = {}
 local function kind_of(obj)
 	if type(obj) ~= 'table' then return type(obj) end

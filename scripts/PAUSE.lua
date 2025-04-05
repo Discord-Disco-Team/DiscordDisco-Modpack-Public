@@ -43,6 +43,11 @@ local splashText = {
 
 
 function onCreate()
+
+    if hudType ~= "Discord Disco" or songName == "To-Be-Honest" then 
+        close()
+    end
+
     precacheSound(pauseMusicLUA)
     precacheSound('scrollMenu')
     precacheSound('clickText')

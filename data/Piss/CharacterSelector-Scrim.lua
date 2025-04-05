@@ -28,7 +28,7 @@ if not isStoryMode then
             }
         for i = 1, #characters do
             debugPrint(i)
-            addCharacterToList(characters[i])
+            addCharacterToList(characters[i], 'bf')
         end
         makeLuaText("charName", "", 1000, 0, 30)
         setTextSize("charName", 30)
