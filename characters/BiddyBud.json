@@ -1,0 +1,80 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				263,
+				-300
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "biddybud idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				285,
+				-297
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "biddybud right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				269,
+				-305
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "biddybud left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				257,
+				-292
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "biddybud down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				261,
+				-255
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "biddybud up",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/BiddyBud",
+	"position": [
+		120,
+		-50
+	],
+	"healthicon": "Biddy",
+	"flip_x": false,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		-300,
+		350
+	],
+	"sing_duration": 4,
+	"scale": 0.8,
+	"_editor_isPlayer": false
+}

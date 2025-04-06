@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="biddybud.png">
+<SubTexture name="biddybud idle0000" x="1263" y="0" width="354" height="354" frameX="-139" frameY="-195" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud left0000" x="375" y="640" width="409" height="463" frameX="0" frameY="-165" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud left0001" x="784" y="640" width="387" height="385" frameX="-41" frameY="-180" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud down0000" x="0" y="1263" width="405" height="333" frameX="-125" frameY="-264" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud down0001" x="1263" y="354" width="353" height="353" frameX="-151" frameY="-244" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud up0000" x="0" y="0" width="640" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud up0001" x="640" y="0" width="623" height="640" frameX="0" frameY="0" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud up0002" x="0" y="640" width="375" height="623" frameX="-121" frameY="0" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud right0000" x="405" y="1263" width="361" height="295" frameX="-250" frameY="-235" frameWidth="640" frameHeight="640" />
+<SubTexture name="biddybud right0001" x="1263" y="707" width="296" height="318" frameX="-224" frameY="-212" frameWidth="640" frameHeight="640" />
+</TextureAtlas>
