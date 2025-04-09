@@ -2,6 +2,14 @@
 selectedChar = false
 charNum = 1
 
+function onCreate()
+    makeLuaSprite('Selector', 'Selecty')
+    setScrollFactor('Selector', 0, 0)
+    setObjectCamera('Selector', 'hud')
+    screenCenter('Selector')
+    addLuaSprite('Selector')
+end
+
 function onSongStart()
     debugPrint(getProperty("boyfriend.curCharacter"))
 end
@@ -91,6 +99,7 @@ if not isStoryMode then
                 end
                 if keyJustPressed("accept") then
                     triggerEvent("Camera Follow Pos", "", "")
+                    doTweenAlpha('TWEAN', 'Selector', 0, 0.5, 'QuadInOut', 'linear')
                     setProperty("charName.visible", false)
                     selectedChar = true
                     startCountdown()
