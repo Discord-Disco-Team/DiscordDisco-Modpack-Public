@@ -2,14 +2,6 @@
 selectedChar = false
 charNum = 1
 
-function onCreate()
-    makeLuaSprite('Selector', 'Selecty')
-    setScrollFactor('Selector', 0, 0)
-    setObjectCamera('Selector', 'hud')
-    screenCenter('Selector')
-    addLuaSprite('Selector')
-end
-
 function onSongStart()
     debugPrint(getProperty("boyfriend.curCharacter"))
     triggerEvent("Change Character", "2", "no-gf")
@@ -18,6 +10,12 @@ end
 --local luaDebugMode = true
 if not isStoryMode then
     function onCreatePost()
+        makeLuaSprite('Selector', 'Selecty')
+        setScrollFactor('Selector', 0, 0)
+        setObjectCamera('Selector', 'hud')
+        screenCenter('Selector')
+        addLuaSprite('Selector')
+
         triggerEvent("Camera Follow Pos", "700", "400")
         characters = { 
             getProperty("boyfriend.curCharacter"),
