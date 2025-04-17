@@ -10,7 +10,6 @@ Landon::credit-cray::VA / Owner of Cray::::ffffff
 Dabcat::credit-cat::VA / Owner of Dabcat::::3affff
 
 Abicus_NULL::credit-abicus::Programmer / Composer / Artist / Animator::https://twitter.com/AnilmkyNikko::ff1566
-Fizzy::credit-fizzyflux::Programmer / Composer::https://twitter.com/prodfizzy::ff1e38
 Blakkr::credit-blake::Programmer::https://x.com/blakrrlmao::1d9e4a
 Uraysan::credit-uray::Musician / Chromatic Maker::https://twitter.com/uraysan::3755aa
 Fizzysoda::credit-fizzzy::Musician::https://www.youtube.com/channel/UCGgZuwJaOaiTYkUCZnhbZcw::e8384f
