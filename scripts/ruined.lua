@@ -10,7 +10,7 @@ function onUpdate()
          setProperty('allowDebugKeys', true)
       elseif keyJustPressed('debug_1') and not keyPressed('up') or keyJustPressed('debug_2') and not keyPressed('up') then
          -- actual torture
-         loadSong('Ruined')
+         loadSong('Ruined', 0)
          setPropertyFromClass('states.PlayState', 'chartingMode', false)
          setPropertyFromClass('states.PlayState', 'isStoryMode', false)
          setPropertyFromClass('states.PlayState', 'campaignScore', 0)

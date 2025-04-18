@@ -11,6 +11,12 @@ function onCreatePost()
         makeLuaSprite("stage", "GenericStage/stage", -780, -520)
 		scaleObject("stage", 2.6, 2.6)
 		setScrollFactor("stage", 1, 1)
+
+		makeLuaText('fix-lore', 'this is peak btw', 0, 550, 600);
+		setTextSize('fix-lore', 50);
+		setObjectCamera('fix-lore', 'camGame');
+		setScrollFactor("fix-lore", 1, 1)
+		addLuaSprite('fix-lore');
         
         makeAnimatedLuaSprite('back', 'GenericStage/back', -740, -460)
 		addAnimationByPrefix('back', 'back', 'back', 24 , true)
