@@ -1,8 +1,12 @@
 --Script by Teniente Mantequilla#0139--
 
+if cameraEase ~= "Classic" then 
+	close()
+end
+
 --change this ones--
-local camMovement = 7
-local velocity = 2
+local camMovement = 20
+local velocity = 3
 
 --leave this ones alone--
 local campointx = 0
@@ -13,6 +17,7 @@ local camlock = false
 local bfturn = false
 local camon = true
 
+	
 function onMoveCamera(focus)
 	if camon == true then
 	if focus == 'boyfriend' then
@@ -95,5 +100,13 @@ function onUpdate()
 	if camlock and camon == true then
 		setProperty('camFollow.x', camlockx)
 		setProperty('camFollow.y', camlocky)
+	end
+end
+
+function onBeatHit()
+	if songName == 'Boulevard' then
+		if curBeat == 303 then
+			camon = false
+		end
 	end
 end
