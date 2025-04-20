@@ -1,132 +1,132 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "idle",
 			"indices": [
 				2,
 				1,
 				0
-			],
-			"fps": 12,
-			"anim": "idle",
-			"loop": false,
-			"name": "idle"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"indices": [
-				0,
-				1
-			],
-			"fps": 12,
 			"anim": "singLEFT",
-			"loop": false,
-			"name": "singLEFT"
+			"fps": 12,
+			"name": "singLEFT",
+			"indices": [
+				0,
+				1
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"indices": [],
-			"fps": 12,
 			"anim": "singLEFTmiss",
-			"loop": false,
-			"name": "singLEFTmiss"
+			"fps": 12,
+			"name": "singLEFTmiss",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"indices": [
-				0,
-				1
-			],
-			"fps": 12,
 			"anim": "singUP",
-			"loop": false,
-			"name": "singUP"
+			"fps": 12,
+			"name": "singUP",
+			"indices": [
+				0,
+				1
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"indices": [
-				1,
-				0
-			],
-			"fps": 12,
 			"anim": "singUPmiss",
-			"loop": false,
-			"name": "singUPmiss"
+			"fps": 12,
+			"name": "singUPmiss",
+			"indices": [
+				1,
+				0
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"indices": [
-				0,
-				1
-			],
-			"fps": 12,
 			"anim": "singDOWN",
-			"loop": false,
-			"name": "singDOWN"
-		},
-		{
-			"offsets": [
-				540,
-				881
-			],
-			"indices": [
-				1,
-				0
-			],
 			"fps": 12,
-			"anim": "singDOWNmiss",
-			"loop": false,
-			"name": "singDOWNmiss"
-		},
-		{
-			"offsets": [
-				540,
-				881
-			],
+			"name": "singDOWN",
 			"indices": [
 				0,
 				1
-			],
-			"fps": 12,
-			"anim": "singRIGHT",
-			"loop": false,
-			"name": "singRIGHT"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
+			"anim": "singDOWNmiss",
+			"fps": 12,
+			"name": "singDOWNmiss",
 			"indices": [
 				1,
 				0
-			],
-			"fps": 12,
-			"anim": "singRIGHTmiss",
+			]
+		},
+		{
 			"loop": false,
-			"name": "singRIGHTmiss"
+			"offsets": [
+				540,
+				881
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "singRIGHT",
+			"indices": [
+				0,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				540,
+				881
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 12,
+			"name": "singRIGHTmiss",
+			"indices": [
+				1,
+				0
+			]
 		}
 	],
 	"vocals_file": "BF",
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"image": "characters/art-bf",
 	"position": [
 		90,

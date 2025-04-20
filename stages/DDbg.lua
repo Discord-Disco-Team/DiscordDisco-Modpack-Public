@@ -19,12 +19,12 @@ function onCreatePost()
 		addLuaSprite('fix-lore');
         
         makeAnimatedLuaSprite('back', 'GenericStage/back', -740, -460)
-		addAnimationByPrefix('back', 'back', 'back', 24 , true)
+		addAnimationByPrefix('back', 'back', 'back', 24 , false)
 		scaleObject("back", 2.5, 2.5)
 		setScrollFactor("back", 1, 1)
 
         makeAnimatedLuaSprite('front', 'GenericStage/front', -740, -490)
-		addAnimationByPrefix('front', 'idle', 'front', 24 , true)
+		addAnimationByPrefix('front', 'idle', 'front', 24 , false)
 		scaleObject("front", 2.5, 2.5)
 		setScrollFactor("front", 1, 1)
 
@@ -55,7 +55,7 @@ function onUpdate()
 	end
 end
 
-function onBeatHti()
-	playAnim('back', 'back', true)
-	playAnim('front', 'front', true)
+function onBeatHit()
+	playAnim('back', 'back', false)
+	playAnim('front', 'idle', false)
 end

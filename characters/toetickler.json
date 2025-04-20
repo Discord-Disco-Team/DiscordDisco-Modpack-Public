@@ -1,63 +1,75 @@
 {
 	"animations": [
 		{
-			"loop": true,
 			"offsets": [
 				1303,
 				1053
 			],
-			"anim": "idle",
+			"loop": true,
 			"fps": 3,
-			"name": "idle",
-			"indices": []
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				1285,
 				1053
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 12,
-			"name": "singLEFT",
-			"indices": [1,0]
+			"anim": "singLEFT",
+			"indices": [
+				1,
+				0
+			],
+			"name": "singLEFT"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				1303,
 				1073
 			],
-			"anim": "singDOWN",
+			"loop": false,
 			"fps": 12,
-			"name": "singDOWN",
-			"indices": [1,0]
+			"anim": "singDOWN",
+			"indices": [
+				1,
+				0
+			],
+			"name": "singDOWN"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				1303,
 				1053
 			],
-			"anim": "singUP",
+			"loop": false,
 			"fps": 12,
-			"name": "singUP",
-			"indices": [1,0]
+			"anim": "singUP",
+			"indices": [
+				1,
+				0
+			],
+			"name": "singUP"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				1313,
 				1053
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 12,
-			"name": "singRIGHT",
-			"indices": [1,0]
+			"anim": "singRIGHT",
+			"indices": [
+				1,
+				0
+			],
+			"name": "singRIGHT"
 		}
 	],
 	"vocals_file": "",
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"image": "characters/toetickler",
 	"position": [
 		300,

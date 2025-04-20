@@ -1,25 +1,25 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				-188,
 				88
 			],
-			"anim": "idle",
+			"loop": false,
 			"fps": 24,
-			"name": "idle",
+			"anim": "idle",
 			"indices": [
 				1,
 				1,
 				2,
 				0,
 				0
-			]
+			],
+			"name": "idle"
 		}
 	],
 	"vocals_file": "",
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"image": "characters/iron-girl",
 	"position": [
 		-140,

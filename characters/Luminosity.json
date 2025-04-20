@@ -1,129 +1,129 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				-58,
 				-123
 			],
-			"loop": false,
-			"fps": 12,
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
+			"fps": 12,
+			"name": "left",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-40,
 				-120
 			],
-			"loop": false,
-			"fps": 12,
 			"anim": "singUP",
-			"indices": [],
-			"name": "up"
+			"fps": 12,
+			"name": "up",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-42,
 				-126
 			],
-			"loop": false,
-			"fps": 12,
 			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
+			"fps": 12,
+			"name": "down",
+			"indices": []
 		},
 		{
+			"loop": true,
 			"offsets": [
 				-61,
 				-128
 			],
-			"loop": true,
-			"fps": 4,
 			"anim": "idle",
-			"indices": [],
-			"name": "idle"
+			"fps": 4,
+			"name": "idle",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-32,
 				-131
 			],
-			"loop": false,
-			"fps": 12,
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
+			"fps": 12,
+			"name": "right",
+			"indices": []
 		},
 		{
-			"loop": true,
 			"offsets": [
 				-38,
 				-132
 			],
-			"anim": "wave",
+			"loop": true,
 			"fps": 8,
-			"name": "wave",
-			"indices": []
+			"anim": "wave",
+			"indices": [],
+			"name": "wave"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-48,
 				-130
 			],
-			"anim": "hey",
+			"loop": false,
 			"fps": 12,
-			"name": "hey",
-			"indices": []
+			"anim": "hey",
+			"indices": [],
+			"name": "hey"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-58,
 				-123
 			],
-			"anim": "singLEFTmiss",
+			"loop": false,
 			"fps": 12,
-			"name": "missleft",
-			"indices": []
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "missleft"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-40,
 				-120
 			],
-			"anim": "singUPmiss",
+			"loop": false,
 			"fps": 12,
-			"name": "missup",
-			"indices": []
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "missup"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-42,
 				-126
 			],
-			"anim": "singDOWNmiss",
+			"loop": false,
 			"fps": 12,
-			"name": "missdown",
-			"indices": []
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "missdown"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				-32,
 				-131
 			],
-			"anim": "singRIGHTmiss",
+			"loop": false,
 			"fps": 12,
-			"name": "missright",
-			"indices": []
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "missright"
 		}
 	],
 	"vocals_file": "",
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"image": "characters/Luminosity",
 	"position": [
 		-120,

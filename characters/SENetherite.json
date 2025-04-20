@@ -1,124 +1,128 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				197,
 				11
 			],
-			"anim": "Hey",
+			"loop": false,
 			"fps": 12,
-			"name": "Hey",
+			"anim": "Hey",
+			"indices": [],
+			"name": "Hey"
+		},
+		{
+			"offsets": [
+				170,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [
+				0,
+				0,
+				1,
+				1
+			],
+			"name": "singRIGHT"
+		},
+		{
+			"offsets": [
+				200,
+				10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [
+				0,
+				0,
+				1,
+				1
+			],
+			"name": "singDOWN"
+		},
+		{
+			"offsets": [
+				194,
+				21
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [
+				0,
+				0,
+				1,
+				1
+			],
+			"name": "singUP"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				181,
+				10
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "Idle",
 			"indices": []
 		},
 		{
 			"loop": false,
 			"offsets": [
-				170,
-				0
-			],
-			"anim": "singRIGHT",
-			"fps": 24,
-			"name": "singRIGHT",
-			"indices": [
-				0,
-				0,
-				1,
-				1
-			]
-		},
-		{
-			"loop": false,
-			"offsets": [
 				200,
 				10
 			],
-			"anim": "singDOWN",
-			"fps": 24,
-			"name": "singDOWN",
-			"indices": [
-				0,
-				0,
-				1,
-				1
-			]
-		},
-		{
-			"loop": false,
-			"offsets": [
-				194,
-				21
-			],
-			"anim": "singUP",
-			"fps": 24,
-			"name": "singUP",
-			"indices": [
-				0,
-				0,
-				1,
-				1
-			]
-		},
-		{
-			"offsets": [
-				181,
-				10
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "idle",
-			"indices": [],
-			"name": "Idle"
-		},
-		{
-			"offsets": [
-				200,
-				10
-			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWN-alt",
-			"indices": [],
-			"name": "singDOWNalt"
+			"fps": 24,
+			"name": "singDOWNalt",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				190,
 				17
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singLEFT-alt",
-			"indices": [],
-			"name": "singLEFTalt"
+			"fps": 24,
+			"name": "singLEFTalt",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				169,
 				0
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singRIGHT-alt",
-			"indices": [],
-			"name": "singRIGHTalt"
+			"fps": 24,
+			"name": "singRIGHTalt",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				194,
 				21
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singUP-alt",
-			"indices": [],
-			"name": "singUPalt"
+			"fps": 24,
+			"name": "singUPalt",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				197,
 				11
 			],
+			"anim": "hey",
+			"fps": 12,
+			"name": "Hey",
 			"indices": [
 				0,
 				1,
@@ -132,31 +136,27 @@
 				5,
 				5,
 				5
-			],
-			"fps": 12,
-			"anim": "hey",
-			"loop": false,
-			"name": "Hey"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				190,
 				17
 			],
+			"anim": "singLEFT",
+			"fps": 16,
+			"name": "singLEFT",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			],
-			"fps": 16,
-			"anim": "singLEFT",
-			"loop": false,
-			"name": "singLEFT"
+			]
 		}
 	],
 	"vocals_file": "Iron",
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"image": "characters/SENetherite",
 	"position": [
 		150,

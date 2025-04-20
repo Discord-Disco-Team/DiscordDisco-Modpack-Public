@@ -1,12 +1,26 @@
 {
 	"animations": [
 		{
+			"offsets": [
+				258,
+				-19
+			],
+			"loop": true,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [
+				0,
+				1
+			],
+			"name": "idle"
+		},
+		{
 			"loop": true,
 			"offsets": [
 				258,
 				-19
 			],
-			"anim": "idle",
+			"anim": "singLEFT",
 			"fps": 12,
 			"name": "idle",
 			"indices": [
@@ -15,64 +29,50 @@
 			]
 		},
 		{
-			"offsets": [
-				258,
-				-19
-			],
-			"indices": [
-				0,
-				1
-			],
-			"fps": 12,
-			"anim": "singLEFT",
 			"loop": true,
-			"name": "idle"
-		},
-		{
 			"offsets": [
 				258,
 				-19
 			],
-			"indices": [
-				0,
-				1
-			],
-			"fps": 12,
 			"anim": "singRIGHT",
-			"loop": true,
-			"name": "idle"
+			"fps": 12,
+			"name": "idle",
+			"indices": [
+				0,
+				1
+			]
 		},
 		{
+			"loop": true,
 			"offsets": [
 				258,
 				-19
 			],
-			"indices": [
-				0,
-				1
-			],
-			"fps": 12,
 			"anim": "singDOWN",
-			"loop": true,
-			"name": "idle"
+			"fps": 12,
+			"name": "idle",
+			"indices": [
+				0,
+				1
+			]
 		},
 		{
+			"loop": true,
 			"offsets": [
 				258,
 				-19
 			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "idle",
 			"indices": [
 				0,
 				1
-			],
-			"fps": 12,
-			"anim": "singUP",
-			"loop": true,
-			"name": "idle"
+			]
 		}
 	],
 	"vocals_file": "",
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"image": "characters/furret",
 	"position": [
 		200,

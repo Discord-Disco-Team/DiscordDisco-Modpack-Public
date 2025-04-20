@@ -1,89 +1,89 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				-1,
 				0
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
 			"indices": [
 				1,
 				1,
 				2,
 				0,
 				0
-			],
-			"name": "Idle"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-3,
 				-3
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "singRIGHT",
 			"indices": [
 				1,
 				1,
 				0,
 				0
-			],
-			"name": "singRIGHT"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-3,
 				-1
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singUP",
+			"fps": 24,
+			"name": "singUP",
 			"indices": [
 				1,
 				1,
 				0,
 				0
-			],
-			"name": "singUP"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-4,
 				-9
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWN",
+			"fps": 24,
+			"name": "singDOWN",
 			"indices": [
 				1,
 				1,
 				0,
 				0
-			],
-			"name": "singDOWN"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-2,
 				-4
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singLEFT",
+			"fps": 24,
+			"name": "singLEFT",
 			"indices": [
 				1,
 				1,
 				0,
 				0
-			],
-			"name": "singLEFT"
+			]
 		}
 	],
 	"vocals_file": "Scrim",
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"image": "characters/Scrimblo",
 	"position": [
 		-140,
