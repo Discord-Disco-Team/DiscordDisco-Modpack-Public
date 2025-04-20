@@ -1,0 +1,2 @@
+value1 = player name. Put your default player name in the lua file
+value2 = what the player's gonna say. Put your default text in the lua file
