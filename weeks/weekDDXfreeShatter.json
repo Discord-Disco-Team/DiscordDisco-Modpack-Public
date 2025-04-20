@@ -1,0 +1,34 @@
+{
+	"storyName": "bro im so tired",
+	"difficulties": "Basic",
+	"hideFreeplay": false,
+	"weekBackground": "the origin",
+	"weekBefore": "weekDD1",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Shattering The Sky",
+			"no-gf",
+			[
+				60,
+				60,
+				60
+			],
+			"Our Legacy",
+			"Legacy"
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "voice shit"
+}

@@ -60,14 +60,33 @@ function onUpdate()
 		Success = true;
 	end
 
-	if cookCheck == true and Success == false then
-		cancelTween('Car')
-		playSound('Boom', 0.6)		
-		doTweenAlpha('Car4', 'Carlol', 0, 1, 'QuadInOut')
-		setProperty('health', getProperty('health') - 5);
-		runTimer('Reset', 1.5)
-		cookCheck = false
-	end
+		if botPlay == false and cookCheck == true and Success == false then
+			cancelTween('Car')
+
+			if Check == nil or Check == '' then
+				playSound('Boom', 0.6)		
+			end
+			
+			doTweenAlpha('Car4', 'Carlol', 0, 1, 'QuadInOut')
+			setProperty('health', getProperty('health') - 1);
+			runTimer('Reset', 1.5)
+			cookCheck = false;
+		end
+
+		if botPlay == true and cookCheck == true then
+			cancelTween('Car')
+			doTweenX('CarZoom', 'Carlol', PlayerX, 0.1, 'QuadInOut')
+			setProperty('boyfriend.color', FlxColor('BLACK'))
+			setProperty('gf.color', FlxColor('BLACK'))
+			setProperty('dad.color', FlxColor('BLACK'))
+			setProperty('Carlol.color', FlxColor('RED'))
+			setProperty('whitebg.alpha', 1)
+			setProperty('defaultCamZoom', 1.5)
+			triggerEvent('Camera Follow Pos', PlayerX + 50, PlayerY)
+			runTimer('Parry', 0.5)
+			removeLuaText('Instructions', false)
+			cookCheck = false;
+		end
 end
 
 function onTimerCompleted(tag)

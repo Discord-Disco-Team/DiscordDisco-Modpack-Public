@@ -1,6 +1,6 @@
 --Script by Teniente Mantequilla#0139--
 
-if cameraEase ~= "Classic" then 
+if cameraEase ~= "Classic" or songName == "tweakin" then 
 	close()
 end
 

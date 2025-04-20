@@ -38,7 +38,8 @@ The Vs Charles Team::credit-none::Team Collab for Bouncy::https://gamebanana.com
 The Goon Gang Team::credit-none::Team Collab for Goontastic::https://gamebanana.com/mods/563919::ffffff
 
 DD Special Thanks
-SquidBowl::credit-squid::Base Gallery Creator::https://gamebanana.com/tools/13883::ffffff
+El_Diegito::credit-none::MissingNo Glitch Event::https://gamebanana.com/members/1875666::ffffff
+SquidBowl::credit-none::Base Gallery Creator::https://gamebanana.com/tools/13883::ffffff
 SillyGeese::credit-geese::Character Select Script Creator::https://www.youtube.com/channel/UCyokSQHhXm_92CG2k2DzJXg::35e3de
 HattyVA::credit-hatty::Anti-Chris VA::https://twitter.com/HattyVA::393b4f
 DanyGZ::credit-dany::Artist::https://twitter.com/DanyTheGamer7::2287bd
