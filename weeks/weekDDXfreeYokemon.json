@@ -1,0 +1,34 @@
+{
+	"storyName": "Quirked up white boys!",
+	"difficulties": "Basic",
+	"hideFreeplay": false,
+	"weekBackground": "the origin",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "weekDD1",
+	"startUnlocked": true,
+	"songs": [
+		[
+			"404",
+			"dad",
+			[
+				235,
+				255,
+				253
+			],
+			"Freeplay Exclusive",
+			"Freeplay"
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": true,
+	"weekName": "free shit",
+	"hiddenUntilUnlocked": true
+}
