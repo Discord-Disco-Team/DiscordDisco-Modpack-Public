@@ -1,7 +1,26 @@
 --Script by Teniente Mantequilla#0139--
+function onCreate()
+local songArray = {
+'C-Sharp',
+'crash-out',
+'CRAYzy',
+'frenzy',
+'infineighbor',
+'Pull Up',
+'Ruined',
+'tweakin',
+'Voice Chat',
+'Minecraft',
+'Crayzy-old',
+'Pull-Up-old',
+'greater-evil'
+}
 
-if cameraEase ~= "Classic" or songName == "tweakin" then 
-	close()
+for i, checker in ipairs(songArray) do
+	if cameraEase ~= "Classic" or checker == songName then 
+		close()
+	end
+end
 end
 
 --change this ones--
