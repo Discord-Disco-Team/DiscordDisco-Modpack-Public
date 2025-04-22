@@ -1,6 +1,7 @@
 --Script by Teniente Mantequilla#0139--
 function onCreate()
 local songArray = {
+'Catharsis',
 'C-Sharp',
 'crash-out',
 'CRAYzy',
@@ -24,7 +25,7 @@ end
 end
 
 --change this ones--
-local camMovement = 20
+local camMovement = 15
 local velocity = 3
 
 --leave this ones alone--

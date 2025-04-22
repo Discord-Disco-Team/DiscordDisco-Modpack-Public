@@ -1,6 +1,6 @@
 {
-	"name": "Discord Disco v2.5",
-	"description": "Ough im so big and rotund",
+	"name": "Discord Disco Boosts",
+	"description": "Welcome to the Boost Pack Zone! You may recognize this as a modified mods menu, and thats because it is lmao. \n\nThis menu is where you can manage any Boosts we release for the mod. What are Boosts? They're modpack folders with bite sized pieces of content meant to act like free DLC for you to add as you wish. This way we can keep releasing small updates for you to play without you having to constantly redownload the mod, PLUS if you dont like an expansion pack you can remove it to save space!",
 	"restart": true,
 	"runsGlobally": true,
 	"color": [170, 0, 255],
