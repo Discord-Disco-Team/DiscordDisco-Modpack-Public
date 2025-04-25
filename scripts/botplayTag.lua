@@ -5,6 +5,7 @@ function onCreatePost()
 	end
 
 	makeLuaSprite('discordAppTag', 'appTag', 0, 0);
+	addToGroup('uiGroup', 'discordAppTag')
 	setObjectCamera('discordAppTag', 'camHUD');
 	addLuaSprite('discordAppTag', true);
 	runHaxeCode([[

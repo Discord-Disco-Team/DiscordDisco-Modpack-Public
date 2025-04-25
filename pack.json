@@ -4,5 +4,6 @@
 	"restart": true,
 	"runsGlobally": true,
 	"color": [170, 0, 255],
-	"discordRPC": "1291146966688075898" 
+	"discordRPC": "1291146966688075898",
+	"DiscoEngineCompatible": true
 }

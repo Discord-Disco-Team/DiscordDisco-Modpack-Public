@@ -1,57 +1,58 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				315,
 				111
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
+			"fps": 24,
+			"name": "left",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				250,
 				-270
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
+			"fps": 24,
+			"name": "down",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				251,
 				466
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singUP",
-			"indices": [],
-			"name": "up"
+			"fps": 24,
+			"name": "up",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				243,
 				-97
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
+			"fps": 24,
+			"name": "right",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				411,
 				204
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "danceRight",
+			"fps": 24,
+			"name": "idle",
 			"indices": [
 				1,
 				2,
@@ -71,17 +72,17 @@
 				16,
 				17,
 				18
-			],
-			"name": "idle"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				410,
 				204
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "danceLeft",
+			"fps": 24,
+			"name": "idle",
 			"indices": [
 				19,
 				20,
@@ -104,29 +105,38 @@
 				37,
 				38,
 				39
-			],
-			"name": "idle"
+			]
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"anim": "scream",
+			"loop": false,
 			"fps": 24,
-			"name": "scream",
-			"indices": []
+			"anim": "scream",
+			"indices": [],
+			"name": "scream"
 		}
 	],
 	"vocals_file": "",
 	"no_antialiasing": false,
 	"image": "characters/tt",
-	"position": [-570, -490],
+	"position": [
+		-570,
+		-490
+	],
 	"healthicon": "tt",
 	"flip_x": false,
-	"healthbar_colors": [161, 161, 161],
-	"camera_position": [-140, 170],
+	"healthbar_colors": [
+		41,
+		40,
+		61
+	],
+	"camera_position": [
+		-140,
+		170
+	],
 	"sing_duration": 6.1,
 	"scale": 2,
 	"_editor_isPlayer": false

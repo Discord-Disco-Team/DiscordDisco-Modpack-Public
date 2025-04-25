@@ -2,8 +2,8 @@ function onCreatePost()
 	runHaxeCode([[
 		game.introSoundsSuffix = "-mspaint"; //Change this
 		
-		//Example images: mods/images/go-custom.png
-		//Example sounds: mods/sounds/intro2-custom.ogg
+		//Example images: boosts/images/go-custom.png
+		//Example sounds: boosts/sounds/intro2-custom.ogg
 	]])
 	
 	setTimeBarColors('44d844', '2e412e');

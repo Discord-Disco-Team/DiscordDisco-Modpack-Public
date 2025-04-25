@@ -30,4 +30,8 @@ end
 function onUpdate(elapsed)
     local time = os.clock()
     setShaderFloat("vhsrgb", "iTime", time)
+
+    if curStep == 1212 then
+    reloadShader()
+    end
 end

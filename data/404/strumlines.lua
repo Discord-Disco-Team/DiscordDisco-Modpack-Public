@@ -1,3 +1,19 @@
+function onCreate()
+	OGscroll = getPropertyFromClass('backend.ClientPrefs', 'data.downScroll')
+	setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', false)
+	setObjectCamera('uiGroup', "Game")
+	setProperty('uiGroup.y', '200')
+	setProperty("skipCountdown", true)
+end
+
+function onDestroy()
+	if OGscroll == true then
+		setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', true)
+	else
+		setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', false)
+		end
+end
+
 function onSongStart()
 	time = 19
 
@@ -47,13 +63,10 @@ function onSongStart()
 end
 
 function onUpdate()
-	for strumLineNotes = 0,3 do
-		if curStep == 1040 then
-			noteTweenAlpha("lol", strumLineNotes, 0, 1, "quadInOut")
-		end
-
-		if curStep == 1184 then
-			noteTweenAlpha("lol2", strumLineNotes, 0.4, 1, "quadInOut")
-		end
+	if curStep == 444 then
+			noteTweenAlpha("lol", 0, 0, 1, "quadInOut")
+			noteTweenAlpha("lol1", 1, 0, 1, "quadInOut")
+			noteTweenAlpha("lol2", 2, 0, 1, "quadInOut")
+			noteTweenAlpha("lol3", 3, 0, 1, "quadInOut")
 	end
 end

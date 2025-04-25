@@ -11,6 +11,7 @@ function onCreate()
 			else
 				setPropertyFromGroup('unspawnNotes', i, 'ignoreNote', true);
 			end
+			setPropertyFromGroup('unspawnNotes', i, 'hitCausesMiss', true);
 		end
 	end
 end
@@ -20,7 +21,7 @@ end
 -- noteData: 0 = Left, 1 = Down, 2 = Up, 3 = Right
 -- noteType: The note type string/tag
 -- isSustainNote: If it's a hold note, can be either true or false
-function goodNoteHit(id, noteData, noteType, isSustainNote)
+function noteMiss(id, noteData, noteType, isSustainNote)
 	if noteType == 'Ban Notes' then
 		--if gameGimmicks == false then
 			if steelSoulMode == true then
