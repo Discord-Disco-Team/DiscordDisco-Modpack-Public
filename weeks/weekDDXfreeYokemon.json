@@ -8,8 +8,8 @@
 		113,
 		253
 	],
-	"weekBefore": "weekDD1",
-	"startUnlocked": true,
+	"weekBefore": "",
+	"startUnlocked": false,
 	"songs": [
 		[
 			"404",
