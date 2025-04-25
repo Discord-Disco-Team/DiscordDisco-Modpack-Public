@@ -9,7 +9,7 @@
 		113,
 		253
 	],
-	"startUnlocked": true,
+	"startUnlocked": false,
 	"hideStoryMode": true,
 	"weekCharacters": [
 		"",
@@ -29,6 +29,6 @@
 			"Legacy"
 		]
 	],
-	"hiddenUntilUnlocked": false,
+	"hiddenUntilUnlocked": true,
 	"weekName": "voice shit"
 }

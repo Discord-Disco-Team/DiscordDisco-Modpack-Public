@@ -22,14 +22,18 @@ if not isStoryMode then
             "bf-discord",
             "gf-discord",
             "bf",
-            "Nitro bf" 
+            "Nitro bf",
+            "luifann-player",
+            "Ritz" 
             }
         characterNames = {
             "Default",
             "Boyfriend",
             "Girlfriend",
             "Boyfriend (Classic)",
-            "Boyfriend (Old)"
+            "Boyfriend (Old)",
+            "luifann-player",
+            "Ritz" 
             }
         for i = 1, #characters do
             debugPrint(i)

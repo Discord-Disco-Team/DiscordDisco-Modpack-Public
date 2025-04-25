@@ -5,7 +5,11 @@ function onCreatePost()
 	end
 
 	makeLuaSprite('discordAppTag', 'appTag', 0, 0);
+
+	if songName == 404 then
 	addToGroup('uiGroup', 'discordAppTag')
+	end
+	
 	setObjectCamera('discordAppTag', 'camHUD');
 	addLuaSprite('discordAppTag', true);
 	runHaxeCode([[
