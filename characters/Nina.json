@@ -185,6 +185,17 @@
 				21,
 				21
 			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				94,
+				-101
+			],
+			"anim": "idle-guh",
+			"fps": 24,
+			"name": "guh0021",
+			"indices": []
 		}
 	],
 	"vocals_file": "nina",
@@ -202,8 +213,8 @@
 		255
 	],
 	"camera_position": [
-		50,
-		-10
+		0,
+		-50
 	],
 	"sing_duration": 4,
 	"scale": 1.1,

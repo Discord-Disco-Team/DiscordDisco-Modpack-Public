@@ -16,7 +16,7 @@ function onCreate()
 end
 
 function onStepHit()
-	if curStep == 1375 then
+	if curStep == 1695 then
 		addLuaSprite('Scrimblo', false)
 end
 end
