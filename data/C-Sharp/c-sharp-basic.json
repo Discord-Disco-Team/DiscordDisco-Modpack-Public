@@ -1,7 +1,7 @@
 {
 	"song": {
-		"player1": "art-bf",
-		"gfVersion": "art-gf",
+		"player1": "bf-discord",
+		"gfVersion": "KittyGf",
 		"notes": [
 			{
 				"sectionBeats": 4,
@@ -3362,7 +3362,7 @@
 				]
 			]
 		],
-		"player2": "artemis",
+		"player2": "hex",
 		"song": "C-Sharp",
 		"needsVoices": true,
 		"stage": "Alley",
