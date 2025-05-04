@@ -18,8 +18,8 @@ Amirz::credit-amirz::Musician::https://twitter.com/IzAybs::64ffc3
 ItzJake::credit-jake::Musician::::35e3de
 Buddy_Meko::credit-meko::Artist / Animator::https://twitter.com/buddy_meko::8146cf
 MissMisty11::credit-misty::Artist / Animator / Nina's Bunny::https://twitter.com/MrMisty11::ffc078
-NiceSuperdash::credit-nice::Moral Support / Artist / Video Editor::https://twitter.com/NiceSuperDash::9dd9ff
-GoidSliver::credit-goid::Funny Fella / Composer / Artist / Video Maker::https://twitter.com/NiceSuperDash::ffffff
+NiceSuperdash::credit-nice::Moral Support / Artist / Video Editor::https://twitter.com/NiceSuperdashT::9dd9ff
+GoidSliver::credit-goid::Funny Fella / Composer / Artist / Video Maker::https://x.com/GoidSliver::ffffff
 DevilishFox_::credit-devilish::Charter / Programmer::https://twitter.com/DevilishFox82::4f3fc9
 TechnikTil::credit-til::Programmer::https://twitter.com/TechnikTil::ffff00
 Lime_Glitch::credit-lime::BG Artist::https://twitter.com/AzaleaTransfem::ffffff
