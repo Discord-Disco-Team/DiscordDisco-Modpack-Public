@@ -55,7 +55,7 @@
 	"position": [200, 410],
 	"healthicon": "lotus",
 	"flip_x": false,
-	"healthbar_colors": [161, 161, 161],
+	"healthbar_colors": [121, 121, 261],
 	"camera_position": [-100, -230],
 	"sing_duration": 6.1,
 	"scale": 0.6,

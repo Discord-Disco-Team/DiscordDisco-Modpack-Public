@@ -1,8 +1,8 @@
 function onCreate()
 
-  makeLuaSprite('whiteflash', '', -200, -200)
+  makeLuaSprite('whiteflash', '', -500, -500)
 
-  makeGraphic('whiteflash', 1920, 1080, 'FFFFFF')
+  makeGraphic('whiteflash', 2920, 2080, 'FFFFFF')
 
   setScrollFactor('whiteflash', 0, 0)
 

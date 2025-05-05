@@ -7492,6 +7492,86 @@
 		"gfVersion": "kittygf",
 		"events": [
 			[
+				20930.2325581395,
+				[
+					[
+						"Set Cam Zoom",
+						"0.9",
+						""
+					]
+				]
+			],
+			[
+				22325.5813953488,
+				[
+					[
+						"Set Cam Zoom",
+						"0.7",
+						""
+					],
+					[
+						"whiteflash",
+						"",
+						""
+					]
+				]
+			],
+			[
+				44651.1627906977,
+				[
+					[
+						"Set Cam Zoom",
+						"0.9",
+						""
+					]
+				]
+			],
+			[
+				55813.9534883721,
+				[
+					[
+						"Set Cam Zoom",
+						"0.8",
+						""
+					]
+				]
+			],
+			[
+				66976.7441860466,
+				[
+					[
+						"Set Cam Zoom",
+						"0.6",
+						""
+					],
+					[
+						"whiteflash",
+						"",
+						""
+					]
+				]
+			],
+			[
+				67674.4186046512,
+				[
+					[
+						"Set Cam Zoom",
+						"0.7",
+						""
+					]
+				]
+			],
+			[
+				100465.11627907,
+				[
+					[
+						"Alter Visibility",
+						"camGame",
+						"false"
+					]
+				]
+			],
+			[
 				103059.710873664,
 				[
 					[
@@ -7502,7 +7582,7 @@
 				]
 			],
 			[
-				187996.647810601,
+				103059.710873664,
 				[
 					[
 						"Alter Visibility",
@@ -7512,17 +7592,22 @@
 				]
 			],
 			[
-				190787.34548502,
+				187996.647810601,
 				[
-					[
-						"badapplelol",
-						"",
-						""
-					],
 					[
 						"Alter Visibility",
 						"camGame",
 						"false"
+					]
+				]
+			],
+			[
+				190787.34548502,
+				[
+					[
+						"Alter Visibility",
+						"camGame",
+						"true"
 					],
 					[
 						"Change Character",
@@ -7533,9 +7618,9 @@
 			]
 		],
 		"song": "effed-up",
-		"needsVoices": true,
-		"stage": "stage",
+		"stage": "lotuszone",
 		"validScore": true,
+		"needsVoices": true,
 		"bpm": 172,
 		"speed": 2.8
 	}

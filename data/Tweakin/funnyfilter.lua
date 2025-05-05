@@ -1,6 +1,10 @@
 local shaderName = "uh"
 
 function onCreate()
+    if shaders == false then
+        close()
+    end
+
     makeAnimatedLuaSprite('Eye', 'Eye', 100, -200)
 	addAnimationByPrefix('Eye', 'Eye', 'Eye', 8 , true)
 	scaleObject("Eye", 1.8, 1.8)

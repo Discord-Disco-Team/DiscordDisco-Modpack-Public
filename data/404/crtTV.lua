@@ -9,6 +9,10 @@
 local shaderName = "crt"
 
 function onCreate()
+    if shaders == false then
+        close()
+    end
+    
     initLuaShader(shaderName)
 
     makeLuaSprite("vhsrgb")
