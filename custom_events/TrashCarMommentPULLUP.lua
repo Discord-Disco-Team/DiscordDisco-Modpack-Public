@@ -2,7 +2,7 @@ function onCreate()
 	CarX = -500
 	CarY = 250
 	CarFlingX = -800
-	CarFlingY = -500
+	CarFlingY = -800
 
 	makeLuaSprite('Carlol', 'TrashCar', CarX, CarY)
 	addLuaSprite('Carlol', true)
