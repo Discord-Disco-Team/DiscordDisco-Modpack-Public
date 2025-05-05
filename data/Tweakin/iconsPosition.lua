@@ -25,9 +25,12 @@ function onUpdate()
 
 	if curStep == 908 then
 		setProperty('boyfriend.alpha', 1)
+	end
+
+    if curStep == 986 then
         addLuaSprite('Eye', false)
         playAnim('Eye', 'Eye', true)
-	end
+    end
     
     if curStep == 1048 then
         triggerEvent('Camera Follow Pos', '', '')
