@@ -1,9 +1,3 @@
-function onCreate()
-	if songName == "Gaylord" or "Stainless" or "Stainless-nitro" or "tweakin" then
-		close()
-	end
-end
-
 local json = {}
 local function kind_of(obj)
 	if type(obj) ~= 'table' then return type(obj) end
@@ -276,6 +270,10 @@ function playGhostAnim(char, noteData)
 	doTweenAlpha(char..'alphatween'..getProperty('singAnimations')[noteData], char..'Ghost-'..getProperty('singAnimations')[noteData], 0, 0.75, 'sineIn')
 end
 function onCreatePost()
+	if songName == "Gaylord" or songName == "Stainless" or songName == "Stainless-nitro" or songName == "tweakin" then
+		close()
+	end
+	
     local bfNotes = {}
 	local dadNotes = {}
     for i = 0,getProperty('unspawnNotes.length')-1 do
