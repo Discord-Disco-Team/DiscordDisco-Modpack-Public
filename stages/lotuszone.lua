@@ -67,13 +67,20 @@ function onStepHit()
     end
 
     if curStep == 1696 then
-        Checker = true
+        Checker1 = true
+        Checker2 = true
+    end
+
+    if curStep == 1824 then
+        Checker1 = false
+        setProperty('camGame.angle', 0)
+        setProperty("camGame.zoom", 0.7)
     end
 
     if curStep == 1952 then
-        Checker = false
+        Checker2 = false
+        setProperty('camGame.angle', getRandomInt(0, 360))
         doTweenAngle('turn', 'camGame', 0, 4, 'expoOut')
-        setProperty("camGame.zoom", 0.7)
     end
 
     if curStep == 2220 then
@@ -94,9 +101,12 @@ function onStepHit()
 end
 
 function onBeatHit()
-    if Checker == true and flashingLights == true then
+    if Checker1 == true and flashingLights == true then
         setProperty('camGame.angle', getRandomInt(0, 360))
         setProperty("camGame.zoom", getRandomFloat(0.3, 1))
+    end
+
+    if Checker2 == true and flashingLights == true then
     end
 end
 

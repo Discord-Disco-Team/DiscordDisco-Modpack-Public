@@ -92,12 +92,12 @@
 	"vocals_file": "Ritz",
 	"no_antialiasing": false,
 	"image": "characters/ritz",
-	"position": [0, -20],
+	"position": [0, 50],
 	"healthicon": "ritz",
 	"flip_x": true,
 	"healthbar_colors": [254, 142, 30],
 	"camera_position": [120, 340],
 	"sing_duration": 6.1,
-	"scale": 1,
+	"scale": 0.75,
 	"_editor_isPlayer": true
 }

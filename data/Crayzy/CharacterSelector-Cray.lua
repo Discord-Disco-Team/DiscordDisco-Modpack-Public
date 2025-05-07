@@ -2,6 +2,10 @@
 selectedChar = false
 charNum = 1
 
+makeLuaSprite('table', 'craytable', -600, -400);
+setLuaSpriteScrollFactor('table', 1, 1);
+scaleObject('table', 1.7, 1.7);
+
 function onSongStart()
     debugPrint(getProperty("boyfriend.curCharacter"))
 end
@@ -15,7 +19,7 @@ if not isStoryMode then
         screenCenter('Selector')
         addLuaSprite('Selector')
 
-        triggerEvent("Camera Follow Pos", "700", "550")
+        triggerEvent("Camera Follow Pos", "700", "450")
         characters = { 
             getProperty("boyfriend.curCharacter"),
             "bf-discord",
@@ -101,6 +105,9 @@ if not isStoryMode then
                     setProperty("charName.visible", false)
                     selectedChar = true
                     startCountdown()
+                    addLuaSprite('table', true);
+                    setProperty('table.alpha', 0)
+                    doTweenAlpha('lmao', 'table', 1, 1, 'QuadInOut')
                 end
                 setTextString("charName", characterNames[charNum])
             end
