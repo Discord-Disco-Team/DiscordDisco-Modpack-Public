@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="dude.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="dude0000" x="0" y="0" width="358" height="695" frameX="0" frameY="-26" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0001" x="0" y="0" width="358" height="695" frameX="0" frameY="-26" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0002" x="379" y="0" width="351" height="706" frameX="0" frameY="-15" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0003" x="379" y="0" width="351" height="706" frameX="0" frameY="-15" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0004" x="751" y="0" width="345" height="713" frameX="0" frameY="-8" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0005" x="751" y="0" width="345" height="713" frameX="0" frameY="-8" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0006" x="1117" y="0" width="342" height="716" frameX="-1" frameY="-5" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0007" x="1117" y="0" width="342" height="716" frameX="-1" frameY="-5" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0008" x="1480" y="0" width="335" height="721" frameX="-2" frameY="0" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0009" x="1480" y="0" width="335" height="721" frameX="-2" frameY="0" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0010" x="1480" y="0" width="335" height="721" frameX="-2" frameY="0" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0011" x="1480" y="0" width="335" height="721" frameX="-2" frameY="0" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0012" x="1480" y="0" width="335" height="721" frameX="-2" frameY="0" frameWidth="358" frameHeight="721"/>
+	<SubTexture name="dude0013" x="1480" y="0" width="335" height="721" frameX="-2" frameY="0" frameWidth="358" frameHeight="721"/>
+</TextureAtlas>
