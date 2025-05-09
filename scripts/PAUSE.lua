@@ -67,6 +67,16 @@ function onCreate()
     setObjectCamera("splashTxt", 'camOther')
     setProperty('splashTxt.alpha', 0)
     addLuaText('splashTxt')
+
+    workingText = stringSplit(getTextFromFile('data/'..songName..'/credits.txt'), ',')
+
+    for i = 1, 4 do 
+        if workingText[i] == nil or workingText[i] == '' then
+            placeholderText = "Error Occured While Loading Credits \n\nEither no credit file exists or \nthere is an error with the \ncurrent credit file"
+        else
+            placeholderText = workingText[1]..' as COMPOSER(S)'..workingText[2]..' as CHARTER'..workingText[3]..' as SPRITE ARTIST(S)'..workingText[4]..' as BACKGROUND ARTIST'
+        end
+    end
 end
 
 option = {'Resume', 'Restart', 'Options', 'Bios', 'Awards', 'Exit'}
@@ -104,6 +114,23 @@ function onCustomSubstateCreatePost(name)
     if name == 'pauseState' then
 
     doTweenAlpha("bgalpha", "bgFade", 0.9, 0.4, 'linear')
+
+    makeLuaText('SongTitle', songName, 600, 640, 50)
+    setTextSize("SongTitle", 65)
+    setObjectCamera("SongTitle", 'camOther')
+    setProperty('SongTitle.alpha', 0)
+    doTweenAlpha('SongTitleAlpha', 'SongTitle', 1, 0.5, 'sineOut')
+    addLuaText('SongTitle')
+    setTextFont('SongTitle', txtFont)
+    setTextAlignment("SongTitle", 'center')
+
+    makeLuaText('descriptions', placeholderText, 600, 640, 125)
+    setTextSize("descriptions", 25)
+    setTextAlignment("descriptions", 'center')
+    setObjectCamera("descriptions", 'camOther')
+    setProperty('descriptions.alpha', 0)
+    doTweenAlpha('descriptionsAlpha', 'descriptions', 1, 0.5, 'sineOut')
+    addLuaText('descriptions')
 
     doTweenAlpha('splashTxtAlpha', 'splashTxt', 1, 0.5, 'linear')
     doTweenY("splashTxtMove", "splashTxt", 550, 0.5, 'sineOut')
@@ -199,6 +226,8 @@ function onCustomSubstateUpdatePost(name)
             doTweenAlpha('awardsTxtAlpha', 'awardsTxt', 0, 0.5, 'sineOut')
             doTweenX('exitTxtPause', 'exitTxt', -200, 0.5, 'sineOut')
             doTweenAlpha('exitTxtAlpha', 'exitTxt', 0, 0.5, 'sineOut')
+            doTweenAlpha('SongTitleAlpha', 'SongTitle', 0, 0.5, 'sineOut')
+            doTweenAlpha('descriptionsAlpha', 'descriptions', 0, 0.5, 'sineOut')
 
             doTweenAlpha("bgalpha", "bgFade", 0, 0.8, 'linear')
 
