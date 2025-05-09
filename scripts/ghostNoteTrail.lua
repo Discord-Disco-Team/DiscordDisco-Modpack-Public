@@ -1,5 +1,5 @@
 function onCreate()
-	if songName == "Gaylord" or songName == "Stainless" or songName == "Stainless-nitro" or songName == "tweakin" then
+	if songName == "Gaylord" or songName == "Stainless" or songName == "Stainless Nitro" or songName == "Tweakin" then
 		close()
 	end
 end

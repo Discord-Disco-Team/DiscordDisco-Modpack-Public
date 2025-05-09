@@ -244,7 +244,7 @@ function onUpdatePost(e)
     setProperty('iconP1.scale.x', lerp(getProperty('iconP1.scale.x'), 1, 0.25));
     setProperty('iconP2.scale.x', lerp(getProperty('iconP2.scale.x'), 1, 0.25));
 
-  if songName == "effed-up" and curStep >= 1696 and curStep < 1952 then
+  if songName == "Effed-Up" and curStep >= 1696 and curStep < 1952 then
       return 
   else
     if hudType == "Discord Disco" then

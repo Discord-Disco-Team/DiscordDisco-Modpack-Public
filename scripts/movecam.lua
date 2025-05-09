@@ -3,18 +3,17 @@ function onCreate()
 local songArray = {
 'Catharsis',
 'C-Sharp',
-'crash-out',
+'Crash-Out',
 'CRAYzy',
-'frenzy',
-'infineighbor',
+'Infineighbor',
 'Pull Up',
 'Ruined',
-'tweakin',
+'Tweakin',
 'Voice Chat',
 'Minecraft',
-'Crayzy-old',
-'Pull-Up-old',
-'greater-evil'
+'CRAYzy Old',
+'Pull Up Old',
+'Greater evil'
 }
 
 for i, checker in ipairs(songArray) do
@@ -120,13 +119,5 @@ function onUpdate()
 	if camlock and camon == true then
 		setProperty('camFollow.x', camlockx)
 		setProperty('camFollow.y', camlocky)
-	end
-end
-
-function onBeatHit()
-	if songName == 'Boulevard' then
-		if curBeat == 303 then
-			camon = false
-		end
 	end
 end
