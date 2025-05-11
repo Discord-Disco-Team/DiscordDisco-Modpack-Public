@@ -36,7 +36,7 @@ lazibones::credit-lazi::Charter::https://x.com/lazibones73::FF0000
 DD Collaborators
 The Vs Mid Team::credit-none::Team Collab for Midcord::https://gamebanana.com/mods/576975::ffffff
 The Vs Charles Team::credit-none::Team Collab for Bouncy::https://gamebanana.com/mods/458955::ffffff
-The Goon Gang Team::credit-none::Team Collab for Goontastic::https://gamebanana.com/mods/563919::ffffff
+The Goon Gang Team::credit-none::Team Collab for Bonetastic::https://gamebanana.com/mods/563919::ffffff
 
 DD Special Thanks
 El_Diegito::credit-none::MissingNo Glitch Event::https://gamebanana.com/members/1875666::ffffff

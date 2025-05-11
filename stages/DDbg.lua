@@ -42,7 +42,7 @@ function onCreatePost()
 end
 
 function onUpdate()
-	if songName == "Goontastic" then
+	if songName == "Bonetastic" then
 		if curStep == 1 then
 		removeLuaSprite("front", false)
 		doTweenAlpha("exit", "meter", 1, 3, "expoOut")
