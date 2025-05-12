@@ -1,4 +1,4 @@
 Uraysan,
 Devilish,
-NULL,
-NULL
+Meko,
+NinaNorthern
