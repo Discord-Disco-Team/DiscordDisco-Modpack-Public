@@ -1,4 +1,4 @@
-NULL,
-NULL,
+Uraysan,
+Devilish,
 NULL,
 NULL
