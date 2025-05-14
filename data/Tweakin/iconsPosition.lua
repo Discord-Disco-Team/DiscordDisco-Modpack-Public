@@ -17,7 +17,7 @@ end
 function onUpdate()
 
     if curStep == 776 then
-        triggerEvent('Camera Follow Pos', '1000', '350')
+        triggerEvent('Camera Follow Pos', '300', '350')
         setProperty('boyfriend.alpha', 0)
 		setProperty('dad.alpha', 0)
         addLuaSprite('Black')

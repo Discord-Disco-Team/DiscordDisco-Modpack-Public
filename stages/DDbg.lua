@@ -1,12 +1,16 @@
 function onCreatePost()
 
-        makeLuaSprite("sky", "GenericStage/sky", -2370, -1620)
-		scaleObject("sky", 3.2, 3.2)
-		setScrollFactor("sky", 0, 0)
+        makeLuaSprite('sky', 'DiscordCity/discordCity-sky', -1041, -622);
+	    setLuaSpriteScrollFactor('sky', 0, 0);
+	    scaleObject('sky', 1, 1);
 
-        makeLuaSprite("stars", "GenericStage/stars", -1280, -520)
-		scaleObject("stars", 2, 2)
-		setScrollFactor("stars", 0.2, 0.2)
+	    makeLuaSprite('backbg', 'DiscordCity/discordCity-back', -977, -37);
+	    setLuaSpriteScrollFactor('backbg', 0.05, 0.05);
+	    scaleObject('backbg', 0.9, 0.9);
+
+        makeLuaSprite('mid', 'DiscordCity/discordCity-mid', -1031, 570);
+	    setLuaSpriteScrollFactor('mid', 0.15, 0.15);
+	    scaleObject('mid', 1.1, 1.1);
 
         makeLuaSprite("stage", "GenericStage/stage", -780, -520)
 		scaleObject("stage", 2.6, 2.6)
@@ -35,13 +39,14 @@ function onCreatePost()
 
 		addLuaSprite("meter", true)
         addLuaSprite("sky", false)
-        addLuaSprite("stars", false)
+        addLuaSprite("backbg", false)
+        addLuaSprite("mid", false)
         addLuaSprite("back", false)
         addLuaSprite("stage", false)
         addLuaSprite("front", true)
 end
 
-function onUpdate()
+function onStepHit()
 	if songName == "Bonetastic" then
 		if curStep == 1 then
 		removeLuaSprite("front", false)

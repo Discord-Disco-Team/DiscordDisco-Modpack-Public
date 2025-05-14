@@ -14,7 +14,7 @@ function onCreate()
 end
 
 function onUpdate(elapsed)
-    if curStep == 1038 then
+    if curStep == 1302 then
         
     runHaxeCode([[
         var shader = game.getLuaObject("awesomeGlow").shader;
