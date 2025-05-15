@@ -1,8 +1,8 @@
 function onCreate()
-	CarX = -500
-	CarY = 250
+	CarX = -1000
+	CarY = 300
 	CarFlingX = -800
-	CarFlingY = -500
+	CarFlingY = -1000
 
 	makeLuaSprite('Carlol', 'TrashCar', CarX, CarY)
 	addLuaSprite('Carlol', true)
@@ -99,10 +99,10 @@ function onTimerCompleted(tag)
 		doTweenColor('Lolsilly1', 'gf', 'FFFFFF', 0.5, 'QuadInOut', 2)
 		doTweenColor('Lolsilly2', 'dad', 'FFFFFF', 0.5, 'QuadInOut', 2)
 		doTweenColor('Lolsilly3', 'Carlol', 'FFFFFF', 0.5, 'QuadInOut', 2)
-		doTweenAngle('Car1', 'Carlol', 360, 1, 'Linear')
-		doTweenX('Car2', 'Carlol', CarFlingX, 1, 'Linear')
-		doTweenY('Car3', 'Carlol', CarFlingY, 1, 'Linear')
-		doTweenAlpha('Car4', 'Carlol', 0, 1, 'Linear')
+		doTweenAngle('Car1', 'Carlol', 360, 0.75, 'Linear')
+		doTweenX('Car2', 'Carlol', CarFlingX, 0.75, 'Linear')
+		doTweenY('Car3', 'Carlol', CarFlingY, 0.75, 'Linear')
+		doTweenAlpha('Car4', 'Carlol', 0, 0.75, 'Linear')
 		runTimer('Reset', 1.5)
 	end
 

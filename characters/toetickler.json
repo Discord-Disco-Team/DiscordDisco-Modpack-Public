@@ -123,7 +123,7 @@
 	"no_antialiasing": false,
 	"image": "characters/tt",
 	"position": [
-		-570,
+		-470,
 		-490
 	],
 	"healthicon": "tt",
@@ -134,8 +134,8 @@
 		61
 	],
 	"camera_position": [
-		-140,
-		170
+		-80,
+		-110
 	],
 	"sing_duration": 6.1,
 	"scale": 2,

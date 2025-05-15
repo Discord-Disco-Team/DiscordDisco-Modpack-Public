@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="zoe.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="zoe0000" x="0" y="0" width="281" height="518" frameX="0" frameY="-13" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0001" x="0" y="0" width="281" height="518" frameX="0" frameY="-13" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0002" x="302" y="0" width="276" height="522" frameX="-2" frameY="-9" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0003" x="302" y="0" width="276" height="522" frameX="-2" frameY="-9" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0004" x="599" y="0" width="278" height="530" frameX="0" frameY="-1" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0005" x="599" y="0" width="278" height="530" frameX="0" frameY="-1" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0006" x="898" y="0" width="276" height="531" frameX="0" frameY="0" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0007" x="898" y="0" width="276" height="531" frameX="0" frameY="0" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0008" x="898" y="0" width="276" height="531" frameX="0" frameY="0" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0009" x="898" y="0" width="276" height="531" frameX="0" frameY="0" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0010" x="898" y="0" width="276" height="531" frameX="0" frameY="0" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0011" x="898" y="0" width="276" height="531" frameX="0" frameY="0" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0012" x="898" y="0" width="276" height="531" frameX="0" frameY="0" frameWidth="281" frameHeight="531"/>
+	<SubTexture name="zoe0013" x="898" y="0" width="276" height="531" frameX="0" frameY="0" frameWidth="281" frameHeight="531"/>
+</TextureAtlas>

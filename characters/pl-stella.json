@@ -60,12 +60,12 @@
 	"vocals_file": "",
 	"no_antialiasing": false,
 	"image": "characters/pl-stella",
-	"position": [150, 450],
+	"position": [150, 500],
 	"healthicon": "stella",
 	"flip_x": true,
 	"healthbar_colors": [255, 0, 255],
 	"camera_position": [220, -180],
 	"sing_duration": 6.1,
-	"scale": 1,
+	"scale": 0.9,
 	"_editor_isPlayer": true
 }

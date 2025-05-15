@@ -15,7 +15,7 @@ if not isStoryMode then
         screenCenter('Selector')
         addLuaSprite('Selector')
 
-        triggerEvent("Camera Follow Pos", "700", "550")
+        triggerEvent("Camera Follow Pos", "100", "400")
         characters = { 
             getProperty("boyfriend.curCharacter"),
             "bf-discord",

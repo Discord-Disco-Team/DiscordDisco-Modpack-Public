@@ -1,5 +1,5 @@
 function onCreate()
-	if songName == "Gaylord" or "Stainless" or "Stainless-nitro" or "tweakin" then
+	if songName == "Gaylord" or songName == "Stainless" or songName == "Stainless Nitro" or songName == "Tweakin" then
 		close()
 	end
 end
@@ -275,7 +275,7 @@ function playGhostAnim(char, noteData)
 	playAnim(char..'Ghost-'..getProperty('singAnimations')[noteData], getProperty('singAnimations')[noteData], true)
 	doTweenAlpha(char..'alphatween'..getProperty('singAnimations')[noteData], char..'Ghost-'..getProperty('singAnimations')[noteData], 0, 0.75, 'sineIn')
 end
-function onCreatePost()
+function onCreatePost()	
     local bfNotes = {}
 	local dadNotes = {}
     for i = 0,getProperty('unspawnNotes.length')-1 do

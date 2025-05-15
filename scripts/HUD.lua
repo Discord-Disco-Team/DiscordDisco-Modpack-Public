@@ -26,7 +26,7 @@ local charColors = {
   ['anti-vc-player'] = {{'770000', 'f0b4b4', 'b71c6f'}},
   ['antinerd'] = {{'770000', 'f0b4b4', 'b71c6f'}},
 
-  ['toetickler'] = {{'2d4756', 'B0D8EA', '000000'}},
+  ['toetickler'] = {{'000000', '808080', '222222'}},
 
   ['Nina'] = {{'9e440d', 'd96b0b', 'eb9346'},{'300c73', '781aa1', 'c45ee0'},{'300c73', '781aa1', 'c45ee0'},{'9e440d', 'd96b0b', 'eb9346'}},
   ['Scrimblo'] = {{'ffffff', '000000', '000000'}},
@@ -42,7 +42,7 @@ local charColors = {
   ['SENetherite'] = {{'410A43', 'F025FF', '640F67'},{'505421', 'FFFB00', 'BABA00'}},
   ['opp-stella'] = {{'00622F', '00FF7B', '009A4A'},{'64166E', 'E433FF', '9321A5'},{'671750', 'FF36DE', '8A1D76'},{'78113B', 'FF2480', 'A91855'}},
   ['dabcat'] = {{'898989', 'FFFFFF', 'E3E3E3'},{'50759F', 'C0D3FF', '74AAE8'},{'656565', 'C0C0C0', '979797'},{'554527', 'A98B4E', '786338'}},
-  ['Cray'] = {{'656A89', '6E8993', '67596C'},{'65681E', 'FF8142', '751306'}},
+  ['Cray'] = {{"444444", "daedfd", "7a8a98"},{"3e3e53", "a2a2eb", "6666bf"},{"3e3e53", "a2a2eb", "6666bf"},{"444444", "daedfd", "7a8a98"}},
 
   ['pico'] = {{'88ff88', 'ddffdd', '008800'}},
   ['spooky'] = {{'dddddd', 'ffffff', '444444'},{'ffdd00', 'ffdd88', '884400'}},
@@ -243,28 +243,38 @@ function onUpdatePost(e)
     setProperty('iconP2.origin.y', 0);
     setProperty('iconP1.scale.x', lerp(getProperty('iconP1.scale.x'), 1, 0.25));
     setProperty('iconP2.scale.x', lerp(getProperty('iconP2.scale.x'), 1, 0.25));
-   
-    if hudType == "Discord Disco" then
-      if ratingFC == 'SFC' or ratingFC == 'GFC' or ratingFC == 'FC' or ratingFC == 'SDCB' or ratingFC == 'Clear' then
-          setTextString('scoreTxt', 'Bitrate: '..getProperty('songScore')..'  //  Ping: '..getProperty('songMisses')..'  //  Accuracy: '..(math.floor(getProperty('ratingPercent') * 10000) / 100)..'%  //  ['..ratingFC..']');
-      else
-          setTextString('scoreTxt', 'Bitrate: '..getProperty('songScore')..'  //  Ping: '..getProperty('songMisses')..'  //  Accuracy: '..(math.floor(getProperty('ratingPercent') * 10000) / 100)..'%  //  N/A');
-      end
-    
-    elseif hudType == "Psych Engine" then
-          setTextString('scoreTxt',  'Score: '..getProperty('songScore')..'  |  Misses: '..getProperty('songMisses')..'  |  Rating: '..ratingFC..'  |  ('..(math.floor(getProperty('ratingPercent') * 10000) / 100)..'%)');
-    
-    elseif hudType == 'Simple+' then
-          setTextString('scoreTxt',  'Score: '..getProperty('songScore')..'  |  Misses: '..getProperty('songMisses')..'');
-    
-    elseif hudType == 'Simple' then
-          setTextString('scoreTxt',  'Score: '..getProperty('songScore')..'');
-    
-    elseif hudType == 'Simple-' then
-          setTextString('scoreTxt',  '');
-    end
 
+  if songName == "Effed-Up" and curStep >= 1696 and curStep < 1952 then
+      return 
+  else
+    if hudType == "Discord Disco" then
+        if ratingFC == 'SFC' or ratingFC == 'GFC' or ratingFC == 'FC' or ratingFC == 'SDCB' or ratingFC == 'Clear' then
+            setTextString('scoreTxt', 'Bitrate: '..getProperty('songScore')..'  //  Ping: '..getProperty('songMisses')..'  //  Accuracy: '..(math.floor(getProperty('ratingPercent') * 10000) / 100)..'%  //  ['..ratingFC..']');
+        else
+            setTextString('scoreTxt', 'Bitrate: '..getProperty('songScore')..'  //  Ping: '..getProperty('songMisses')..'  //  Accuracy: '..(math.floor(getProperty('ratingPercent') * 10000) / 100)..'%  //  N/A');
+        end
+      
+      elseif hudType == "Psych Engine" then
+            setTextString('scoreTxt',  'Score: '..getProperty('songScore')..'  |  Misses: '..getProperty('songMisses')..'  |  Rating: '..ratingFC..'  |  ('..(math.floor(getProperty('ratingPercent') * 10000) / 100)..'%)');
+      
+      elseif hudType == 'Simple+' then
+            setTextString('scoreTxt',  'Score: '..getProperty('songScore')..'  |  Misses: '..getProperty('songMisses')..'');
+      
+      elseif hudType == 'Simple' then
+            setTextString('scoreTxt',  'Score: '..getProperty('songScore')..'');
+      
+      elseif hudType == 'Simple-' then
+            setTextString('scoreTxt',  '');
+      end
+    end
+  end
+
+function onBeatHit()
+    if songName == "effed-up" and curStep >= 1696 and curStep < 1952 then
+      setTextString('scoreTxt', splashText[getRandomInt(1, #splashText)]) 
+    end
 end
+
 function onEndSong()
     setProperty('timeBarBGS.visible', false);
 end

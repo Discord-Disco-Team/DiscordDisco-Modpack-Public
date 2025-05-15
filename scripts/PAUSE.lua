@@ -2,45 +2,45 @@ local pauseMusicLUA = pauseMusic
 local txtFont = 'windows.ttf'
 local splashText = {
 
-'wawawawawawawa', 
-':3333', 
-'I like men', 
-'discord disco', 
-'OUGH I NEED PUSSYYYYYY', 
-'Boots with the fur!', 
-'Megaz Morez like.. Goat', 
-'This is just splash text', 
-'This guy is a massive queer', 
-'Im blue, if i was green i would die', 
-'My balls are blue', 
-'Have you tried pressing 7?', 
-'Funny stuff happens when you type "blocks" in Stainless',
-'Play the birthday bash fnf mod by roofmatt please im being held at gunpoint',
-'Vs Mid is a good mod play it',
-'Vs. Goon gang: the mod of all time',
-'https://uglygoofyahhbluds.com/',
-'2321 N Arkansas Ave, Russellville, AR 72802',
-'3 Stones with 1 bird',
-'youre telling me... that my discord is..disco?',
-'truffle block party',
-'"Can i love, but i fart?" - Weird "Al" Yankovic',
-'Oh my god I cant believe im in Discord Disco',
-'Elephant greenscreen effect',
-'Jackie stop talking about your penis',
-'dinkleberg dishsoap',
-'Go play PolandBall Fonkin merow meow :3c',
-'Im letsing my go!!!!!',
-'Boar BBC.',
-'Yai mem',
-'Why does iron become netherite in nitro, only gold can become netherite smh.',
-'I SLAP MY MEAT ON MY PS5!!!',
-'Fun Fact: Scrimblo tastes good when cooked in butter',
-'Fun Fact: The Discord Metropoliatin Area is as large as Texas. So many servers!',
-'Fun Fact: Ironed has a masters degree in /srs',
-'Fun Fact: Mallow is the one who runs the Metro! ...wdym you dont know who that is'
+    'wawawawawawawa', 
+    ':3333', 
+    'I like men', 
+    'discord disco', 
+    'OUGH I NEED PUSSYYYYYY', 
+    'Boots with the fur!', 
+    'Megaz Morez like.. Goat', 
+    'This is just splash text', 
+    'This guy is a massive queer', 
+    'Im blue, if i was green i would die', 
+    'My balls are blue', 
+    'Have you tried pressing 7?', 
+    'Funny stuff happens when you type "blocks" in Stainless',
+    'Play the birthday bash fnf mod by roofmatt please im being held at gunpoint',
+    'Vs Mid is a good mod play it',
+    'Vs. Goon gang: the mod of all time',
+    'https://uglygoofyahhbluds.com/',
+    '2321 N Arkansas Ave, Russellville, AR 72802',
+    '3 Stones with 1 bird',
+    'youre telling me... that my discord is..disco?',
+    'truffle block party',
+    '"Can i love, but i fart?" - Weird "Al" Yankovic',
+    'Oh my god I cant believe im in Discord Disco',
+    'Elephant greenscreen effect',
+    'Jackie stop talking about your penis',
+    'dinkleberg dishsoap',
+    'Go play PolandBall Fonkin merow meow :3c',
+    'Im letsing my go!!!!!',
+    'Boar BBC.',
+    'Yai mem',
+    'Why does iron become netherite in nitro, only gold can become netherite smh.',
+    'I SLAP MY MEAT ON MY PS5!!!',
+    'Fun Fact: Scrimblo tastes good when cooked in butter',
+    'Fun Fact: The Discord Metropoliatin Area is as large as Texas. So many servers!',
+    'Fun Fact: Ironed has a masters degree in /srs',
+    'Fun Fact: Mallow is the one who runs the Metro! ...wdym you dont know who that is'
+}
 
-};
-
+setOnScripts("splashText", splashText)
 
 function onCreate()
 
@@ -67,6 +67,18 @@ function onCreate()
     setObjectCamera("splashTxt", 'camOther')
     setProperty('splashTxt.alpha', 0)
     addLuaText('splashTxt')
+
+    workingText = stringSplit(getTextFromFile('data/'..songName..'/credits.txt'), ',')
+
+    for i = 1, 4 do 
+        if workingText[i] == nil or workingText[i] == '' then
+            placeholderText = "Error Occured While Loading Credits \n\nEither no credit file exists or \nthere is an error with the \ncurrent credit file"
+        elseif songName == "Mic-Test" then
+            placeholderText = workingText[1]..' as COMPOSER(S)'..workingText[2]..' as CHARTER'..workingText[3]..' as SPRITE ARTIST(S)'..workingText[4]..' as BACKGROUND ARTIST\n\nImportant Note: Any songs involving Boyfriend(By Meko) and Girlfriend(By Freedles) do not credit them as sprite artists to save space. Just remember these two are the ones who made the Gf and Bf you see everywhere.'
+        else
+            placeholderText = workingText[1]..' as COMPOSER(S)'..workingText[2]..' as CHARTER'..workingText[3]..' as SPRITE ARTIST(S)'..workingText[4]..' as BACKGROUND ARTIST'
+        end
+    end
 end
 
 option = {'Resume', 'Restart', 'Options', 'Bios', 'Awards', 'Exit'}
@@ -104,6 +116,23 @@ function onCustomSubstateCreatePost(name)
     if name == 'pauseState' then
 
     doTweenAlpha("bgalpha", "bgFade", 0.9, 0.4, 'linear')
+
+    makeLuaText('SongTitle', songName, 600, 640, 50)
+    setTextSize("SongTitle", 65)
+    setObjectCamera("SongTitle", 'camOther')
+    setProperty('SongTitle.alpha', 0)
+    doTweenAlpha('SongTitleAlpha', 'SongTitle', 1, 0.5, 'sineOut')
+    addLuaText('SongTitle')
+    setTextFont('SongTitle', txtFont)
+    setTextAlignment("SongTitle", 'center')
+
+    makeLuaText('descriptions', placeholderText, 600, 640, 125)
+    setTextSize("descriptions", 25)
+    setTextAlignment("descriptions", 'center')
+    setObjectCamera("descriptions", 'camOther')
+    setProperty('descriptions.alpha', 0)
+    doTweenAlpha('descriptionsAlpha', 'descriptions', 1, 0.5, 'sineOut')
+    addLuaText('descriptions')
 
     doTweenAlpha('splashTxtAlpha', 'splashTxt', 1, 0.5, 'linear')
     doTweenY("splashTxtMove", "splashTxt", 550, 0.5, 'sineOut')
@@ -199,6 +228,8 @@ function onCustomSubstateUpdatePost(name)
             doTweenAlpha('awardsTxtAlpha', 'awardsTxt', 0, 0.5, 'sineOut')
             doTweenX('exitTxtPause', 'exitTxt', -200, 0.5, 'sineOut')
             doTweenAlpha('exitTxtAlpha', 'exitTxt', 0, 0.5, 'sineOut')
+            doTweenAlpha('SongTitleAlpha', 'SongTitle', 0, 0.5, 'sineOut')
+            doTweenAlpha('descriptionsAlpha', 'descriptions', 0, 0.5, 'sineOut')
 
             doTweenAlpha("bgalpha", "bgFade", 0, 0.8, 'linear')
 
