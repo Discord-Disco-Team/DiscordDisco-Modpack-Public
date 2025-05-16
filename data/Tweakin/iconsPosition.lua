@@ -9,15 +9,43 @@ function onCreate()
 	scaleObject("Eye", 1.8, 1.8)
 	setScrollFactor("Eye", 0, 0)
 
+    makeAnimatedLuaSprite('Goop', 'Goop', 263, 365)
+	addAnimationByPrefix('Goop', 'Goop', 'Goop', 6 , true)
+	scaleObject("Goop", 1.2, 1.2)
+	setScrollFactor("Goop", 0, 0)
+
     makeLuaSprite('Black')
     makeGraphic("Black", screenWidth * 5, screenHeight * 5, '000000')
     screenCenter('Black')
+
+    makeLuaSprite('health', "healthBar", 0, 0)
+    setObjectCamera('health', 'Other')
+    screenCenter('health')
+    addLuaSprite('health')
+    setProperty('health.alpha', 0)
+    addLuaSprite('health')
+
+    makeLuaSprite('BlackCube')
+    makeGraphic("BlackCube", 500, 100, '000000')
+    setObjectCamera('BlackCube', 'Other')
+    setProperty('BlackCube.x', 145)
+    setProperty('BlackCube.y', 150)
+    addLuaSprite('BlackCube')
+    setProperty('BlackCube.visible', false)
+
+    makeLuaText('textWarning', "Warning: Halved Health", 0, 0, 0)
+    setTextSize("textWarning", 25)
+    screenCenter('textWarning')
+    setProperty('textWarning.y', 420)
+    setObjectCamera("textWarning", 'Other')
+    setProperty('textWarning.alpha', 0)
+    addLuaText('textWarning')
+    setTextAlignment("textWarning", 'center')
 end
 
-function onUpdate()
-
+function onStepHit()
     if curStep == 776 then
-        triggerEvent('Camera Follow Pos', '300', '350')
+        triggerEvent('Camera Follow Pos', '600', '350')
         setProperty('boyfriend.alpha', 0)
 		setProperty('dad.alpha', 0)
         addLuaSprite('Black')
@@ -27,12 +55,31 @@ function onUpdate()
 		setProperty('boyfriend.alpha', 1)
 	end
 
-    if curStep == 986 then
+    if curStep == 987 then
         addLuaSprite('Eye', false)
         playAnim('Eye', 'Eye', true)
     end
-    
+
+    if curStep == 1028 then
+        doTweenAlpha("tweenthinglol", "health", 1, 0.5, "Linear")
+        doTweenAlpha("tweenthing2", "textWarning", 1, 0.5, "Linear")
+    end
+
+    if curStep == 1034 then
+        setProperty('BlackCube.visible', true)
+        doTweenY("tweenthingmove", "BlackCube", 280, 0.5, "ExpoInOut")
+    end
+
+    if curStep == 1044 then
+        doTweenAlpha("tweenthinglol1", "health", 0, 0.5, "ExpoInOut")
+        doTweenAlpha("tweenthing21", "textWarning", 0, 0.5, "ExpoInOut")
+        doTweenAlpha("tweenthing22", "BlackCube", 0, 0.5, "ExpoInOut")
+    end
+
     if curStep == 1048 then
+        removeLuaSprite('BlackCube')
+        removeLuaSprite('health')
+        removeLuaText('textWarning')
         triggerEvent('Camera Follow Pos', '', '')
         setProperty('dad.alpha', 1)
         setProperty('health', 1)
@@ -41,19 +88,32 @@ function onUpdate()
         end
         removeLuaSprite('Black')
         removeLuaSprite('Eye')
+
+        setObjectCamera('Goop', 'HUD')
+        setObjectOrder('Goop', 29)
+        setObjectOrder('iconP2', 30)
+        addToGroup('uiGroup', 'Goop')
+        addLuaSprite('Goop', false)
+        playAnim('Goop', 'Goop', true)
     end
-    
+end
+
+function onUpdate()    
     if curStep > 1048 then
         for notesLength = 0,getProperty('notes.length') do
             if getPropertyFromGroup('notes',notesLength,'hitHealth') > 0 and getProperty('health') > 1 then
                 setPropertyFromGroup('notes',notesLength,'hitHealth', 0)
+            end
+            
+            if getProperty('health') > 1 then
+                setProperty('health', 1);
             end
         end
     end
 end
 
 function opponentNoteHit()
-    if curStep > 1304 then
+    if curStep > 1048 then
     health = getProperty('health')
         if getProperty('health') > 0.1 then
             setProperty('health', health- 0.01);

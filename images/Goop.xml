@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Goop.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Goop0001" x="0" y="222" width="322" height="68" frameX="1" frameY="-225" frameWidth="640" frameHeight="480"/>
+	<SubTexture name="Goop0002" x="0" y="0" width="323" height="77" frameX="2" frameY="-225" frameWidth="640" frameHeight="480"/>
+	<SubTexture name="Goop0003" x="0" y="154" width="322" height="68" frameX="1" frameY="-224" frameWidth="640" frameHeight="480"/>
+	<SubTexture name="Goop0004" x="0" y="77" width="321" height="77" frameX="1" frameY="-223" frameWidth="640" frameHeight="480"/>
+</TextureAtlas>
