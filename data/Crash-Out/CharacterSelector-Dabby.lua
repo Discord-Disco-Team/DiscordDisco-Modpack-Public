@@ -24,6 +24,7 @@ if not isStoryMode then
             "bf",
             "Nitro bf",
             "luifann-player",
+            "ttfanplay",
             "Ritz" 
             }
         characterNames = {
@@ -32,7 +33,8 @@ if not isStoryMode then
             "Girlfriend",
             "Boyfriend (Classic)",
             "Boyfriend (Old)",
-            "luifann-player",
+            "Luigifan",
+            "Luigifan (Injured)",
             "Ritz" 
             }
         for i = 1, #characters do

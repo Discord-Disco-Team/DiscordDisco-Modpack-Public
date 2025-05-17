@@ -17,6 +17,16 @@ function onSongStart()
             game.vocals.loadEmbedded(Paths.returnSound(null, StringTools.replace(game.curSong.toLowerCase(), " ", "-") + "/Voices-" + userTestLol, 'songs'));
         }
     } 
+    else if ((game.boyfriend.curCharacter == 'luifann-player') || (game.boyfriend.curCharacter == 'ttfanplay') || (game.boyfriend.curCharacter == 'ttfan')) {
+        
+        userTestLol = 'luigifan';
+
+        if (FileSystem.exists("boosts/" + Mods.currentModDirectory + "/songs/" + StringTools.replace(game.curSong.toLowerCase(), " ", "-") + "/Voices-" + userTestLol + ".ogg")) {
+            debugPrint('test');
+            Paths.voices(game.curSong, userTestLol);
+            game.vocals.loadEmbedded(Paths.returnSound(null, StringTools.replace(game.curSong.toLowerCase(), " ", "-") + "/Voices-" + userTestLol, 'songs'));
+        }
+    } 
     else if (FileSystem.exists("boosts/" + Mods.currentModDirectory + "/songs/" + StringTools.replace(game.curSong.toLowerCase(), " ", "-") + "/Voices-" + userTestLol + ".ogg")) {
         debugPrint('test');
         Paths.voices(game.curSong, userTestLol);

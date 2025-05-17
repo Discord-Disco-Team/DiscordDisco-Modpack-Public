@@ -2,7 +2,10 @@
 	"animations": [
 		{
 			"loop": false,
-			"offsets": [71, -297],
+			"offsets": [
+				71,
+				-297
+			],
 			"anim": "idle",
 			"fps": 24,
 			"name": "idle",
@@ -10,7 +13,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [20, -318],
+			"offsets": [
+				40,
+				-313
+			],
 			"anim": "singLEFT",
 			"fps": 24,
 			"name": "left",
@@ -18,7 +24,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [20, -318],
+			"offsets": [
+				40,
+				-303
+			],
 			"anim": "singLEFTmiss",
 			"fps": 24,
 			"name": "lMiss",
@@ -26,7 +35,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [51, -322],
+			"offsets": [
+				31,
+				-322
+			],
 			"anim": "singDOWN",
 			"fps": 24,
 			"name": "down",
@@ -34,7 +46,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [51, -322],
+			"offsets": [
+				41,
+				-322
+			],
 			"anim": "singDOWNmiss",
 			"fps": 24,
 			"name": "dMiss",
@@ -42,7 +57,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [-29, -252],
+			"offsets": [
+				-9,
+				-262
+			],
 			"anim": "singUP",
 			"fps": 24,
 			"name": "up",
@@ -50,7 +68,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [-29, -252],
+			"offsets": [
+				-19,
+				-262
+			],
 			"anim": "singUPmiss",
 			"fps": 24,
 			"name": "uMiss",
@@ -58,7 +79,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [-24, -335],
+			"offsets": [
+				-24,
+				-325
+			],
 			"anim": "singRIGHT",
 			"fps": 24,
 			"name": "right",
@@ -66,7 +90,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [-24, -335],
+			"offsets": [
+				-24,
+				-325
+			],
 			"anim": "singRIGHTmiss",
 			"fps": 24,
 			"name": "rMiss",
@@ -74,7 +101,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [72, -296],
+			"offsets": [
+				72,
+				-296
+			],
 			"anim": "hey",
 			"fps": 24,
 			"name": "hey",
@@ -82,7 +112,10 @@
 		},
 		{
 			"loop": false,
-			"offsets": [71, -297],
+			"offsets": [
+				71,
+				-297
+			],
 			"anim": "hi guys",
 			"fps": 24,
 			"name": "hi guys",
@@ -92,11 +125,21 @@
 	"vocals_file": "Ritz",
 	"no_antialiasing": false,
 	"image": "characters/ritz",
-	"position": [0, 50],
+	"position": [
+		-100,
+		20
+	],
 	"healthicon": "ritz",
 	"flip_x": true,
-	"healthbar_colors": [254, 142, 30],
-	"camera_position": [120, 340],
+	"healthbar_colors": [
+		254,
+		142,
+		30
+	],
+	"camera_position": [
+		-50,
+		400
+	],
 	"sing_duration": 6.1,
 	"scale": 0.75,
 	"_editor_isPlayer": true

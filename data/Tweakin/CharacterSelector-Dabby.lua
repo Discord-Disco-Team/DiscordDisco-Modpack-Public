@@ -19,6 +19,8 @@ if not isStoryMode then
         triggerEvent("Camera Follow Pos", "100", "400")
         characters = { 
             getProperty("boyfriend.curCharacter"),
+            "luifann-player",
+            "ttfanplay",
             "bf-discord",
             "gf-discord",
             "bf",
@@ -26,6 +28,8 @@ if not isStoryMode then
             }
         characterNames = {
             "Default",
+            "Luigifan",
+            "Luigifan (Injured)",
             "Boyfriend",
             "Girlfriend",
             "Boyfriend (Classic)",
