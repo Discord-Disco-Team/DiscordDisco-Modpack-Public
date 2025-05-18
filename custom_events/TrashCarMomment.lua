@@ -1,15 +1,8 @@
 function onCreate()
-	if songName == 'Pull Up' then
-		CarX = -500
-		CarY = 250
-		CarFlingX = -800
-		CarFlingY = -500
-	else
 		CarX = 500
 		CarY = 450
 		CarFlingX = -800
 		CarFlingY = -400
-	end
 
 	makeLuaSprite('Carlol', 'TrashCar', CarX, CarY)
 	addLuaSprite('Carlol', true)
@@ -27,6 +20,10 @@ function onCreate()
 	Zoom = getProperty('defaultCamZoom')
 	PlayerX = getProperty("boyfriend.x") - 100
 	PlayerY = getProperty("boyfriend.y") - 100
+
+	if songName == 'Shattering-The-Sky' then
+		AchievementChecker = true
+	end
 end
 
 function onEvent(n, v1, v2)
@@ -78,6 +75,9 @@ function onUpdate()
 			setProperty('health', getProperty('health') - 1);
 			runTimer('Reset', 1.5)
 			cookCheck = false;
+			if songName == 'Shattering-The-Sky' then
+				AchievementChecker = false
+			end
 		end
 
 		if botPlay == true and cookCheck == true then
@@ -129,5 +129,11 @@ function onTimerCompleted(tag)
 		setProperty("Carlol.x", CarX)
 		setProperty("Carlol.y", CarY)
 		setProperty("Carlol.angle", 0)
+	end
+end
+
+function onEndSong()
+	if songName == 'Shattering-The-Sky' and AchievementChecker == true then
+		unlockAchievement('eyedodge')
 	end
 end
