@@ -1,0 +1,99 @@
+{
+	"storyName": "funkin' with the bois!",
+	"difficulties": "Classic",
+	"hideFreeplay": false,
+	"weekBackground": "the origin",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "WeekDD1",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Stainless old",
+			"iron",
+			[
+				60,
+				60,
+				195
+			],
+			"Legacy",
+			"Legacy"
+		],
+		[
+			"Lets-a-go old",
+			"luigi",
+			[
+				60,
+				60,
+				195
+			],
+			"Legacy",
+			"Legacy"
+		],
+		[
+			"Cracker old",
+			"chris",
+			[
+				60,
+				60,
+				195
+			],
+			"Legacy",
+			"Legacy"
+		],
+		[
+			"Gaylord old",
+			"antchrust",
+			[
+				60,
+				60,
+				195
+			],
+			"Legacy",
+			"Legacy"
+		],
+		[
+			"Pull-up old",
+			"trash",
+			[
+				60,
+				60,
+				195
+			],
+			"Legacy",
+			"Legacy"
+		],
+		[
+			"Crayzy old",
+			"didez",
+			[
+				60,
+				60,
+				195
+			],
+			"Legacy",
+			"Legacy"
+		],
+		[
+			"Greater Evil",
+			"antchrust",
+			[
+				60,
+				60,
+				195
+			],
+			"Legacy",
+			"Legacy"
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "Disco"
+}

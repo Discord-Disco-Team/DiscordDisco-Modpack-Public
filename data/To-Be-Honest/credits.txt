@@ -1,4 +1,4 @@
-AbicusNull,
+Abicus_Null,
 Lazibones,
-NinaNorthern,
+Nina.Northern,
 N/A

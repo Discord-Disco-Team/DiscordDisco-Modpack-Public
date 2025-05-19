@@ -1,6 +1,6 @@
 function onCreatePost()
-
-        makeLuaSprite('sky', 'DiscordCity/discordCity-sky', -641, -322);
+	
+		makeLuaSprite('sky', 'DiscordCity/discordCity-sky', -641, -322);
 	    setLuaSpriteScrollFactor('sky', 0, 0);
 	    scaleObject('sky', 0.7, 0.7);
 
@@ -16,9 +16,46 @@ function onCreatePost()
 		scaleObject("stage", 2.6, 2.6)
 		setScrollFactor("stage", 1, 1)
 
+		makeLuaSprite('backfake', 'stageback', -111, -170);
+	    setLuaSpriteScrollFactor('backfake', 1, 1);
+	    scaleObject('backfake', 1.4, 1.4);
+
+	    makeLuaSprite('curtain', 'stagecurtains', -111, -170);
+	    setLuaSpriteScrollFactor('curtain', 1, 1);
+	    scaleObject('curtain', 1.4, 1.4);
+
+        makeLuaSprite('stagefake', 'stagefront', -111, 870);
+	    setLuaSpriteScrollFactor('stagefake', 1, 1);
+	    scaleObject('stagefake', 1.4, 1.4);
+
         addLuaSprite("sky", false)
         addLuaSprite("back", false)
         addLuaSprite("mid", false)
         addLuaSprite("stage", false)
+		addLuaSprite("backfake", false)
+		addLuaSprite("curtain", true)
+		addLuaSprite("stagefake", false)
 
+		triggerEvent('Change Character', 'dad', 'gf')
+
+		setProperty("boyfriend.x", 1800)
+		setProperty("boyfriend.y", 750)
+		setProperty("dad.x", 1244)
+		setProperty("dad.y", 400)
+end
+
+function onStepHit()
+	if curStep == 127 then
+	triggerEvent('Change Character', 'bf', 'bf-tutorial')
+	triggerEvent('Change Character', 'dad', 'gf-tutorial')
+
+	setProperty("boyfriend.x", 2045)
+	setProperty("boyfriend.y", 850)
+	setProperty("dad.x", 844)
+	setProperty("dad.y", 450)
+
+	removeLuaSprite("backfake")
+	removeLuaSprite("curtain")
+	removeLuaSprite("stagefake")
+	end
 end

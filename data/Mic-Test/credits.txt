@@ -1,4 +1,4 @@
-NinaNorthern,
+Nina.Northern,
 Devilish,
 Meko + Freedles,
-NinaNorthern
+Nina.Northern

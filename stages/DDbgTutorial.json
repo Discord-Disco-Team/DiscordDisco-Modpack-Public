@@ -4,7 +4,7 @@
 	"isPixelStage": false,
 
 	"boyfriend": [2045,370],
-	"girlfriend": [650,550],
-	"opponent": [1250,430]
-        "hide_girlfriend": true,
+	"opponent": [1250,430],
+	"girlfriend": [1145,550],
+    "hide_girlfriend": false
 }

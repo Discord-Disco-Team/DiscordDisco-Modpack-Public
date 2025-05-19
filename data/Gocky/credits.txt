@@ -1,4 +1,4 @@
-NinaNorthern,
+Nina.Northern,
 Lazibones,
-NinaNorthern,
-NinaNorthern
+Nina.Northern,
+Nina.Northern
