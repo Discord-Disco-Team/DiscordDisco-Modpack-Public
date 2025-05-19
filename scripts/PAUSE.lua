@@ -67,23 +67,27 @@ function onCreate()
     setObjectCamera("splashTxt", 'camOther')
     setProperty('splashTxt.alpha', 0)
     addLuaText('splashTxt')
-
-    workingText = stringSplit(getTextFromFile('data/'..songName..'/credits.txt'), ',')
-
-    for i = 1, 4 do 
-        if workingText[i] == nil or workingText[i] == '' then
-            placeholderText = "Error Occured While Loading Credits \n\nEither no credit file exists or \nthere is an error with the \ncurrent credit file"
-        elseif songName == "Mic-Test" then
-            placeholderText = workingText[1]..' as COMPOSER(S)'..workingText[2]..' as CHARTER'..workingText[3]..' as SPRITE ARTIST(S)'..workingText[4]..' as BACKGROUND ARTIST\n\nImportant Note: Any songs involving Boyfriend(By Meko) and Girlfriend(By Freedles) do not credit them as sprite artists to save space. Just remember these two are the ones who made the Gf and Bf you see everywhere.'
-        else
-            placeholderText = workingText[1]..' as COMPOSER(S)'..workingText[2]..' as CHARTER'..workingText[3]..' as SPRITE ARTIST(S)'..workingText[4]..' as BACKGROUND ARTIST'
-        end
-    end
 end
 
 option = {'Resume', 'Restart', 'Options', 'Bios', 'Awards', 'Exit'}
 
 function onPause()
+
+    workingText = stringSplit(getTextFromFile('data/'..songName..'/credits.txt'), ',')
+    for i = 1, 4 do 
+        if workingText[i] == nil or workingText[i] == '' then
+            placeholderText = "Error Occured While Loading Credits \n\nEither no credit file exists or \nthere is an error with the \ncurrent credit file"
+        elseif songName == "Mic-Test" then
+            if curStep < 128 then
+            placeholderText = 'Funkin Team as COMPOSER(S)\n\nFunkin Team as CHARTER\n\nFunkin Team as SPRITE ARTIST(S)\n\nFunkin Team as BACKGROUND ARTIST'
+            elseif curStep >= 128 then
+            placeholderText = workingText[1]..' as COMPOSER(S)'..workingText[2]..' as CHARTER'..workingText[3]..' as SPRITE ARTIST(S)'..workingText[4]..' as BACKGROUND ARTIST\n\nImportant Note: Any songs involving Boyfriend(By Meko) and Girlfriend(By Freedles) do not credit them as sprite artists to save space. Just remember these two are the ones who made the Gf and Bf you see everywhere.'
+            end
+        else
+            placeholderText = workingText[1]..' as COMPOSER(S)'..workingText[2]..' as CHARTER'..workingText[3]..' as SPRITE ARTIST(S)'..workingText[4]..' as BACKGROUND ARTIST'
+        end
+    end
+
     openCustomSubstate('pauseState', true);
     return Function_Stop;
 end

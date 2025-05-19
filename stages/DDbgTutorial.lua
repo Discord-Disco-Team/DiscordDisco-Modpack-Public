@@ -37,6 +37,7 @@ function onCreatePost()
 		addLuaSprite("stagefake", false)
 
 		triggerEvent('Change Character', 'dad', 'gf')
+		setScrollFactor("dad", 1, 1)
 
 		setProperty("boyfriend.x", 1800)
 		setProperty("boyfriend.y", 750)
@@ -48,11 +49,13 @@ function onStepHit()
 	if curStep == 127 then
 	triggerEvent('Change Character', 'bf', 'bf-tutorial')
 	triggerEvent('Change Character', 'dad', 'gf-tutorial')
+	triggerEvent('Set Cam Zoom', '0.6')
 
 	setProperty("boyfriend.x", 2045)
 	setProperty("boyfriend.y", 850)
 	setProperty("dad.x", 844)
 	setProperty("dad.y", 450)
+	setScrollFactor("dad", 1, 1)
 
 	removeLuaSprite("backfake")
 	removeLuaSprite("curtain")
