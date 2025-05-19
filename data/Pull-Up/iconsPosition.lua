@@ -1,6 +1,6 @@
 function onCreate()
     Land = getProperty("boyfriend.y") - 225
-    ResetX = getProperty("dad.X")
+    ResetX = getProperty("dad.x")
     ResetY = getProperty("dad.y")
 end
 

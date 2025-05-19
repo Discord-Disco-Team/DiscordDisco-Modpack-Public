@@ -47,6 +47,12 @@ if not isStoryMode then
     end
 end
 
+if isStoryMode then
+    function onCreatePost()
+        addLuaSprite('table', true)
+    end
+end
+
 if not isStoryMode then
     function onUpdatePost(elapsed)
         if not selectedChar then
