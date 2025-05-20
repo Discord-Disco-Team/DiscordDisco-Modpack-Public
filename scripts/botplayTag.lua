@@ -6,7 +6,7 @@ function onCreatePost()
 
 	makeLuaSprite('discordAppTag', 'appTag', 0, 0);
 
-	if songName == 404 then
+	if songName == "404" then
 	addToGroup('uiGroup', 'discordAppTag')
 	end
 	

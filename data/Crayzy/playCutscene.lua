@@ -1,7 +1,7 @@
 playVideo = true;
 
 function onStartCountdown()
-	if isStoryMode then
+	if isStoryMode and not seenCutscene then
 		if playVideo then
 			startVideo('CrayCray');
 			playVideo = false;

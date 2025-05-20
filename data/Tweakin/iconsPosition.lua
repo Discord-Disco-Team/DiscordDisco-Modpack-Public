@@ -7,11 +7,13 @@ function onCreate()
     makeAnimatedLuaSprite('Eye', 'Eye', 100, -200)
 	addAnimationByPrefix('Eye', 'Eye', 'Eye', 8 , true)
 	scaleObject("Eye", 1.8, 1.8)
+    setProperty('Eye.antialiasing', false)
 	setScrollFactor("Eye", 0, 0)
 
     makeAnimatedLuaSprite('Goop', 'Goop', 263, 365)
 	addAnimationByPrefix('Goop', 'Goop', 'Goop', 6 , true)
 	scaleObject("Goop", 1.2, 1.2)
+    setProperty('Goop.antialiasing', false)
 	setScrollFactor("Goop", 0, 0)
 
     makeLuaSprite('Black')
@@ -40,6 +42,7 @@ function onCreate()
     setObjectCamera("textWarning", 'Other')
     setProperty('textWarning.alpha', 0)
     addLuaText('textWarning')
+    setProperty('textWarning.antialiasing', false)
     setTextAlignment("textWarning", 'center')
 end
 

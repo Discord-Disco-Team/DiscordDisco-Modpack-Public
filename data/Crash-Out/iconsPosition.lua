@@ -13,6 +13,7 @@ function onCreate()
     playAnim('Goop', 'Goop', true)
     setObjectOrder('Goop', 20)
     setObjectOrder('iconP2', 21)
+    setProperty('Goop.antialiasing', false)
     addToGroup('uiGroup', 'Goop')
 end
 
