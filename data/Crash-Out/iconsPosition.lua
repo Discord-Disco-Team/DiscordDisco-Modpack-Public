@@ -4,7 +4,13 @@ function onUpdatePost(elapsed)
 end
 
 function onCreate()
-    makeAnimatedLuaSprite('Goop', 'Goop', 263, 365)
+    if downscroll == true then
+        useY = -197
+    elseif downscroll == false then
+        useY = 365
+    end
+
+    makeAnimatedLuaSprite('Goop', 'Goop', 263, useY)
 	addAnimationByPrefix('Goop', 'Goop', 'Goop', 6 , true)
 	scaleObject("Goop", 1.2, 1.2)
 	setScrollFactor("Goop", 0, 0)
