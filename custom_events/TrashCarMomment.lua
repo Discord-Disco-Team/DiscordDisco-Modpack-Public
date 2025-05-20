@@ -133,7 +133,7 @@ function onTimerCompleted(tag)
 end
 
 function onEndSong()
-	if songName == 'Shattering-The-Sky' and AchievementChecker == true then
+	if songName == 'Shattering-The-Sky' and AchievementChecker == true and not botPlay and not practice then
 		unlockAchievement('eyedodge')
 	end
 end
