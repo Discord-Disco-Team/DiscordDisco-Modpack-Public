@@ -1,4 +1,4 @@
---Made By thesilliestgeese, credit me if used in a mod!
+-- Made By thesilliestgeese, credit me if used in a mod!
 selectedChar = false
 charNum = 1
 
@@ -7,7 +7,7 @@ function onSongStart()
     triggerEvent("Change Character", "2", "no-gf")
 end
 
---local luaDebugMode = true
+-- local luaDebugMode = true
 if not isStoryMode then
     function onCreatePost()
         makeLuaSprite('Selector', 'Selecty')
@@ -17,24 +17,10 @@ if not isStoryMode then
         addLuaSprite('Selector')
 
         triggerEvent("Camera Follow Pos", "100", "400")
-        characters = { 
-            getProperty("boyfriend.curCharacter"),
-            "luifann-player",
-            "ttfanplay",
-            "bf-discord",
-            "gf-discord",
-            "bf",
-            "Nitro bf" 
-            }
-        characterNames = {
-            "Default",
-            "Luigifan",
-            "Luigifan (Injured)",
-            "Boyfriend",
-            "Girlfriend",
-            "Boyfriend (Classic)",
-            "Boyfriend (Old)"
-            }
+        characters = {getProperty("boyfriend.curCharacter"), "luifann-player", "ttfanplay", "bf-discord", "gf-discord",
+                      "bf", "Nitro bf"}
+        characterNames = {"Default", "Luigifan", "Luigifan (Injured)", "Boyfriend", "Girlfriend", "Boyfriend (Classic)",
+                          "Boyfriend (Old)"}
         for i = 1, #characters do
             debugPrint(i)
             addCharacterToList(characters[i], 'bf')
@@ -52,39 +38,39 @@ if not isStoryMode then
     function onUpdatePost(elapsed)
         if not selectedChar then
             if keyJustPressed("right") then
-                    if charNum + 1 >= #characters + 1 then
-                        charNum = 1
-                    else
-                        charNum = charNum + 1
-                    end
-                    triggerEvent("Change Character", "0", characters[charNum])
+                if charNum + 1 >= #characters + 1 then
+                    charNum = 1
+                else
+                    charNum = charNum + 1
                 end
-
-                if keyJustPressed("left") then
-                    if charNum == 1 then
-                        charNum = #characters
-                    else
-                        charNum = charNum - 1
-                    end
-                    triggerEvent("Change Character", "0", characters[charNum])
-                end
-                screenCenter("charName", "x")
-                if keyJustPressed("back") then
-                    selectedChar = true
-                    startCountdown()
-                    restartSong()
-                end
-                if keyJustPressed("accept") then
-                    triggerEvent("Camera Follow Pos", "", "")
-                    doTweenAlpha('TWEAN', 'Selector', 0, 0.5, 'QuadInOut', 'linear')
-                    setProperty("charName.visible", false)
-                    selectedChar = true
-                    startCountdown()
-                end
-                setTextString("charName", characterNames[charNum])
+                triggerEvent("Change Character", "0", characters[charNum])
             end
+
+            if keyJustPressed("left") then
+                if charNum == 1 then
+                    charNum = #characters
+                else
+                    charNum = charNum - 1
+                end
+                triggerEvent("Change Character", "0", characters[charNum])
+            end
+            screenCenter("charName", "x")
+            if keyJustPressed("back") then
+                selectedChar = true
+                startCountdown()
+                restartSong()
+            end
+            if keyJustPressed("accept") then
+                triggerEvent("Camera Follow Pos", "", "")
+                doTweenAlpha('TWEAN', 'Selector', 0, 0.5, 'QuadInOut', 'linear')
+                setProperty("charName.visible", false)
+                selectedChar = true
+                startCountdown()
+            end
+            setTextString("charName", characterNames[charNum])
         end
     end
+end
 
 if not isStoryMode then
     function onStartCountdown()

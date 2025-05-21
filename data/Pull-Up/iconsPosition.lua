@@ -5,20 +5,20 @@ function onCreate()
 end
 
 function onUpdatePost(elapsed)
-    setProperty("iconP1.x", 950, 50)    
+    setProperty("iconP1.x", 950, 50)
     setProperty("iconP2.x", 175, 50)
 end
 
 function onUpdate()
     if curStep == 560 then
-    triggerEvent('Change Character', 'dad', 'capycara')
-    setProperty('dad.y', -600)
-    setProperty('dad.alpha', 0)
+        triggerEvent('Change Character', 'dad', 'capycara')
+        setProperty('dad.y', -600)
+        setProperty('dad.alpha', 0)
     end
 
     if curStep == 568 then
-    doTweenY('Car', 'dad', Land, 0.5, 'ExpoInOut')
-    doTweenAlpha('Car1', 'dad', 1, 0.5, 'ExpoInOut')
+        doTweenY('Car', 'dad', Land, 0.5, 'ExpoInOut')
+        doTweenAlpha('Car1', 'dad', 1, 0.5, 'ExpoInOut')
     end
 
     if curStep == 824 then

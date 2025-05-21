@@ -1,5 +1,5 @@
 function onCreatePost()
-    for strumLineNotes = 0,3 do
-        setPropertyFromGroup('strumLineNotes',strumLineNotes,'visible',false)
+    for strumLineNotes = 0, 3 do
+        setPropertyFromGroup('strumLineNotes', strumLineNotes, 'visible', false)
     end
 end

@@ -1,15 +1,15 @@
 function onUpdatePost(elapsed)
-    setProperty("iconP1.x", 950)    
+    setProperty("iconP1.x", 950)
     setProperty("iconP2.x", 175)
 end
 
 function onBeatHit()
-    --if gameGimmicks == false then
-        health = getProperty('health')
-        if getProperty('health') > 0.25 then
-            setProperty('health', health -0.01);
-        end
-    --end
+    -- if gameGimmicks == false then
+    health = getProperty('health')
+    if getProperty('health') > 0.25 then
+        setProperty('health', health - 0.01);
+    end
+    -- end
 end
 
 function onCreate()
@@ -18,12 +18,12 @@ function onCreate()
     elseif downscroll == false then
         useY = 365
     end
-    
+
     makeAnimatedLuaSprite('Goop', 'Goop', 263, useY)
-	addAnimationByPrefix('Goop', 'Goop', 'Goop', 6 , true)
-	scaleObject("Goop", 1.2, 1.2)
+    addAnimationByPrefix('Goop', 'Goop', 'Goop', 6, true)
+    scaleObject("Goop", 1.2, 1.2)
     setProperty('Goop.antialiasing', false)
-	setScrollFactor("Goop", 0, 0)
+    setScrollFactor("Goop", 0, 0)
 end
 
 function onStepHit()
@@ -37,13 +37,13 @@ function onStepHit()
     end
 end
 
-function onUpdate()    
+function onUpdate()
     if curStep > 1536 then
-        for notesLength = 0,getProperty('notes.length') do
-            if getPropertyFromGroup('notes',notesLength,'hitHealth') > 0 and getProperty('health') > 1 then
-                setPropertyFromGroup('notes',notesLength,'hitHealth', 0)
+        for notesLength = 0, getProperty('notes.length') do
+            if getPropertyFromGroup('notes', notesLength, 'hitHealth') > 0 and getProperty('health') > 1 then
+                setPropertyFromGroup('notes', notesLength, 'hitHealth', 0)
             end
-            
+
             if getProperty('health') > 1 then
                 setProperty('health', 1);
             end

@@ -4,9 +4,7 @@
     - RGB split
 
     Original Shader: https://www.shadertoy.com/view/sl3GDr
-]]
-
-local shaderName = "crt"
+]] local shaderName = "crt"
 
 function onCreate()
     if shadersEnabled == true then
@@ -18,14 +16,14 @@ function onCreate()
         setSpriteShader("vhsrgb", shaderName)
 
         addHaxeLibrary("ShaderFilter", "openfl.filters")
-        
+
         runHaxeCode([[
             var shader = game.getLuaObject("vhsrgb").shader;
             var filter = new ShaderFilter(shader);
             game.camHUD.setFilters([filter]);
             game.camGame.setFilters([filter]);
         ]])
-        
+
         reloadShader()
 
     elseif shadersEnabled == false then
@@ -35,11 +33,11 @@ end
 
 function onUpdate(elapsed)
     if shadersEnabled == true then
-    local time = os.clock()
-    setShaderFloat("vhsrgb", "iTime", time)
+        local time = os.clock()
+        setShaderFloat("vhsrgb", "iTime", time)
 
-    if curStep == 1212 then
-    reloadShader()
-    end
+        if curStep == 1212 then
+            reloadShader()
+        end
     end
 end

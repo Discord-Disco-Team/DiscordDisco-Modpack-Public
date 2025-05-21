@@ -1,7 +1,6 @@
---Event By Cappes--
---https://gamebanana.com/members/2943717--
---https://www.youtube.com/channel/UCw3_9Y6Yc-K4lhlARuqe5kQ-- --its inactive lol--
-
+-- Event By Cappes--
+-- https://gamebanana.com/members/2943717--
+-- https://www.youtube.com/channel/UCw3_9Y6Yc-K4lhlARuqe5kQ-- --its inactive lol--
 local defaultCharacter = 'YourDefaultCharacter'
 local defaultText = 'YourDefaultText'
 
@@ -16,17 +15,16 @@ function estimateTextWidth(text, averageLetterWidth)
     return width
 end
 
-
 function onEvent(name, value1, value2)
     if name == 'minecraftChat' then
         -- do the text formatting
-            if value1 == '' then
-                value1 = defaultCharacter
-            end
-            if value2 == '' then
-                value2 = defaultText
-            end
-        textToWrite = tostring('<'..value1..'> '..value2)
+        if value1 == '' then
+            value1 = defaultCharacter
+        end
+        if value2 == '' then
+            value2 = defaultText
+        end
+        textToWrite = tostring('<' .. value1 .. '> ' .. value2)
         ID = ID + 1
 
         local boxWidth = estimateTextWidth(textToWrite, 17)
@@ -35,7 +33,7 @@ function onEvent(name, value1, value2)
         makeLuaSprite('chatBox' .. ID, 'empty', textCoordX, textCoordY + 3)
         makeGraphic('chatBox' .. ID, boxWidth, 36, '000000')
         setObjectCamera('chatBox' .. ID, 'other')
-        setProperty('chatBox'..ID..'.alpha', 0.4)  -- Fix the quotes here
+        setProperty('chatBox' .. ID .. '.alpha', 0.4) -- Fix the quotes here
         addLuaSprite('chatBox' .. ID, true)
 
         -- Text Shadow
@@ -60,7 +58,7 @@ function onEvent(name, value1, value2)
         -- set all the shit
         setTextString('mcText' .. ID, textToWrite)
         setTextString('mcTextS' .. ID, textToWrite)
-        runTimer('mcTextTimer', 2, 0)  -- Fix the timer argument
+        runTimer('mcTextTimer', 2, 0) -- Fix the timer argument
 
         for i = 1, tonumber(ID - 1) do
             -- Calculate the new Y position based on the iteration
@@ -72,9 +70,9 @@ function onEvent(name, value1, value2)
 
         end
     elseif name == 'clearChat' then
-        for i = 0, ID do  -- Fix the loop range
+        for i = 0, ID do -- Fix the loop range
             cancelTimer('mcTextTimer')
-            if value1 == '' then 
+            if value1 == '' then
                 value1 = 0.5
             end
             doTweenAlpha('mcText' .. i, 'mcText' .. i, 0, value1, 'sineIn')
@@ -86,7 +84,7 @@ end
 
 function onTimerCompleted(timername)
     if timername == 'mcTextTimer' then
-        for i = 0, ID do  -- Fix the loop range
+        for i = 0, ID do -- Fix the loop range
             doTweenAlpha('mcText' .. i, 'mcText' .. i, 0, 1.5, 'sineIn')
             doTweenAlpha('mcTextS' .. i, 'mcTextS' .. i, 0, 1.5, 'sineIn')
             doTweenAlpha('chatBox' .. i, 'chatBox' .. i, 0, 1.5, 'sineIn')

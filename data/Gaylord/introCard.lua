@@ -1,9 +1,7 @@
 -- [settings] --
-
---put your videoname here to cache it
---example: {'videoname','videoname2'}
---or leave it like that if you do not want to cache it.
-
+-- put your videoname here to cache it
+-- example: {'videoname','videoname2'}
+-- or leave it like that if you do not want to cache it.
 local composer = "Nina.Northen & FizzySoda" -- the song's composer
 local icon = "sodanina" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
 local disappearBeat = 172 -- the beat on which the card disappears
@@ -18,7 +16,7 @@ function onCreate()
     setObjectCamera("intro-notifbg", "other")
     addLuaSprite("intro-notifbg", false)
 
-    makeLuaSprite("intro-icon", "introCard/icons/"..icon, screenWidth + 200, screenHeight - 86)
+    makeLuaSprite("intro-icon", "introCard/icons/" .. icon, screenWidth + 200, screenHeight - 86)
     setObjectCamera("intro-icon", "other")
     updateHitbox("intro-icon")
     addLuaSprite("intro-icon", false)
@@ -40,12 +38,12 @@ function onCreate()
 end
 
 function onStepHit()
-	if curStep == 656 then
-	    doTweenX("intro-tween", "intro-notifbg", screenWidth - 360, 0.5, "circOut")
-	    if playDiscordSound == true then
-	        playSound("intro-discord", discordSoundVolume)
-	    end	
+    if curStep == 656 then
+        doTweenX("intro-tween", "intro-notifbg", screenWidth - 360, 0.5, "circOut")
+        if playDiscordSound == true then
+            playSound("intro-discord", discordSoundVolume)
         end
+    end
 end
 
 function onUpdate(elapsed)

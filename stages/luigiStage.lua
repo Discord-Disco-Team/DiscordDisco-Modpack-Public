@@ -14,7 +14,6 @@ function onCreate()
     setScrollFactor("wallagain", 0.2, 0.2)
     scaleObject("wallagain", 1.0, 0.8, true)
 
-
     makeLuaSprite("bushA", "NeonStage/Luigibush1", -300, 500)
     setScrollFactor("bushA", 1, 1)
     scaleObject("bushA", 0.8, 0.8, true)
@@ -31,8 +30,6 @@ function onCreate()
     setScrollFactor("bushD", 1, 1)
     scaleObject("bushD", 1.0, 1.0, true)
 
-
-
     makeLuaSprite("boxA", "NeonStage/Luigibox1", 50, 200)
     setScrollFactor("boxA", 0.45, 0.45)
     scaleObject("boxA", 0.8, 0.8, true)
@@ -40,8 +37,6 @@ function onCreate()
     makeLuaSprite("boxB", "NeonStage/Luigibox2", -80, 200)
     setScrollFactor("boxB", 0.45, 0.45)
     scaleObject("boxB", 0.8, 0.8, true)
-
-
 
     makeLuaSprite("boxC", "NeonStage/Luigibox2", 800, 200)
     setScrollFactor("boxC", 0.5, 0.5)
@@ -55,11 +50,10 @@ function onCreate()
     setScrollFactor("boxE", 0.5, 0.5)
     scaleObject("boxE", 1.0, 1.0, true)
 
-
     makeLuaSprite("floor", "NeonStage/Luigifloor", -1600, -1400)
     setScrollFactor("floor", 1, 1)
     scaleObject("floor", 2, 2, true)
-    
+
     addLuaSprite("wall", false)
     addLuaSprite("wallagain", false)
     addLuaSprite("floor", false)

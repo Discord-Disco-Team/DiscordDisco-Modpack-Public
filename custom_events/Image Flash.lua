@@ -6,14 +6,14 @@ function onEvent(name, value1, value2)
         doTweenColor('hello', 'image', 'FFFFFFFF', 0.8, 'quartIn');
         setObjectCamera('image', 'other');
         runTimer('wait', value2);
-	screenCenter('image')
-        
+        screenCenter('image')
+
         function onTimerCompleted(tag, loops, loopsleft)
             if tag == 'wait' then
                 doTweenAlpha('byebye', 'image', 0, 1, 'linear');
             end
         end
-        
+
         function onTweenCompleted(tag)
             if tag == 'byebye' then
                 removeLuaSprite('image', true);

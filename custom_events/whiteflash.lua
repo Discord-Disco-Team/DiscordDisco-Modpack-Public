@@ -1,40 +1,40 @@
 function onCreate()
 
-  makeLuaSprite('whiteflash', '', -500, -500)
+    makeLuaSprite('whiteflash', '', -500, -500)
 
-  makeGraphic('whiteflash', 2920, 2080, 'FFFFFF')
+    makeGraphic('whiteflash', 2920, 2080, 'FFFFFF')
 
-  setScrollFactor('whiteflash', 0, 0)
+    setScrollFactor('whiteflash', 0, 0)
 
-  addLuaSprite('whiteflash',true)
+    addLuaSprite('whiteflash', true)
 
-  setProperty('whiteflash.alpha', 0)
+    setProperty('whiteflash.alpha', 0)
 
 end
 
 function onEvent(name, value1, value2)
 
-  if name == 'whiteflash' then
+    if name == 'whiteflash' then
 
-    setProperty('whiteflash.alpha', 1)
+        setProperty('whiteflash.alpha', 1)
 
-    doTweenAlpha('whiteflashbye', 'whiteflash', 0, 1, 'linear')
+        doTweenAlpha('whiteflashbye', 'whiteflash', 0, 1, 'linear')
 
-  end
+    end
 
 end
 
 function onUpdate()
 
-  haha = false
+    haha = false
 
-  if getPropertyFromClass('flixel.FlxG', 'keys.justPressed.T') and not haha == true then
+    if getPropertyFromClass('flixel.FlxG', 'keys.justPressed.T') and not haha == true then
 
-    setProperty('whiteflash.alpha', 1)
+        setProperty('whiteflash.alpha', 1)
 
-    doTweenAlpha('whiteflashbye', 'whiteflash', 0, 1, 'linear')
+        doTweenAlpha('whiteflashbye', 'whiteflash', 0, 1, 'linear')
 
-  end
+    end
 
 end
 

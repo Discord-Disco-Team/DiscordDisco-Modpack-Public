@@ -4,6 +4,6 @@ end
 
 function onGameOver()
     if isAchievementUnlocked('neander') == false and keyJustPressed('reset') == false then
-      unlockAchievement('neander')
+        unlockAchievement('neander')
     end
 end

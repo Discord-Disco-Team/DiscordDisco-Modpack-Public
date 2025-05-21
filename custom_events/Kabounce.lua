@@ -1,14 +1,10 @@
 -- Inspired by the "Kaboom" event from Madness Vandalization from BBPanzu!! Check it here --> (https://gamebanana.com/mods/327032)
-
-
 --[[
     UPDATE LOG!!!!!
 
     V1: Initial Release
     V1.5: Optimizations!! by @BlueColorsin on discord
-]]
-
-function onEvent(tag, var1, var2)
+]] function onEvent(tag, var1, var2)
     if tag == 'Kabounce' then
         toggle = tonumber(splitStr(var1, ',')[1])
 
@@ -17,8 +13,10 @@ function onEvent(tag, var1, var2)
         bounceY = tonumber(splitStr(var2, ',')[3])
 
         if toggle == 0 then
-            local x = { 'angleGame', 'angleHUD', 'XGame', 'YHUD' }
-            for i = 1, 4 do cancelTween(x[i]) end
+            local x = {'angleGame', 'angleHUD', 'XGame', 'YHUD'}
+            for i = 1, 4 do
+                cancelTween(x[i])
+            end
 
             doTweenAngle('resetgame', 'camGame', 0, Cro, 'cubeOut');
             doTweenAngle('resetHUD', 'camHUD', 0, Cro, 'cubeOut');

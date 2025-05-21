@@ -1,11 +1,11 @@
-function onEvent(name,v1,v2)
+function onEvent(name, v1, v2)
     if name == 'Add Subtitle' then
         if v1 ~= '' then
             if not luaTextExists('SubtitleEvent') then
-                makeLuaText('SubtitleEvent',v1,screenWidth,0,screenHeight - 150)
-                setTextSize('SubtitleEvent',30)
+                makeLuaText('SubtitleEvent', v1, screenWidth, 0, screenHeight - 150)
+                setTextSize('SubtitleEvent', 30)
             else
-                setTextString('SubtitleEvent',v1)
+                setTextString('SubtitleEvent', v1)
             end
             if v2 ~= '' then
                 local color = string.lower(v2)
@@ -18,15 +18,15 @@ function onEvent(name,v1,v2)
                 elseif color == 'yellow' then
                     color = 'FFFF00'
                 else
-                    color = string.gsub(v2,'0xFF','')
+                    color = string.gsub(v2, '0xFF', '')
                 end
-                setProperty('SubtitleEvent.color',getColorFromHex(color))
+                setProperty('SubtitleEvent.color', getColorFromHex(color))
             end
-            setTextBorder('SubtitleEvent',1,'000000')
-            setObjectCamera('SubtitleEvent','other')
+            setTextBorder('SubtitleEvent', 1, '000000')
+            setObjectCamera('SubtitleEvent', 'other')
             addLuaText('SubtitleEvent')
         else
-            removeLuaText('SubtitleEvent',true)
+            removeLuaText('SubtitleEvent', true)
         end
     end
 end

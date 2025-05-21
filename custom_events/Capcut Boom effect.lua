@@ -1,11 +1,11 @@
 function onCreatePost()
     precacheImage('boom')
-	makeAnimatedLuaSprite('boom', 'boom', 0, 0)
+    makeAnimatedLuaSprite('boom', 'boom', 0, 0)
     addAnimationByPrefix('boom', 'boom', 'boom', 24, false)
     setObjectCamera('boom', 'other')
     scaleObject("boom", 2.2, 2.2)
-	addLuaSprite('boom', true)
-	setProperty('boom.alpha', 0)
+    addLuaSprite('boom', true)
+    setProperty('boom.alpha', 0)
 end
 
 function onEvent(n, v1, v2)
@@ -17,7 +17,7 @@ function onEvent(n, v1, v2)
 end
 
 function onTimerCompleted(tag, loopsleft)
-	if tag == 'boomRemove' then
-	    setProperty('boom.alpha', 0)
-	end
+    if tag == 'boomRemove' then
+        setProperty('boom.alpha', 0)
+    end
 end

@@ -5,8 +5,12 @@ function onUpdate(elapsed)
 end
 
 function onUpdatePost()
-    setProperty('iconP1.x', -800+getProperty('healthBar.x') + (getProperty('healthBar.width')*(remapToRange(getProperty('healthBar.percent'), -1, -100, 100, 0)*0.01))-(150 * getProperty('iconP1.scale.x'))/2 - 26*2)
-    setProperty('iconP2.x', -800+getProperty('healthBar.x') + (getProperty('healthBar.width')*(remapToRange(getProperty('healthBar.percent'), 0, -100, 100, 0)*0.01))+(150 * getProperty('iconP2.scale.x')-150)/2 - 26)
+    setProperty('iconP1.x', -800 + getProperty('healthBar.x') +
+        (getProperty('healthBar.width') * (remapToRange(getProperty('healthBar.percent'), -1, -100, 100, 0) * 0.01)) -
+        (150 * getProperty('iconP1.scale.x')) / 2 - 26 * 2)
+    setProperty('iconP2.x', -800 + getProperty('healthBar.x') +
+        (getProperty('healthBar.width') * (remapToRange(getProperty('healthBar.percent'), 0, -100, 100, 0) * 0.01)) +
+        (150 * getProperty('iconP2.scale.x') - 150) / 2 - 26)
 end
 
 function remapToRange(value, start1, stop1, start2, stop2)

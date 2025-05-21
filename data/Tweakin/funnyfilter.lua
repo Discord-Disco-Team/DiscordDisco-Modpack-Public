@@ -6,7 +6,7 @@ function onCreate()
     end
 
     initLuaShader(shaderName)
-    
+
     makeLuaSprite("awesomeGlow")
     makeGraphic("awesomeGlow", screenWidth, screenHeight)
     setSpriteShader("awesomeGlow", shaderName)
@@ -15,14 +15,14 @@ end
 
 function onUpdate(elapsed)
     if curStep == 1302 then
-        
-    runHaxeCode([[
+
+        runHaxeCode([[
         var shader = game.getLuaObject("awesomeGlow").shader;
         var filter = new ShaderFilter(shader);
         game.camGame.setFilters([filter]);
-    ]]) 
+    ]])
 
-    reloadShader()
+        reloadShader()
 
     end
 end

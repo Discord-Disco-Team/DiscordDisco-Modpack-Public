@@ -1,72 +1,72 @@
 function onCreate()
-	OGscroll = getPropertyFromClass('backend.ClientPrefs', 'data.downScroll')
-	setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', false)
-	setObjectCamera('uiGroup', "Game")
-	setProperty('uiGroup.y', '200')
-	setProperty("skipCountdown", true)
+    OGscroll = getPropertyFromClass('backend.ClientPrefs', 'data.downScroll')
+    setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', false)
+    setObjectCamera('uiGroup', "Game")
+    setProperty('uiGroup.y', '200')
+    setProperty("skipCountdown", true)
 end
 
 function onDestroy()
-	if OGscroll == true then
-		setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', true)
-	else
-		setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', false)
-		end
+    if OGscroll == true then
+        setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', true)
+    else
+        setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', false)
+    end
 end
 
 function onSongStart()
-	time = 19
+    time = 19
 
-	for strumLineNotes = 0,3 do
-		setPropertyFromGroup('playerStrums', strumLineNotes, 'downScroll', false)
-		setPropertyFromGroup('opponentStrums', strumLineNotes, 'downScroll', true)
-	end
+    for strumLineNotes = 0, 3 do
+        setPropertyFromGroup('playerStrums', strumLineNotes, 'downScroll', false)
+        setPropertyFromGroup('opponentStrums', strumLineNotes, 'downScroll', true)
+    end
 
-	-- *your notes* --
-	-- !your note 1
-	noteTweenX("x5", 4, 92, time, "quadInOut");
-	noteTweenAngle("r5", 4, 360, time, "quadInOut");
-	noteTweenAlpha("o5", 4, 1, time,"quadInOut");
-		-- !your note 2
-	noteTweenX("x6", 5, 203, time, "quadInOut");
-	noteTweenAngle("r6", 5, 360, time, "quadInOut");
-	noteTweenAlpha("o6", 5, 1, time, "quadInOut");
-		-- !your note 3
-	noteTweenX("x7", 6, 314, time, "quadInOut");
-	noteTweenAngle("r7", 6, 360, time, "quadInOut");
-	noteTweenAlpha("o7", 6, 1, time, "quadInOut");
-		-- !your note 4
-	noteTweenX("x8", 7, 425, time, "quadInOut");
-	noteTweenAngle("r8", 7, 360, time, "quadInOut");
-	noteTweenAlpha("o8", 7, 1, time, "quadInOut");
-		
-				-- *opp notes* --
-	noteTweenX("x1", 0, 740, time, "quadInOut");
-	noteTweenY("y1", 0, 500, time, "quadInOut");
-	noteTweenAngle("r1", 0, -360, time, "quadInOut");
-	noteTweenAlpha("o1", 0, 0.4, time, "quadInOut");
-		-- opp note 1 
-	noteTweenX("x2", 1, 852, time, "quadInOut");
-	noteTweenY("y2", 1, 500, time, "quadInOut");
-	noteTweenAngle("r2", 1, -360, time, "quadInOut");
-	noteTweenAlpha("o2", 1, 0.4, time, "quadInOut");
-		-- opp note 2 
-	noteTweenX("x3", 2, 963, time, "quadInOut");
-	noteTweenY("y3", 2, 500, time, "quadInOut");
-	noteTweenAngle("r3", 2, -360, time, "quadInOut");
-	noteTweenAlpha("o3", 2, 0.4, time, "quadInOut");
-		-- opp note 3
-	noteTweenX("x4", 3, 1075, time, "quadInOut");
-	noteTweenY("y4", 3, 500, time, "quadInOut");
-	noteTweenAngle("r4", 3, -360, time, "quadInOut");
-	noteTweenAlpha("o4", 3, 0.4, time, "quadInOut");
+    -- *your notes* --
+    -- !your note 1
+    noteTweenX("x5", 4, 92, time, "quadInOut");
+    noteTweenAngle("r5", 4, 360, time, "quadInOut");
+    noteTweenAlpha("o5", 4, 1, time, "quadInOut");
+    -- !your note 2
+    noteTweenX("x6", 5, 203, time, "quadInOut");
+    noteTweenAngle("r6", 5, 360, time, "quadInOut");
+    noteTweenAlpha("o6", 5, 1, time, "quadInOut");
+    -- !your note 3
+    noteTweenX("x7", 6, 314, time, "quadInOut");
+    noteTweenAngle("r7", 6, 360, time, "quadInOut");
+    noteTweenAlpha("o7", 6, 1, time, "quadInOut");
+    -- !your note 4
+    noteTweenX("x8", 7, 425, time, "quadInOut");
+    noteTweenAngle("r8", 7, 360, time, "quadInOut");
+    noteTweenAlpha("o8", 7, 1, time, "quadInOut");
+
+    -- *opp notes* --
+    noteTweenX("x1", 0, 740, time, "quadInOut");
+    noteTweenY("y1", 0, 500, time, "quadInOut");
+    noteTweenAngle("r1", 0, -360, time, "quadInOut");
+    noteTweenAlpha("o1", 0, 0.4, time, "quadInOut");
+    -- opp note 1 
+    noteTweenX("x2", 1, 852, time, "quadInOut");
+    noteTweenY("y2", 1, 500, time, "quadInOut");
+    noteTweenAngle("r2", 1, -360, time, "quadInOut");
+    noteTweenAlpha("o2", 1, 0.4, time, "quadInOut");
+    -- opp note 2 
+    noteTweenX("x3", 2, 963, time, "quadInOut");
+    noteTweenY("y3", 2, 500, time, "quadInOut");
+    noteTweenAngle("r3", 2, -360, time, "quadInOut");
+    noteTweenAlpha("o3", 2, 0.4, time, "quadInOut");
+    -- opp note 3
+    noteTweenX("x4", 3, 1075, time, "quadInOut");
+    noteTweenY("y4", 3, 500, time, "quadInOut");
+    noteTweenAngle("r4", 3, -360, time, "quadInOut");
+    noteTweenAlpha("o4", 3, 0.4, time, "quadInOut");
 end
 
 function onUpdate()
-	if curStep == 444 then
-			noteTweenAlpha("lol", 0, 0, 1, "quadInOut")
-			noteTweenAlpha("lol1", 1, 0, 1, "quadInOut")
-			noteTweenAlpha("lol2", 2, 0, 1, "quadInOut")
-			noteTweenAlpha("lol3", 3, 0, 1, "quadInOut")
-	end
+    if curStep == 444 then
+        noteTweenAlpha("lol", 0, 0, 1, "quadInOut")
+        noteTweenAlpha("lol1", 1, 0, 1, "quadInOut")
+        noteTweenAlpha("lol2", 2, 0, 1, "quadInOut")
+        noteTweenAlpha("lol3", 3, 0, 1, "quadInOut")
+    end
 end

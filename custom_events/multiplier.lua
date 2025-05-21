@@ -1,5 +1,6 @@
 function onCreatePost()
-    makeLuaSprite('temp') ; setSpriteShader('temp', 'multisplit')
+    makeLuaSprite('temp');
+    setSpriteShader('temp', 'multisplit')
     setShaderFloat('temp', 'multi', 1)
     runHaxeCode("camGame.filters = [new ShaderFilter(game.getLuaObject('temp').shader)];")
 end

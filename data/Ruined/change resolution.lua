@@ -35,4 +35,4 @@ function onDestroy()
 	setPropertyFromClass("openfl.Lib", "application.window.height", lastWindowPositions.height);
 	setPropertyFromClass("openfl.Lib", "application.window.fullscreen", lastWindowPositions.fullscreen);
 	setPropertyFromClass("openfl.Lib", "application.window.maximized", lastWindowPositions.maximized);
-end]]
+end]] 

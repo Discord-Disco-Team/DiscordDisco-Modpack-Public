@@ -1,12 +1,12 @@
 playVideo = true;
 
 function onStartCountdown()
-	if isStoryMode and not seenCutscene then
-		if playVideo then
-			startVideo('tweakin');
-			playVideo = false;
-			return Function_Stop;
-		end
-	end
-	return Function_Continue;
+    if isStoryMode and not seenCutscene then
+        if playVideo then
+            startVideo('tweakin');
+            playVideo = false;
+            return Function_Stop;
+        end
+    end
+    return Function_Continue;
 end

@@ -1,10 +1,12 @@
 function onEvent(name, value1, value2)
-    local var string = (value1)
-    local var length = tonumber(0 + value2)
+    local var
+    string = (value1)
+    local var
+    length = tonumber(0 + value2)
     if name == "luigilyrics" then
 
         makeLuaText('captions', 'Lyrics go here', 1000, 150, 500)
-        setTextString('captions',  '' .. string)
+        setTextString('captions', '' .. string)
         setTextFont('captions', 'vcr.ttf')
         setTextColor('captions', '0x139382')
         setTextSize('captions', 30);
@@ -12,10 +14,10 @@ function onEvent(name, value1, value2)
         setObjectCamera('captions', 'other');
         setTextAlignment('captions', 'center')
         runTimer('lyricalTho', length, 1)
-        --removeLuaText('captions', true)
-	   makeLuaSprite('image', 'Luigi', 575, 375, 500);
-	   addLuaSprite('image', true);
-	   setObjectCamera('image', 'other');
+        -- removeLuaText('captions', true)
+        makeLuaSprite('image', 'Luigi', 575, 375, 500);
+        addLuaSprite('image', true);
+        setObjectCamera('image', 'other');
     end
 end
 

@@ -12,7 +12,7 @@ function onCreate()
 end
 
 function onUpdate()
-    --debugPrint(getProperty('barTop.y') + screenHeight .. ' ', getProperty('barBot.y') - screenHeight)
+    -- debugPrint(getProperty('barTop.y') + screenHeight .. ' ', getProperty('barBot.y') - screenHeight)
     setProperty('barBot.y', (getProperty('barTop.y') - (getProperty('barTop.y') * 2)))
     for i = 1, #thing do
         setObjectOrder('bar' .. thing[i], 0)
@@ -25,7 +25,7 @@ end
 function onEvent(name, value1, value2)
     if name == 'Cinema_Bars' then
         Ylevel = tonumber(value1)
-        --Ylevel = ((Ylevel == nil or Ylevel == '') and 95 or ((Ylevel < 0 and 0) or (Ylevel > 360 and 360)))
+        -- Ylevel = ((Ylevel == nil or Ylevel == '') and 95 or ((Ylevel < 0 and 0) or (Ylevel > 360 and 360)))
         if Ylevel == nil or Ylevel == '' then
             Ylevel = 95
         elseif Ylevel < 0 then
@@ -33,7 +33,7 @@ function onEvent(name, value1, value2)
         elseif Ylevel > 360 then
             Ylevel = 360
         end
-        
+
         local value2contents = {}
         value2contents = Split(value2, ',')
         ease = tostring(value2contents[1])
@@ -56,9 +56,9 @@ function onGameOverStart()
 end
 
 function Split(s, delimiter)
-	result = {}
-	for match in (s..delimiter):gmatch('(.-)'..delimiter) do
-		table.insert(result, tostring(match))
-	end
-	return result
+    result = {}
+    for match in (s .. delimiter):gmatch('(.-)' .. delimiter) do
+        table.insert(result, tostring(match))
+    end
+    return result
 end

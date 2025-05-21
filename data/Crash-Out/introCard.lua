@@ -1,5 +1,4 @@
 -- [settings] --
-
 local composer = "Furret & Nina" -- the song's composer
 local icon = "furretnina" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
 local disappearBeat = 8 -- the beat on which the card disappears
@@ -13,7 +12,7 @@ function onCreate()
     setObjectCamera("intro-notifbg", "other")
     addLuaSprite("intro-notifbg", false)
 
-    makeLuaSprite("intro-icon", "introCard/icons/"..icon, screenWidth + 200, screenHeight - 86)
+    makeLuaSprite("intro-icon", "introCard/icons/" .. icon, screenWidth + 200, screenHeight - 86)
     setObjectCamera("intro-icon", "other")
     updateHitbox("intro-icon")
     addLuaSprite("intro-icon", false)

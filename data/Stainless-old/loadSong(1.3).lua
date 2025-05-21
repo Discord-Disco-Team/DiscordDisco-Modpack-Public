@@ -9,7 +9,7 @@ local Data = {
 
     SoundToPlay = "intro-discord",
     SoundVolume = 1,
-    Delay = 0.3,
+    Delay = 0.3
 }
 
 local KeyPressed = 1;
@@ -20,15 +20,17 @@ local canType = true;
 
 function executeSplit(string)
     local returnTable = {};
-    for letter in string.gmatch(string,".") do 
+    for letter in string.gmatch(string, ".") do
         table.insert(returnTable, letter);
-    end 
+    end
     return returnTable;
 end
 
 function tablelength(T)
     local count = 0;
-    for _ in pairs(T) do count = count + 1 end
+    for _ in pairs(T) do
+        count = count + 1
+    end
     return count;
 end
 
@@ -37,7 +39,7 @@ local PrevHealth = 1;
 
 MaxKeys = tablelength(SecretKey) + 1
 
-function onGameOver() --Stops the GameOver function from triggering
+function onGameOver() -- Stops the GameOver function from triggering
     if PrevHealth > 0 and GameOverKeyPressed == true then
         if canType then
             setProperty('health', PrevHealth);
@@ -91,8 +93,10 @@ function onStepHit()
 end
 
 function onUpdate()
-    if keyboardJustPressed(SecretKey[1]) and canType then --CREDITS TO CAPTAIN BALDI FOR MAKING A SIMPLE VERSION!!!!
-        if keyJustPressed('reset') then GameOverKeyPressed = true; else
+    if keyboardJustPressed(SecretKey[1]) and canType then -- CREDITS TO CAPTAIN BALDI FOR MAKING A SIMPLE VERSION!!!!
+        if keyJustPressed('reset') then
+            GameOverKeyPressed = true;
+        else
             GameOverKeyPressed = false;
         end
         KeyPressed = KeyPressed + 1;

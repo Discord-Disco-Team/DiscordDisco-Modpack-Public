@@ -1,16 +1,16 @@
 function onCreate()
     makeLuaSprite('TopBar', nil, 0, -350)
-	makeGraphic('TopBar', 1280, 350, '000000')
-	setObjectCamera('TopBar', 'camHUD')
-	addLuaSprite('TopBar', true)
+    makeGraphic('TopBar', 1280, 350, '000000')
+    setObjectCamera('TopBar', 'camHUD')
+    addLuaSprite('TopBar', true)
 
     makeLuaSprite('BottomBar', nil, 0, 720)
-	makeGraphic('BottomBar', 1280, 350, '000000')
-	setObjectCamera('BottomBar', 'camHUD')
-	addLuaSprite('BottomBar', true)
+    makeGraphic('BottomBar', 1280, 350, '000000')
+    setObjectCamera('BottomBar', 'camHUD')
+    addLuaSprite('BottomBar', true)
 
     TopY = getProperty('TopBar.y')
-	BotY = getProperty('BottomBar.y')
+    BotY = getProperty('BottomBar.y')
     runHaxeCode([[
         FlxG.cameras.remove(game.camOther,false);
         FlxG.cameras.remove(game.camHUD,false);
@@ -24,9 +24,9 @@ function onCreate()
         FlxG.cameras.add(game.camOther,false);
     ]])
 end
-function onEvent(n,v1,v2)
+function onEvent(n, v1, v2)
     if n == 'ChangeBarSize' then
         doTweenY('TopBar', 'TopBar', TopY + v2 * 2, v1, 'quintOut')
-		doTweenY('BottomBar', 'BottomBar', BotY - v2 * 2, v1, 'quintOut')
+        doTweenY('BottomBar', 'BottomBar', BotY - v2 * 2, v1, 'quintOut')
     end
 end
