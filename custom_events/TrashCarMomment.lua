@@ -62,6 +62,9 @@ function onUpdate()
         removeLuaText('Instructions', false)
         window = false;
         Success = true;
+        if songName == 'Shattering-The-Sky' then
+            AchievementChecker = false
+        end
     end
 
     if botPlay == false and cookCheck == true and Success == false then
@@ -75,9 +78,6 @@ function onUpdate()
         setProperty('health', getProperty('health') - 1);
         runTimer('Reset', 1.5)
         cookCheck = false;
-        if songName == 'Shattering-The-Sky' then
-            AchievementChecker = false
-        end
     end
 
     if botPlay == true and cookCheck == true then

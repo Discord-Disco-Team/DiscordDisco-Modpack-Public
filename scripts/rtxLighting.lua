@@ -24,7 +24,13 @@ local sliders =
     {'innerDistance', 20, 800, 100, 200, 10,  0,   50,   false, "0xFFCCCCCC"}
 }
 
-function onCreatePost()
+function onCreate()
+  if shadersEnabled == false then
+        close();
+  end
+end
+
+function onStartCountdown()
     initLuaShader('RTXLighting')
     setSpriteShader('boyfriend', 'RTXLighting')
     setSpriteShader('dad', 'RTXLighting')
