@@ -10,13 +10,6 @@ function onCreate()
     makeLuaText('Instructions', 'PRESS SPACE TO DODGE', 0, 450, 550)
     setTextSize('Instructions', 30);
 
-    makeLuaSprite('whitebg', '', 0, 0)
-    setScrollFactor('whitebg', 0, 0)
-    makeGraphic('whitebg', 3840, 2160, 'ffffff')
-    addLuaSprite('whitebg', false)
-    setProperty('whitebg.alpha', 0)
-    screenCenter('whitebg', 'xy')
-
     Zoom = getProperty('defaultCamZoom')
     PlayerX = getProperty("boyfriend.x") - 100
     PlayerY = getProperty("boyfriend.y") - 100
@@ -55,7 +48,6 @@ function onUpdate()
         setProperty('gf.color', FlxColor('BLACK'))
         setProperty('dad.color', FlxColor('BLACK'))
         setProperty('Carlol.color', FlxColor('RED'))
-        setProperty('whitebg.alpha', 1)
         setProperty('defaultCamZoom', 1.5)
         triggerEvent('Camera Follow Pos', PlayerX + 50, PlayerY)
         runTimer('Parry', 0.5)
@@ -87,7 +79,6 @@ function onUpdate()
         setProperty('gf.color', FlxColor('BLACK'))
         setProperty('dad.color', FlxColor('BLACK'))
         setProperty('Carlol.color', FlxColor('RED'))
-        setProperty('whitebg.alpha', 1)
         setProperty('defaultCamZoom', 1.5)
         triggerEvent('Camera Follow Pos', PlayerX + 50, PlayerY)
         runTimer('Parry', 0.5)
@@ -105,7 +96,6 @@ function onTimerCompleted(tag)
 
         triggerEvent('Camera Follow Pos')
         setProperty('defaultCamZoom', Zoom)
-        setProperty('whitebg.alpha', 0)
         doTweenColor('Lolsilly', 'boyfriend', 'FFFFFF', 0.5, 'QuadInOut', 2)
         doTweenColor('Lolsilly1', 'gf', 'FFFFFF', 0.5, 'QuadInOut', 2)
         doTweenColor('Lolsilly2', 'dad', 'FFFFFF', 0.5, 'QuadInOut', 2)
@@ -118,7 +108,6 @@ function onTimerCompleted(tag)
     end
 
     if tag == "Reset" then
-        setProperty('whitebg.alpha', 0)
         cancelTween('Car1')
         cancelTween('Car2')
         cancelTween('Car3')
