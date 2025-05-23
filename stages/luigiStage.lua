@@ -69,11 +69,3 @@ function onCreate()
     addLuaSprite("boxD", false)
     addLuaSprite("boxE", false)
 end
-
-function onUpdate(elapsed)
-    setPerspective("floor", 0.8)
-
-    setScrollFactor("gfGroup", 0.775, 0.775)
-
-    runHaxeCode("game.comboGroup.cameras = [game.camGame];")
-end
