@@ -1,7 +1,7 @@
 selectedChar = false;
 curSelected = 1;
 
-luaDebugMode = true;
+-- luaDebugMode = true;
 
 --[[
     goes like:
@@ -20,8 +20,6 @@ characters = {};
 
 function onCreate()
     loadCharacters();
-
-    debugPrint(characters);
 
     -- no characters, it seems.
     if characters == nil or #characters == 0 then
@@ -104,7 +102,6 @@ function loadCharacters()
     end
 
     local charSelectJson = callMethodFromClass('tjson.TJSON', 'parse', {charSelectJsonContent});
-    debugPrint(charSelectJson);
     characters = charSelectJson.characters;
 
     for i, character in pairs(characters) do

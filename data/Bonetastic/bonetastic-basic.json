@@ -4412,6 +4412,8 @@
 			}
 		],
 		"gameOverChar": "dd-death",
+		"gameOverLoop": "GoonOver",
+		"gameOverEnd": "GoonOverEnd",
 		"song": "Bonetastic",
 		"validScore": true,
 		"stage": "DDbg",
