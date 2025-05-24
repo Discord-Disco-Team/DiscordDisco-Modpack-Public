@@ -1,0 +1,44 @@
+{
+	"characters":
+	[
+		{
+			"name": "Default"
+		},
+		{
+			"name": "Boyfriend",
+			"ids":
+			{
+				"bf": "bf-discord",
+				"gf": "Kittygf",
+				"dad": "luifann"
+			}
+		},
+		{
+			"name": "Girlfriend",
+			"ids":
+			{
+				"bf": "gf-discord",
+				"gf": "bf-discord",
+				"dad": "luifann"
+			}
+		},
+		{
+			"name": "Boyfriend (Classic)",
+			"ids":
+			{
+				"bf": "bf",
+				"gf": "gf",
+				"dad": "luigifan"
+			}
+		},
+		{
+			"name": "Boyfriend (Old)",
+			"ids":
+			{
+				"bf": "Nitro bf",
+				"gf": "Kittygf",
+				"dad": "luifann"
+			}
+		}
+	]
+}

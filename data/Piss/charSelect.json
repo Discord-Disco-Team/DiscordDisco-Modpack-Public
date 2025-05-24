@@ -1,0 +1,48 @@
+{
+	"characters":
+	[
+		{
+			"name": "Default"
+		},
+		{
+			"name": "Boyfriend",
+			"ids":
+			{
+				"bf": "bf-discord",
+				"dad": "Scrimblo"
+			}
+		},
+		{
+			"name": "Girlfriend",
+			"ids":
+			{
+				"bf": "gf-discord",
+				"dad": "Scrimblo"
+			}
+		},
+		{
+			"name": "Boyfriend (Classic)",
+			"ids":
+			{
+				"bf": "bf",
+				"dad": "Scrimblo"
+			}
+		},
+		{
+			"name": "Boyfriend (Old)",
+			"ids":
+			{
+				"bf": "Nitro bf",
+				"dad": "Scrimblo"
+			}
+		},
+		{
+			"name": "Boyfriend (TBH)",
+			"ids":
+			{
+				"bf": "yipbf",
+				"dad": "yippexe-hat"
+			}
+		}
+	]
+}

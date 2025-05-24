@@ -1,0 +1,44 @@
+{
+	"characters":
+	[
+		{
+			"name": "Default"
+		},
+		{
+			"name": "Boyfriend",
+			"ids":
+			{
+				"bf": "bf-discord",
+				"gf": "Kittygf",
+				"dad": "antichris"
+			}
+		},
+		{
+			"name": "Girlfriend",
+			"ids":
+			{
+				"bf": "gf-discord",
+				"gf": "bf-discord",
+				"dad": "antichris"
+			}
+		},
+		{
+			"name": "Boyfriend (Classic)",
+			"ids":
+			{
+				"bf": "bf",
+				"gf": "gf",
+				"dad": "evilRoblox"
+			}
+		},
+		{
+			"name": "Boyfriend (Old)",
+			"ids":
+			{
+				"bf": "Nitro bf",
+				"gf": "Kittygf",
+				"dad": "antichris"
+			}
+		}
+	]
+}

@@ -1,0 +1,64 @@
+{
+	"characters":
+	[
+		{
+			"name": "Default"
+		},
+		{
+			"name": "Boyfriend",
+			"ids":
+			{
+				"bf": "bf-discord"
+			}
+		},
+		{
+			"name": "Girlfriend",
+			"ids":
+			{
+				"bf": "gf-discord"
+			}
+		},
+		{
+			"name": "Boyfriend (Classic)",
+			"ids":
+			{
+				"bf": "bf"
+			}
+		},
+		{
+			"name": "Boyfriend (Old)",
+			"ids":
+			{
+				"bf": "Nitro bf"
+			}
+		},
+		{
+			"name": "Ritz",
+			"ids":
+			{
+				"bf": "Ritz"
+			}
+		},
+		{
+			"name": "Luigifan",
+			"ids":
+			{
+				"bf": "luifann-player"
+			}
+		},
+		{
+			"name": "Luigifan (Injured)",
+			"ids":
+			{
+				"bf": "ttfanplay"
+			}
+		},
+		{
+			"name": "Luigifan (Old)",
+			"ids":
+			{
+				"bf": "Luigifan-Player"
+			}
+		}
+	]
+}

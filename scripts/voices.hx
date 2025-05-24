@@ -17,7 +17,7 @@ function onSongStart()
             game.vocals.loadEmbedded(Paths.returnSound(null, StringTools.replace(game.curSong.toLowerCase(), " ", "-") + "/Voices-" + userTestLol, 'songs'));
         }
     } 
-    else if ((game.boyfriend.curCharacter == 'luifann-player') || (game.boyfriend.curCharacter == 'ttfanplay') || (game.boyfriend.curCharacter == 'ttfan')) {
+    else if ((game.boyfriend.curCharacter == 'luifann-player') || (game.boyfriend.curCharacter == "Luigifan-Player") || (game.boyfriend.curCharacter == 'ttfanplay') || (game.boyfriend.curCharacter == 'ttfan')) {
         
         userTestLol = 'luigifan';
 
