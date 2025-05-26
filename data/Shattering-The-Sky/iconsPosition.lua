@@ -29,8 +29,8 @@ end
 function onStepHit()
     if curStep == 1536 then
         setObjectCamera('Goop', 'HUD')
-        setObjectOrder('Goop', 29)
-        setObjectOrder('iconP2', 30)
+        setObjectOrder('Goop', 1000)
+        setObjectOrder('iconP2', 1001)
         addToGroup('uiGroup', 'Goop')
         addLuaSprite('Goop', false)
         playAnim('Goop', 'Goop', true)

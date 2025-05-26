@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="DiscCore.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="Spin0001" x="688" y="0" width="344" height="476" frameX="-160" frameY="2" frameWidth="640" frameHeight="480"/>
+	<SubTexture name="Spin0002" x="344" y="0" width="344" height="476" frameX="-160" frameY="2" frameWidth="640" frameHeight="480"/>
+	<SubTexture name="Spin0003" x="0" y="0" width="344" height="476" frameX="-160" frameY="2" frameWidth="640" frameHeight="480"/>
+	<SubTexture name="Spin0004" x="0" y="476" width="344" height="476" frameX="-160" frameY="2" frameWidth="640" frameHeight="480"/>
+</TextureAtlas>
