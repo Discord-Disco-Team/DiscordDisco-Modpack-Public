@@ -5,20 +5,20 @@
 			"name": "Default"
 		},
 		{
-			"name": "Boyfriend",
+			"name": "Girlfriend",
 			"ids":
 			{
-				"bf": "bf-discord",
+				"bf": "gf-discord",
 				"gf": "no-gf",
 				"dad": "chris"
 			}
 		},
 		{
-			"name": "Girlfriend",
+			"name": "Boyfriend",
 			"ids":
 			{
-				"bf": "gf-discord",
-				"gf": "bf-no-gf",
+				"bf": "bf-discord",
+				"gf": "Kittygf",
 				"dad": "chris"
 			}
 		},
@@ -27,8 +27,8 @@
 			"ids":
 			{
 				"bf": "bf",
-				"gf": "no-gf",
-				"dad": "Cornstarch"
+				"gf": "gf",
+				"dad": "chris"
 			}
 		},
 		{
@@ -36,8 +36,8 @@
 			"ids":
 			{
 				"bf": "Nitro bf",
-				"gf": "no-gf",
-				"dad": "chris"
+				"gf": "Nitro gf",
+				"dad": "Cornstarch"
 			}
 		}
 	]

@@ -20,6 +20,7 @@ characters = {};
 
 function onCreate()
     loadCharacters();
+    allowPause = false
 
     -- no characters, it seems.
     if characters == nil or #characters == 0 then
@@ -42,6 +43,7 @@ function onUpdate(elapsed)
             setProperty("charName.visible", false)
             selectedChar = true
             startCountdown()
+            runTimer('niceTry', 0.1)
         end
     end
 end
@@ -49,6 +51,18 @@ end
 function onStartCountdown()
     if not isStoryMode and not selectedChar then
         return generateCharSelect();
+    end
+end
+
+function onTimerCompleted(tag)
+    if tag == 'niceTry' then
+        allowPause = true
+    end
+end
+
+function onPause()
+    if allowPause == false then
+        return Function_Stop
     end
 end
 

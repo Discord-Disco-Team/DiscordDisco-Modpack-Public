@@ -18,7 +18,7 @@
 			"ids":
 			{
 				"bf": "gf-discord",
-				"gf": "bf-discord",
+				"gf": "no-gf",
 				"dad": "chris"
 			}
 		},
@@ -28,7 +28,7 @@
 			{
 				"bf": "bf",
 				"gf": "gf",
-				"dad": "Cornstarch"
+				"dad": "chris"
 			}
 		},
 		{
@@ -36,8 +36,8 @@
 			"ids":
 			{
 				"bf": "Nitro bf",
-				"gf": "Kittygf",
-				"dad": "chris"
+				"gf": "Nitro gf",
+				"dad": "Cornstarch"
 			}
 		}
 	]
