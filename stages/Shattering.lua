@@ -7,15 +7,7 @@ function onCreatePost()
     scaleObject('CORE', 8.5, 8.5);
     addLuaSprite('CORE', false);
     playAnim('CORE', 'spin')
-
-    for i = 1,500 do
-    randomSize = getRandomFloat(0.05, 0.2)
-    makeLuaSprite(i, 'Shatterstar', getRandomInt(-2500, 3850), getRandomInt(-1570, 2000))
-    setLuaSpriteScrollFactor(i, randomSize, randomSize);
-    scaleObject(i, randomSize, randomSize);
-    setProperty(i..".alpha", getRandomFloat(0.5, 1))
-    addLuaSprite(i, false);
-    end
+    setProperty('CORE.alpha', 0)
 
     makeLuaSprite('floor', 'ShatteringFloor', -245, -1300);
     scaleObject('floor', 2, 2);
@@ -24,4 +16,32 @@ function onCreatePost()
     setPerspective('floor', 0.5)
 
     addLuaSprite('floor', false);
+end
+
+function onStepHit()
+
+	if curStep == 504 then
+	    for i = 1,50 do
+	    randomSize = getRandomFloat(0.05, 0.2)
+	    makeLuaSprite(i, 'Shatterstar', getRandomInt(-2500, 3850), getRandomInt(-1570, 2000))
+	    setLuaSpriteScrollFactor(i, randomSize, randomSize);
+	    scaleObject(i, randomSize, randomSize);
+	    setProperty(i..".alpha", getRandomFloat(0.5, 1))
+	    addLuaSprite(i, false);
+	    end
+	end
+	if curStep == 1791 then
+	    doTweenAlpha('tweenCORE', 'CORE', 1, 3.5)
+	end
+	if curStep == 1791 then
+	    for i = 101,500 do
+	    randomSize = getRandomFloat(0.05, 0.2)
+	    makeLuaSprite(i, 'Shatterstar', getRandomInt(-2500, 3850), getRandomInt(-1570, 2000))
+	    setLuaSpriteScrollFactor(i, randomSize, randomSize);
+	    scaleObject(i, randomSize, randomSize);
+	    setProperty(i..".alpha", getRandomFloat(0.5, 1))
+	    addLuaSprite(i, false);
+	    end
+	end
+
 end
