@@ -19,6 +19,12 @@ curSelected = 1;
 characters = {};
 
 function onCreate()
+    -- ewwww its story mode
+    if isStoryMode then
+        close();
+        return;
+    end
+
     loadCharacters();
     allowPause = false
 
