@@ -19,29 +19,33 @@ function onCreatePost()
 end
 
 function onStepHit()
-
-	if curStep == 504 then
-	    for i = 1,50 do
+	if curStep == 512 then
+	    for i = 1,200 do
 	    randomSize = getRandomFloat(0.05, 0.2)
 	    makeLuaSprite(i, 'Shatterstar', getRandomInt(-2500, 3850), getRandomInt(-1570, 2000))
 	    setLuaSpriteScrollFactor(i, randomSize, randomSize);
 	    scaleObject(i, randomSize, randomSize);
 	    setProperty(i..".alpha", getRandomFloat(0.5, 1))
 	    addLuaSprite(i, false);
+		setObjectOrder(i, 0)
 	    end
 	end
-	if curStep == 1791 then
-	    doTweenAlpha('tweenCORE', 'CORE', 1, 3.5)
+
+	if curStep == 1528 then
+	    doTweenAlpha('tweenCORE', 'CORE', 1, 0.55)
+		setObjectOrder('CORE', 0)
 	end
-	if curStep == 1791 then
-	    for i = 101,500 do
+
+	if curStep == 1536 then
+	    for i = 201,600 do
 	    randomSize = getRandomFloat(0.05, 0.2)
 	    makeLuaSprite(i, 'Shatterstar', getRandomInt(-2500, 3850), getRandomInt(-1570, 2000))
 	    setLuaSpriteScrollFactor(i, randomSize, randomSize);
 	    scaleObject(i, randomSize, randomSize);
 	    setProperty(i..".alpha", getRandomFloat(0.5, 1))
 	    addLuaSprite(i, false);
+		setObjectOrder(i, 0)
 	    end
+		setObjectOrder('CORE', 0)
 	end
-
 end
