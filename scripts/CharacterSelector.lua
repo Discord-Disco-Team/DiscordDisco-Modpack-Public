@@ -66,12 +66,6 @@ function onTimerCompleted(tag)
     end
 end
 
-function onPause()
-    if allowPause == false then
-        return Function_Stop
-    end
-end
-
 function generateCharSelect()
     makeLuaSprite('Selector', 'Selecty')
     setScrollFactor('Selector', 0, 0)
