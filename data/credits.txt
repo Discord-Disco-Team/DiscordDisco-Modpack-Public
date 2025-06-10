@@ -31,7 +31,7 @@ _Alex_::credit-alex::Artist / Animator / Character Designer::https://twitter.com
 Chibi::credit-chibi::Artist / Animator::https://twitter.com/ChibiShibi_::ff8a31
 Jasper::credit-jasp::Girlfriend VA::https://youtube.com/@rosie_was_here_?si=yD5754tX_fZ4tq-a::d80c6f
 Fredeels::credit-freddy::Girlfriend Spriter::https://x.com/fredeels::ce4f28
-lazibones::credit-lazi::Charter::https://x.com/lazibones73::FF0000
+lazibones::credit-lazi::Charter::https://x.com/lazibones73::829199
 
 DD Collaborators
 Middest Crew::credit-none::Team Collab for Midcord::https://gamebanana.com/mods/576975::ffffff

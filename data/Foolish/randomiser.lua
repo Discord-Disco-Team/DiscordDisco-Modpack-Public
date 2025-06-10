@@ -1,6 +1,6 @@
 colorCorrection = false
 randomizeColors = true
-randomizeSustainColors = true
+randomizeSustainColors = false
 randomizeChart = true
 
 local og = {180, 90, 270, 0}
