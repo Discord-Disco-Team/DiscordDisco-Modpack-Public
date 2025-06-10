@@ -26,7 +26,7 @@ function onCreate()
     end
 
     loadCharacters();
-    allowPause = false
+    setProperty('canPause', false);
 
     -- no characters, it seems.
     if characters == nil or #characters == 0 then
@@ -48,8 +48,8 @@ function onUpdate(elapsed)
             doTweenAlpha('TWEAN', 'Selector', 0, 0.5, 'QuadInOut', 'linear')
             setProperty("charName.visible", false)
             selectedChar = true
-            startCountdown()
-            runTimer('niceTry', 0.1)
+            startCountdown();
+            runTimer('niceTry', 0.1);
         end
     end
 end
@@ -62,7 +62,7 @@ end
 
 function onTimerCompleted(tag)
     if tag == 'niceTry' then
-        allowPause = true
+        setProperty('canPause', true);
     end
 end
 
