@@ -30,6 +30,7 @@ function onCreate()
 
     -- no characters, it seems.
     if characters == nil or #characters == 0 then
+        setProperty('canPause', true);
         close();
     end
 end
