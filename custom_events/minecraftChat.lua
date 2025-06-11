@@ -69,9 +69,13 @@ function onEvent(name, value1, value2)
             doTweenY('chatBox' .. i, 'chatBox' .. i, newY, 0.001, 'linear')
 
         end
+
+        cancelTimer('mcTextTimer')
+        cancelTimer('mcDeleteTimer')
     elseif name == 'clearChat' then
         for i = 0, ID do -- Fix the loop range
             cancelTimer('mcTextTimer')
+            cancelTimer('mcDeleteTimer')
             if value1 == '' then
                 value1 = 0.5
             end
