@@ -9,29 +9,29 @@ function onCreate()
     setLuaSpriteScrollFactor('Blue', 1.0, 1.0);
     scaleObject('Blue', 99, 99);
 
-    makeLuaSprite('Frame1', 'kapysuchy/kap1', -200, 500);
+    makeLuaSprite('Frame1', 'kapysuchy/kap1', 200, 500);
     setLuaSpriteScrollFactor('Frame1', 1.0, 1.0);
     setProperty("Frame1.alpha", 0)
-    makeLuaSprite('Frame2', 'kapysuchy/kap2', -350, 450);
+    makeLuaSprite('Frame2', 'kapysuchy/kap2', 50, 450);
     setLuaSpriteScrollFactor('Frame2', 1.0, 1.0);
     setProperty("Frame2.alpha", 0)
-    makeLuaSprite('Frame3', 'kapysuchy/kap3', -200, 550);
+    makeLuaSprite('Frame3', 'kapysuchy/kap3', 200, 550);
     setLuaSpriteScrollFactor('Frame3', 1.0, 1.0);
     setProperty("Frame3.alpha", 0)
     scaleObject('Frame3', 1.3, 1.3);
-    makeLuaSprite('Frame4', 'kapysuchy/kap4', -200, 550);
+    makeLuaSprite('Frame4', 'kapysuchy/kap4', 200, 550);
     setLuaSpriteScrollFactor('Frame4', 1.0, 1.0);
     setProperty("Frame4.alpha", 0)
-    makeLuaSprite('Frame5', 'kapysuchy/kap5', -200, 550);
+    makeLuaSprite('Frame5', 'kapysuchy/kap5', 200, 550);
     setLuaSpriteScrollFactor('Frame5', 1.0, 1.0);
     setProperty("Frame5.alpha", 0)
-    makeLuaSprite('Frame6', 'kapysuchy/kap6', -200, 550);
+    makeLuaSprite('Frame6', 'kapysuchy/kap6', 200, 550);
     setLuaSpriteScrollFactor('Frame6', 1.0, 1.0);
     setProperty("Frame6.alpha", 0)
-    makeLuaSprite('Frame7', 'kapysuchy/kap7', -200, 450);
+    makeLuaSprite('Frame7', 'kapysuchy/kap7', 200, 450);
     setLuaSpriteScrollFactor('Frame7', 1.0, 1.0);
     setProperty("Frame7.alpha", 0)
-    makeLuaSprite('Frame8', 'kapysuchy/kap8', -200, 440);
+    makeLuaSprite('Frame8', 'kapysuchy/kap8', 200, 440);
     setLuaSpriteScrollFactor('Frame8', 1.0, 1.0);
     setProperty("Frame8.alpha", 0)
 
