@@ -15,6 +15,8 @@ function onUpdate()
             setPropertyFromClass('states.PlayState', 'isStoryMode', false)
             setPropertyFromClass('states.PlayState', 'campaignScore', 0)
             setPropertyFromClass('states.PlayState', 'campaignMisses', 0)
+            setPropertyFromClass('states.PlayState', 'campaignAccuracy', {})
+            callMethodFromClass('states.PlayState', 'resetCampaignRatings', {})
             setPropertyFromClass('states.PlayState', 'deathCounter', 0)
             setPropertyFromClass('states.PlayState', 'seenCutscene', false)
             setPropertyFromClass('states.PlayState', 'storyWeek',
