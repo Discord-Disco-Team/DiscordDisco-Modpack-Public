@@ -5,20 +5,11 @@
 			"name": "Default"
 		},
 		{
-			"name": "Boyfriend",
-			"ids":
-			{
-				"bf": "bf-discord",
-				"gf": "Kittygf",
-				"dad": "antichris"
-			}
-		},
-		{
 			"name": "Girlfriend",
 			"ids":
 			{
 				"bf": "gf-discord",
-				"gf": "bf-discord",
+				"gf": "no-gf",
 				"dad": "antichris"
 			}
 		},

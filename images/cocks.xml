@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="cocks.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="parents0000" x="0" y="0" width="819" height="432" frameX="0" frameY="-11" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0001" x="0" y="0" width="819" height="432" frameX="0" frameY="-11" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0002" x="840" y="0" width="818" height="439" frameX="-4" frameY="-4" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0003" x="0" y="460" width="818" height="439" frameX="-4" frameY="-4" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0004" x="839" y="460" width="811" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0005" x="0" y="924" width="811" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0006" x="832" y="924" width="811" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0007" x="832" y="924" width="811" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0008" x="0" y="1388" width="810" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0009" x="831" y="1388" width="810" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0010" x="831" y="1388" width="810" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0011" x="0" y="1388" width="810" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0012" x="831" y="1388" width="810" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+	<SubTexture name="parents0013" x="831" y="1388" width="810" height="443" frameX="-5" frameY="0" frameWidth="822" frameHeight="443"/>
+</TextureAtlas>

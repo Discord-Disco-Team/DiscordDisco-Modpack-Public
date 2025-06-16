@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="pigs.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="pigs0000" x="0" y="0" width="955" height="515" frameX="0" frameY="-13" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0001" x="0" y="0" width="955" height="515" frameX="0" frameY="-13" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0002" x="976" y="0" width="943" height="522" frameX="-6" frameY="-6" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0003" x="976" y="0" width="943" height="522" frameX="-6" frameY="-6" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0004" x="0" y="543" width="926" height="528" frameX="-14" frameY="0" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0005" x="0" y="543" width="926" height="528" frameX="-14" frameY="0" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0006" x="947" y="543" width="933" height="524" frameX="-11" frameY="-4" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0007" x="947" y="543" width="933" height="524" frameX="-11" frameY="-4" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0008" x="947" y="543" width="933" height="524" frameX="-11" frameY="-4" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0009" x="947" y="543" width="933" height="524" frameX="-11" frameY="-4" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0010" x="947" y="543" width="933" height="524" frameX="-11" frameY="-4" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0011" x="947" y="543" width="933" height="524" frameX="-11" frameY="-4" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0012" x="947" y="543" width="933" height="524" frameX="-11" frameY="-4" frameWidth="955" frameHeight="528"/>
+	<SubTexture name="pigs0013" x="947" y="543" width="933" height="524" frameX="-11" frameY="-4" frameWidth="955" frameHeight="528"/>
+</TextureAtlas>

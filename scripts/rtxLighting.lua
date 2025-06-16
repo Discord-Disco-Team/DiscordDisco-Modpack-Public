@@ -38,6 +38,8 @@ function onStartCountdown()
     setSpriteShader('Carlol', 'RTXLighting')
     setSpriteShader('zoe', 'RTXLighting')
     setSpriteShader('dude', 'RTXLighting')
+    setSpriteShader('pigs', 'RTXLighting')
+    setSpriteShader('cocks', 'RTXLighting')
     
     setShaderFloatArray('boyfriend', 'overlayColor', {0.0, 0.0, 0.0, 0.0})
     setShaderFloatArray('boyfriend', 'satinColor', {0.0, 0.0, 0.0, 0.0})
