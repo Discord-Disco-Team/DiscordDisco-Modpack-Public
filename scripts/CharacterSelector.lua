@@ -32,10 +32,10 @@ function onCreate()
     if characters == nil or #characters == 0 then
         setProperty('canPause', true);
         close();
+    else
+        playMusic('ChooseYourDipshit', 0, true)
+        soundFadeIn(_, 0.5, 0, 1)
     end
-
-    playMusic('ChooseYourDipshit', 0, true)
-    soundFadeIn(_, 0.5, 0, 1)
 end
 
 function onUpdate(elapsed)
