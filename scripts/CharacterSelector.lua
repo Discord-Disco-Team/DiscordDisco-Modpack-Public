@@ -33,6 +33,9 @@ function onCreate()
         setProperty('canPause', true);
         close();
     end
+
+    playMusic('ChooseYourDipshit', 0, true)
+    soundFadeIn(_, 0.5, 0, 1)
 end
 
 function onUpdate(elapsed)
@@ -52,6 +55,7 @@ function onUpdate(elapsed)
             selectedChar = true
             doTweenAlpha('GUItweentest', 'camHUD', 1, 0.3, 'linear');
             startCountdown();
+            soundFadeOut(_, 0.3, 0)
             runTimer('niceTry', 0.1);
             end
         end
@@ -100,6 +104,8 @@ function changeSelection(indexHop)
     if indexHop == nil then
         indexHop = 0;
     end
+
+    playSound('scrollMenu', 0.3)
 
     curSelected = curSelected + indexHop;
 
@@ -174,4 +180,8 @@ function loadCharacters()
             };
         end
     end
+end
+
+function onSongStart()
+    stopSound(_)
 end
