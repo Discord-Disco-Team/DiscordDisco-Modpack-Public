@@ -46,11 +46,14 @@ function onUpdate(elapsed)
         end
 
         if keyJustPressed('accept') then
-            doTweenAlpha('TWEAN', 'Selector', 0, 0.5, 'QuadInOut', 'linear')
+            for i = 1,#characters do
+            doTweenAlpha('TWEAN'..i, 'thingie'..i, 0, (0.1 + (0.1 * i)), 'QuadInOut', 'linear')
             setProperty("charName.visible", false)
             selectedChar = true
+            doTweenAlpha('GUItweentest', 'camHUD', 1, 0.3, 'linear');
             startCountdown();
             runTimer('niceTry', 0.1);
+            end
         end
     end
 end
@@ -68,15 +71,25 @@ function onTimerCompleted(tag)
 end
 
 function generateCharSelect()
-    makeLuaSprite('Selector', 'Selecty')
-    setScrollFactor('Selector', 0, 0)
-    setObjectCamera('Selector', 'hud')
-    screenCenter('Selector')
-    addLuaSprite('Selector')
 
-    makeLuaText("charName", "", 1000, 0, 30)
+    setProperty('camHUD.alpha', 0);
+
+    makeLuaText("charName", "", 1000, 0, 665)
     setTextSize("charName", 30)
+    setObjectCamera('charName', 'other')
     addLuaText("charName")
+
+    for i = 1,#characters do
+    makeLuaSprite('thingie'..i, "selector/"..characters[i].ids.bf, 0, 530);
+    setScrollFactor('thingie'..i, 0, 0)
+    setObjectCamera('thingie'..i, 'other')
+    screenCenter('thingie'..i, "X")
+    setProperty('thingie'..i..'.x', getProperty("thingie"..i..".x") + (i*150) - 150);
+    setVar('storagething'..i, getProperty("thingie"..i..".x"))
+    setProperty('thingie'..i..'.antialiasing', false);
+    --setProperty('thingie'..i..'.alpha', 1 - (0.3*i) + 0.3);
+    addLuaSprite('thingie'..i);
+    end
 
     changeSelection(nil);
 
@@ -89,6 +102,17 @@ function changeSelection(indexHop)
     end
 
     curSelected = curSelected + indexHop;
+
+    for i = 1,#characters do
+        if curSelected > #characters then
+        screenCenter('thingie'..i, "X")
+        doTweenX("LMAOresturn"..i, 'thingie'..i, getProperty("thingie"..i..".x") + (i*150) - 150, 0.05);
+        elseif curSelected <= 0 then
+        doTweenX("LMAO"..i, 'thingie'..i, getProperty("thingie"..i..".x") + (#characters*-150) + 150, 0.05)
+        else
+        doTweenX("LMAO"..i, 'thingie'..i, getProperty("thingie"..i..".x") + (indexHop*-150), 0.05)
+        end
+    end
 
     if curSelected <= 0 then
         curSelected = #characters;
