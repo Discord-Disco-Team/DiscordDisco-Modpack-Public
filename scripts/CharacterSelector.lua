@@ -34,8 +34,8 @@ function onCreate()
         setProperty('canPause', true);
         close();
     else
-        playMusic('ChooseYourDipshit', 0, true)
-        soundFadeIn(_, 0.5, 0, 1)
+        playSound('ChooseYourDipshit', 0, 'ChooseYourDipshit', true)
+        soundFadeIn('ChooseYourDipshit', 0.5, 0, 1)
     end
 end
 
@@ -51,13 +51,15 @@ function onUpdate(elapsed)
 
         if keyJustPressed('accept') then
             for i = 1, #characters do
+                soundFadeOut('ChooseYourDipshit', 0.3, 0)
                 doTweenAlpha('TWEAN' .. i, 'thingie' .. i, 0, (0.1 + (0.1 * i)), 'QuadInOut', 'linear')
                 doTweenAlpha('TWEANAlpha', 'arrow', 0, 0.3, 'QuadInOut', 'linear')
+                doTweenAlpha('TWEANBeta', 'enter', 0, 0.3, 'QuadInOut', 'linear')
+                doTweenAlpha('TWEANCharlie', 'entertext', 0, 0.3, 'QuadInOut', 'linear')
                 setProperty("charName.visible", false)
                 selectedChar = true
                 doTweenAlpha('GUItweentest', 'camHUD', 1, 0.3, 'linear');
                 startCountdown();
-                soundFadeOut(_, 0.3, 0)
                 runTimer('niceTry', 0.1);
             end
         end
@@ -106,6 +108,18 @@ function generateCharSelect()
         setProperty('thingie' .. i .. '.alpha', 1 - (0.4 * math.abs(i - curSelected)) + 0.4);
         addLuaSprite('thingie' .. i);
     end
+
+    makeLuaSprite('enter', "EnterKey", 1170, 565);
+    setScrollFactor('enter', 0, 0)
+    setObjectCamera('enter', 'other')
+    scaleObject('enter', 0.7, 0.7)
+    setProperty('enter'..'.antialiasing', false);
+    addLuaSprite('enter');
+
+    makeLuaText("entertext", "To Confirm Character", 1000, 650, 685)
+    setTextSize("entertext", 20)
+    setObjectCamera('entertext', 'other')
+    addLuaText("entertext")
 
     changeSelection(nil);
 
@@ -204,7 +218,7 @@ function setThingyPositions()
 end
 
 function onSongStart()
-    stopSound(_)
+    stopSound('ChooseYourDipshit')
 end
 
 function lerp(a, b, t)
