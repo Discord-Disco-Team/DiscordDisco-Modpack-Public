@@ -52,6 +52,7 @@ function onUpdate(elapsed)
         if keyJustPressed('accept') then
             for i = 1, #characters do
                 doTweenAlpha('TWEAN' .. i, 'thingie' .. i, 0, (0.1 + (0.1 * i)), 'QuadInOut', 'linear')
+                doTweenAlpha('TWEANAlpha', 'arrow', 0, 0.3, 'QuadInOut', 'linear')
                 setProperty("charName.visible", false)
                 selectedChar = true
                 doTweenAlpha('GUItweentest', 'camHUD', 1, 0.3, 'linear');
@@ -89,6 +90,12 @@ function generateCharSelect()
     setObjectCamera('charName', 'other')
     addLuaText("charName")
 
+    makeLuaText("arrow", "↓", 1000, 0, 515)
+    screenCenter("arrow", "X")
+    setTextSize("arrow", 30)
+    setObjectCamera('arrow', 'other')
+    addLuaText("arrow")
+
     for i = 1, #characters do
         makeLuaSprite('thingie' .. i, "selector/" .. characters[i].ids.bf, 0, 530);
         setThingyPositions();
@@ -96,7 +103,7 @@ function generateCharSelect()
         setObjectCamera('thingie' .. i, 'other')
         setProperty('thingie' .. i .. '.x', thingiePosition[i]);
         setProperty('thingie' .. i .. '.antialiasing', false);
-        setProperty('thingie' .. i .. '.alpha', 1 - (0.3 * math.abs(i - curSelected)) + 0.3);
+        setProperty('thingie' .. i .. '.alpha', 1 - (0.4 * math.abs(i - curSelected)) + 0.4);
         addLuaSprite('thingie' .. i);
     end
 
@@ -122,11 +129,11 @@ function changeSelection(indexHop)
 
     setThingyPositions();
     for i = 1, #characters do
-        setProperty('thingie' .. i .. '.alpha', 1 - (0.3 * math.abs(i - curSelected)) + 0.3);
+        setProperty('thingie' .. i .. '.alpha', 1 - (0.4 * math.abs(i - curSelected)) + 0.4);
     end
 
     if characters[curSelected].name ~= nil then
-        setTextString("charName", characters[curSelected].name);
+        setTextString("charName", "< "..characters[curSelected].name.." >");
         screenCenter("charName", "x");
     end
 
