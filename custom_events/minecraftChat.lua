@@ -30,7 +30,7 @@ function onEvent(name, value1, value2)
         local boxWidth = estimateTextWidth(textToWrite, 17)
 
         -- black box
-        makeLuaSprite('chatBox' .. ID, 'empty', textCoordX, textCoordY + 3)
+        makeLuaSprite('chatBox' .. ID, nil, textCoordX, textCoordY + 3)
         makeGraphic('chatBox' .. ID, boxWidth, 36, '000000')
         setObjectCamera('chatBox' .. ID, 'other')
         setProperty('chatBox' .. ID .. '.alpha', 0.4) -- Fix the quotes here

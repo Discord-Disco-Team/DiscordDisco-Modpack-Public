@@ -9,13 +9,13 @@ IntroTagWidth = 15 -- Width of the box's tag thingy.
 -- actual script
 function onCreate()
     -- the tag at the end of the box
-    makeLuaSprite('JukeBoxTag', 'empty', -305 - IntroTagWidth, 200)
+    makeLuaSprite('JukeBoxTag', nil, -305 - IntroTagWidth, 200)
     makeGraphic('JukeBoxTag', 300 + IntroTagWidth, 90, IntroTagColor)
     setObjectCamera('JukeBoxTag', 'other')
     addLuaSprite('JukeBoxTag', true)
 
     -- the box
-    makeLuaSprite('JukeBox', 'empty', -305 - IntroTagWidth, 200)
+    makeLuaSprite('JukeBox', nil, -305 - IntroTagWidth, 200)
     makeGraphic('JukeBox', 300, 90, '000000')
     setObjectCamera('JukeBox', 'other')
     addLuaSprite('JukeBox', true)
