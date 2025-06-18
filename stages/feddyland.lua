@@ -3,15 +3,18 @@ function onCreate()
 
     makeLuaSprite('feddyland', 'feddyland', -900, 75)
     setLuaSpriteScrollFactor('feddyland', 1.0, 1.0)
+    setProperty('feddyland.antialiasing', false)
     scaleObject('feddyland', 2, 2)
 
     makeAnimatedLuaSprite('hungry', 'hungry', -250, 250)
     addAnimationByPrefix('hungry', 'dance', 'idle', 12, true)
     objectPlayAnimation('hungry', 'dance', false)
+    setProperty('hungry.antialiasing', false)
     setScrollFactor('hungry', 0.9, 0.9)
 
     makeLuaSprite('guys', 'guys', -700, 75)
     setLuaSpriteScrollFactor('guys', 1.0, 1.0)
+    setProperty('guys.antialiasing', false)
     scaleObject('guys', 2, 2)
 
     addLuaSprite('feddyland', false)
