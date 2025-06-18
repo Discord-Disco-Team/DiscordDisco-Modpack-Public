@@ -1,5 +1,6 @@
 selectedChar = false;
 curSelected = 1;
+thingiePosition = {};
 
 -- luaDebugMode = true;
 
@@ -32,6 +33,9 @@ function onCreate()
     if characters == nil or #characters == 0 then
         setProperty('canPause', true);
         close();
+    else
+        playSound('ChooseYourDipshit', 0, 'ChooseYourDipshit', true)
+        soundFadeIn('ChooseYourDipshit', 0.5, 0, 1)
     end
 end
 
@@ -46,14 +50,23 @@ function onUpdate(elapsed)
         end
 
         if keyJustPressed('accept') then
-            for i = 1,#characters do
-            doTweenAlpha('TWEAN'..i, 'thingie'..i, 0, (0.1 + (0.1 * i)), 'QuadInOut', 'linear')
-            setProperty("charName.visible", false)
-            selectedChar = true
-            doTweenAlpha('GUItweentest', 'camHUD', 1, 0.3, 'linear');
-            startCountdown();
-            runTimer('niceTry', 0.1);
+            for i = 1, #characters do
+                soundFadeOut('ChooseYourDipshit', 0.3, 0)
+                doTweenAlpha('TWEAN' .. i, 'thingie' .. i, 0, (0.1 + (0.1 * i)), 'QuadInOut', 'linear')
+                doTweenAlpha('TWEANAlpha', 'arrow', 0, 0.3, 'QuadInOut', 'linear')
+                doTweenAlpha('TWEANBeta', 'enter', 0, 0.3, 'QuadInOut', 'linear')
+                doTweenAlpha('TWEANCharlie', 'entertext', 0, 0.3, 'QuadInOut', 'linear')
+                setProperty("charName.visible", false)
+                selectedChar = true
+                doTweenAlpha('GUItweentest', 'camHUD', 1, 0.3, 'linear');
+                startCountdown();
+                runTimer('niceTry', 0.1);
             end
+        end
+
+        for i = 1, #characters do
+            local lerpVal = callMethodFromClass('Math', 'exp', {-elapsed * 9.6});
+            setProperty('thingie' .. i .. '.x', lerp(thingiePosition[i], getProperty("thingie" .. i .. ".x"), lerpVal));
         end
     end
 end
@@ -79,17 +92,34 @@ function generateCharSelect()
     setObjectCamera('charName', 'other')
     addLuaText("charName")
 
-    for i = 1,#characters do
-    makeLuaSprite('thingie'..i, "selector/"..characters[i].ids.bf, 0, 530);
-    setScrollFactor('thingie'..i, 0, 0)
-    setObjectCamera('thingie'..i, 'other')
-    screenCenter('thingie'..i, "X")
-    setProperty('thingie'..i..'.x', getProperty("thingie"..i..".x") + (i*150) - 150);
-    setVar('storagething'..i, getProperty("thingie"..i..".x"))
-    setProperty('thingie'..i..'.antialiasing', false);
-    --setProperty('thingie'..i..'.alpha', 1 - (0.3*i) + 0.3);
-    addLuaSprite('thingie'..i);
+    makeLuaText("arrow", "↓", 1000, 0, 515)
+    screenCenter("arrow", "X")
+    setTextSize("arrow", 30)
+    setObjectCamera('arrow', 'other')
+    addLuaText("arrow")
+
+    for i = 1, #characters do
+        makeLuaSprite('thingie' .. i, "selector/" .. characters[i].ids.bf, 0, 530);
+        setThingyPositions();
+        setScrollFactor('thingie' .. i, 0, 0)
+        setObjectCamera('thingie' .. i, 'other')
+        setProperty('thingie' .. i .. '.x', thingiePosition[i]);
+        setProperty('thingie' .. i .. '.antialiasing', false);
+        setProperty('thingie' .. i .. '.alpha', 1 - (0.4 * math.abs(i - curSelected)) + 0.4);
+        addLuaSprite('thingie' .. i);
     end
+
+    makeLuaSprite('enter', "EnterKey", 1170, 565);
+    setScrollFactor('enter', 0, 0)
+    setObjectCamera('enter', 'other')
+    scaleObject('enter', 0.7, 0.7)
+    setProperty('enter'..'.antialiasing', false);
+    addLuaSprite('enter');
+
+    makeLuaText("entertext", "To Confirm Character", 1000, 650, 685)
+    setTextSize("entertext", 20)
+    setObjectCamera('entertext', 'other')
+    addLuaText("entertext")
 
     changeSelection(nil);
 
@@ -101,18 +131,9 @@ function changeSelection(indexHop)
         indexHop = 0;
     end
 
-    curSelected = curSelected + indexHop;
+    playSound('scrollMenu', 0.3)
 
-    for i = 1,#characters do
-        if curSelected > #characters then
-        screenCenter('thingie'..i, "X")
-        doTweenX("LMAOresturn"..i, 'thingie'..i, getProperty("thingie"..i..".x") + (i*150) - 150, 0.05);
-        elseif curSelected <= 0 then
-        doTweenX("LMAO"..i, 'thingie'..i, getProperty("thingie"..i..".x") + (#characters*-150) + 150, 0.05)
-        else
-        doTweenX("LMAO"..i, 'thingie'..i, getProperty("thingie"..i..".x") + (indexHop*-150), 0.05)
-        end
-    end
+    curSelected = curSelected + indexHop;
 
     if curSelected <= 0 then
         curSelected = #characters;
@@ -120,14 +141,20 @@ function changeSelection(indexHop)
         curSelected = 1;
     end
 
+    setThingyPositions();
+    for i = 1, #characters do
+        setProperty('thingie' .. i .. '.alpha', 1 - (0.4 * math.abs(i - curSelected)) + 0.4);
+    end
+
     if characters[curSelected].name ~= nil then
-        setTextString("charName", characters[curSelected].name);
+        setTextString("charName", "< "..characters[curSelected].name.." >");
         screenCenter("charName", "x");
     end
 
     triggerEvent('Change Character', 'bf', characters[curSelected].ids.bf);
     triggerEvent('Change Character', 'gf', characters[curSelected].ids.gf);
     triggerEvent('Change Character', 'dad', characters[curSelected].ids.dad);
+    callOnLuas('addShaderToCharacters')
 
     cameraSetTarget('bf');
 end
@@ -148,17 +175,17 @@ function loadCharacters()
             if character.ids.bf == nil then
                 character.ids.bf = boyfriendName;
             end
-            addCharacterToList(character.ids.bf, 'bf');
+            callMethod('addCharacterToList', {character.ids.bf, 0});
 
             if character.ids.gf == nil then
                 character.ids.gf = gfName;
             end
-            addCharacterToList(character.ids.gf, 'gf');
+            callMethod('addCharacterToList', {character.ids.bf, 2});
 
             if character.ids.dad == nil then
                 character.ids.dad = dadName;
             end
-            addCharacterToList(character.ids.dad, 'dad');
+            callMethod('addCharacterToList', {character.ids.bf, 1});
         else
             if character == nil then
                 character = {
@@ -175,3 +202,25 @@ function loadCharacters()
         end
     end
 end
+
+function setThingyPositions()
+    thingiePosition[curSelected] = (screenWidth - getProperty('thingie' .. curSelected .. '.width')) / 2;
+
+    for i = 1, #characters do
+        if i < curSelected then
+            thingiePosition[i] = thingiePosition[curSelected] - (math.abs(i - curSelected) * 150);
+        end
+
+        if i > curSelected then
+            thingiePosition[i] = thingiePosition[curSelected] + (math.abs(i - curSelected) * 150);
+        end
+    end
+end
+
+function onSongStart()
+    stopSound('ChooseYourDipshit')
+end
+
+function lerp(a, b, t)
+    return a * (1 - t) + b * t
+end -- https://love2d.org/forums/viewtopic.php?t=83180
