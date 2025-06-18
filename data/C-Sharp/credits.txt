@@ -1,4 +1,4 @@
 CitricCinder,
-Lazibones,
+lazibones,
 Meko,
 Elizabeth
