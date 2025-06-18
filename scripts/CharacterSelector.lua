@@ -52,15 +52,19 @@ function onUpdate(elapsed)
         if keyJustPressed('accept') then
             for i = 1, #characters do
                 soundFadeOut('ChooseYourDipshit', 0.3, 0)
-                doTweenAlpha('TWEAN' .. i, 'thingie' .. i, 0, (0.1 + (0.1 * i)), 'QuadInOut', 'linear')
+                doTweenAlpha('TWEAN' .. i, 'thingie' .. i, 0, (0.1 + (0.05 * i)), 'QuadInOut', 'linear')
                 doTweenAlpha('TWEANAlpha', 'arrow', 0, 0.3, 'QuadInOut', 'linear')
                 doTweenAlpha('TWEANBeta', 'enter', 0, 0.3, 'QuadInOut', 'linear')
                 doTweenAlpha('TWEANCharlie', 'entertext', 0, 0.3, 'QuadInOut', 'linear')
+                doTweenAlpha('TWEANDelta', 'overlay', 0, 0.3, 'QuadInOut', 'linear')
+                doTweenY('TWEANTop', 'top', -300, 0.3, 'ExpoIn')
+                doTweenY('TWEANBottom', 'bottom', 300, 0.3, 'ExpoIn')
                 setProperty("charName.visible", false)
                 selectedChar = true
                 doTweenAlpha('GUItweentest', 'camHUD', 1, 0.3, 'linear');
                 startCountdown();
                 runTimer('niceTry', 0.1);
+                runTimer('removeALL', 0.6);
             end
         end
 
@@ -80,12 +84,27 @@ end
 function onTimerCompleted(tag)
     if tag == 'niceTry' then
         setProperty('canPause', true);
+    elseif tag == 'removeALL' then
+        removeLuaSprite('thingie')
+        removeLuaSprite('arrow')
+        removeLuaSprite('enter')
+        removeLuaSprite('entertext')
+        removeLuaSprite('top')
+        removeLuaSprite('bottom')
+        removeLuaSprite('overlay')
     end
 end
 
 function generateCharSelect()
 
     setProperty('camHUD.alpha', 0);
+
+    makeLuaSprite('overlay', '', -500, -500)
+    makeGraphic('overlay', 2920, 2080, 'ef9aff')
+    setObjectCamera('overlay', 'other')
+    setScrollFactor('overlay', 0, 0)
+    addLuaSprite('overlay')
+    setProperty('overlay.alpha', 0.25)
 
     makeLuaText("charName", "", 1000, 0, 665)
     setTextSize("charName", 30)
@@ -108,6 +127,23 @@ function generateCharSelect()
         setProperty('thingie' .. i .. '.alpha', 1 - (0.4 * math.abs(i - curSelected)) + 0.4);
         addLuaSprite('thingie' .. i);
     end
+
+    makeLuaSprite('top', "TopSelect", 0, -300);
+    setScrollFactor('top', 0, 0)
+    setObjectCamera('top', 'other')
+    setProperty('top'..'.antialiasing', false);
+    scaleObject('top', 1.02, 1.02)
+    addLuaSprite('top');
+
+    makeLuaSprite('bottom', "BottomSelect", 0, 300);
+    setScrollFactor('bottom', 0, 0)
+    setObjectCamera('bottom', 'other')
+    setProperty('bottom'..'.antialiasing', false);
+    scaleObject('bottom', 1.02, 1.02)
+    addLuaSprite('bottom');
+
+    doTweenY('TWEANTop', 'top', 0, 1, 'ExpoOut')
+    doTweenY('TWEANBottom', 'bottom', -7, 1, 'ExpoOut')
 
     makeLuaSprite('enter', "EnterKey", 1170, 565);
     setScrollFactor('enter', 0, 0)
