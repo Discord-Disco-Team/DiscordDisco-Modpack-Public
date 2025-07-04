@@ -14,7 +14,7 @@ function onCreate()
     PlayerX = getProperty("boyfriend.x") - 100
     PlayerY = getProperty("boyfriend.y") - 100
 
-    if songName == 'Shattering-The-Sky' then
+    if songPath == 'shattering-the-sky' then
         AchievementChecker = true
     end
 end
@@ -54,7 +54,7 @@ function onUpdate()
         removeLuaText('Instructions', false)
         window = false;
         Success = true;
-        if songName == 'Shattering-The-Sky' then
+        if songPath == 'shattering-the-sky' then
             AchievementChecker = false
         end
     end
@@ -122,7 +122,7 @@ function onTimerCompleted(tag)
 end
 
 function onEndSong()
-    if songName == 'Shattering-The-Sky' and AchievementChecker == true and not botPlay and not practice then
+    if songPath == 'shattering-the-sky' and AchievementChecker == true and not botPlay and not practice then
         unlockAchievement('eyedodge')
     end
 end

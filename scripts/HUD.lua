@@ -71,16 +71,13 @@ local charColors = {
     ['Cray'] = {{"444444", "daedfd", "7a8a98"}, {"3e3e53", "a2a2eb", "6666bf"}, {"3e3e53", "a2a2eb", "6666bf"},
                 {"444444", "daedfd", "7a8a98"}},
     ['lotus'] = {{"1f3276", "5053ff", "83daeb"}, {"282d79", "7dfeff", "0c7fe2"}, {"1f3276", "5053ff", "83daeb"},
-                {"282d79", "7dfeff", "0c7fe2"}},
+                 {"282d79", "7dfeff", "0c7fe2"}},
     ['n-chris'] = {{"660e0d", "ff0000", "dc0000"}, {"645318", "fff41b", "e3c800"}, {"553167", "d412ff", "aa00dd"},
-                {"2c3466", "6709ff", "2c00ca"}},
+                   {"2c3466", "6709ff", "2c00ca"}},
     ['sam'] = {{"8462df", "9d0aff", "423595"}},
     ['Samuel'] = {{"621b78", "9d0aff", "9d00d1"}},
     ['Trash'] = {{"444444", "daedfd", "7a8a98"}, {"3e3e53", "a2a2eb", "6666bf"}, {"3e3e53", "a2a2eb", "6666bf"},
-                {"444444", "daedfd", "7a8a98"}},
-
-
-
+                 {"444444", "daedfd", "7a8a98"}},
 
     ['pico'] = {{'88ff88', 'ddffdd', '008800'}},
     ['spooky'] = {{'dddddd', 'ffffff', '444444'}, {'ffdd00', 'ffdd88', '884400'}},
@@ -281,7 +278,7 @@ function onUpdatePost(e)
     setProperty('iconP1.scale.x', lerp(getProperty('iconP1.scale.x'), 1, 0.25));
     setProperty('iconP2.scale.x', lerp(getProperty('iconP2.scale.x'), 1, 0.25));
 
-    if songName == "Effed-Up" and curStep >= 1696 and curStep < 1952 then
+    if songPath == "effed-up" and curStep >= 1696 and curStep < 1952 then
         return
     else
         if hudType == "Discord Disco" then
@@ -315,7 +312,7 @@ function onUpdatePost(e)
 end
 
 function onBeatHit()
-    if songName == "effed-up" and curStep >= 1696 and curStep < 1952 then
+    if songPath == "effed-up" and curStep >= 1696 and curStep < 1952 then
         setTextString('scoreTxt', splashText[getRandomInt(1, #splashText)])
     end
 end

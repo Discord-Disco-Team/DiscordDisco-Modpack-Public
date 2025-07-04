@@ -47,7 +47,7 @@ function onCreatePost()
 end
 
 function onStepHit()
-    if songName == "Bonetastic" then
+    if songPath == "bonetastic" then
         if curStep == 1 then
             removeLuaSprite("front", false)
             doTweenAlpha("exit", "meter", 1, 3, "expoOut")

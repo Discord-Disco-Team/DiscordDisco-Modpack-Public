@@ -7,6 +7,8 @@ local lastWindowPositions = {
     maximized = false
 }
 
+local widthToSet = 0;
+
 function onCreatePost()
     setProperty('canPause', false);
     lastWindowPositions.x = getPropertyFromClass("openfl.Lib", "application.window.x");
@@ -19,6 +21,8 @@ function onCreatePost()
     setPropertyFromClass("openfl.Lib", "application.window.fullscreen", false);
     setPropertyFromClass("openfl.Lib", "application.window.maximized", false);
     setPropertyFromClass("openfl.Lib", "application.window.resizable", false);
+
+    widthToSet = 1280 - (170 * 2);
 
     callMethodFromClass('flixel.FlxG', 'resizeWindow', {1280 - (170 * 2), 720});
     setPropertyFromClass('lime.app.Application', 'current.window.x', (getPropertyFromClass('flixel.FlxG',
@@ -36,7 +40,7 @@ function onUpdate()
         callMethodFromClass('flixel.FlxG', 'scaleMode.scale.set', {1, 1});
 
         for i, value in pairs({'camGame', 'camHUD', 'camOther'}) do
-            setProperty(value .. '.width', 1280 - (170 * 2));
+            setProperty(value .. '.width', widthToSet);
             runHaxeCode([[
 				game.]] .. value .. [[.onResize();
 			]]);
@@ -69,25 +73,19 @@ end
 
 function onGameOver()
     revertWindow()
-    setProperty('camGame.deadzone.width', 0)
-    setProperty('camGame.deadzone.height', 0)
-    screenCenter('camGame')
-    screenCenter('camHUD')
-    screenCenter('camOther')
 end
 
 function onEndSong()
     revertWindow()
-    screenCenter('camGame')
-    screenCenter('camHUD')
-    screenCenter('camOther')
 end
 
 function revertWindow()
+    widthToSet = 1280;
     setPropertyFromClass("openfl.Lib", "application.window.x", lastWindowPositions.x);
     setPropertyFromClass("openfl.Lib", "application.window.y", lastWindowPositions.y);
     setPropertyFromClass("openfl.Lib", "application.window.width", lastWindowPositions.width);
     setPropertyFromClass("openfl.Lib", "application.window.height", lastWindowPositions.height);
     setPropertyFromClass("openfl.Lib", "application.window.fullscreen", lastWindowPositions.fullscreen);
     setPropertyFromClass("openfl.Lib", "application.window.maximized", lastWindowPositions.maximized);
+    doCameraStuffsQueue = 2;
 end

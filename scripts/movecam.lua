@@ -1,10 +1,10 @@
 -- Script by Teniente Mantequilla#0139--
 function onCreate()
-    local songArray = {'Catharsis', 'C-Sharp', 'Crash-Out', 'CRAYzy', 'Infineighbor', 'Pull Up', 'Ruined', 'Tweakin',
-                       'Voice Chat', 'Minecraft', 'CRAYzy Old', 'Pull Up Old', 'Greater evil'}
+    local songArray = {'catharsis', 'c-sharp', 'crash-out', 'crayzy', 'infineighbor', 'pull-up', 'ruined', 'tweakin',
+                       'voice-chat', 'minecraft', 'crayzy-old', 'pull-up-old', 'greater-evil'}
 
     for i, checker in ipairs(songArray) do
-        if cameraEase ~= "Classic" or checker == songName then
+        if cameraEase ~= "Classic" or checker == songPath then
             close()
         end
     end

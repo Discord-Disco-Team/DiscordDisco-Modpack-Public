@@ -1,6 +1,6 @@
 function onCreate()
     -- background shit
-    if songName == "Moderator" then
+    if songPath == "moderator" then
         makeLuaSprite('outside', 'ChrisStuff/outsideSunset', -500, -310);
         setLuaSpriteScrollFactor('outside', 1.08, 1.0);
         scaleObject('outside', 1.1, 1.1);
@@ -16,7 +16,7 @@ function onCreate()
         addLuaSprite('Chair', true);
     end
 
-    if songName == "Cracker" then
+    if songPath == "cracker" then
         makeLuaSprite('outside', 'ChrisStuff/outsideCracker', -500, -310);
         setLuaSpriteScrollFactor('outside', 1.08, 1.0);
         scaleObject('outside', 1.1, 1.1);
@@ -35,7 +35,7 @@ function onCreate()
         addLuaSprite('Chair', true);
     end
 
-    if songName == "Gaylord" then
+    if songPath == "gaylord" then
         makeLuaSprite('outside', 'ChrisStuff/outsideGaylord', -500, -310);
         setLuaSpriteScrollFactor('outside', 1.08, 1.0);
         scaleObject('outside', 1.1, 1.1);
@@ -78,7 +78,7 @@ end
 
 function onStepHit()
 
-    if endLoop == false and misses >= 10 and songName == "Cracker" then
+    if endLoop == false and misses >= 10 and songPath == "cracker" then
         removeLuaSprite('Room', false);
         addLuaSprite('Roomfuck', false);
         endloop = true

@@ -59,7 +59,7 @@ function onCreate()
 end
 
 function onStepHit()
-    if songName == "Crash-Out" then
+    if songPath == "crash-out" then
         if curStep == 776 then
             doTweenAlpha('tweenIN', 'car1', 0, 1, 'linear')
             doTweenAlpha('tweenIN1', 'car2', 0, 1, 'linear')
@@ -73,7 +73,7 @@ function onStepHit()
         end
     end
 
-    if songName == "Tweakin" then
+    if songPath == "tweakin" then
         if curStep == 776 then
             doTweenAlpha('tweenIN', 'car1', 0, 1, 'linear')
             doTweenAlpha('tweenIN1', 'car2', 0, 1, 'linear')

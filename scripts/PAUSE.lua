@@ -21,11 +21,11 @@ setOnScripts("splashText", splashText)
 
 function onCreate()
 
-    if hudType ~= "Discord Disco" or songName == "To-Be-Honest" then
+    if hudType ~= "Discord Disco" or songPath == "to-be-honest" then
         close()
     end
 
-    if songName == "Ruined" then
+    if songPath == "ruined" then
         offsetWords = -300
     else
         offsetWords = 0
@@ -56,12 +56,12 @@ option = {'Resume', 'Restart', 'Options', 'Bios', 'Awards', 'Exit'}
 
 function onPause()
 
-    workingText = stringSplit(getTextFromFile('data/' .. songName .. '/credits.txt'), ',')
+    workingText = stringSplit(getTextFromFile('data/' .. songPath .. '/credits.txt'), ',')
     for i = 1, 4 do
         if workingText[i] == nil or workingText[i] == '' then
             placeholderText =
                 "Error Occured While Loading Credits \n\nEither no credit file exists or \nthere is an error with the \ncurrent credit file"
-        elseif songName == "Mic-Test" then
+        elseif songPath == "mic-test" then
             if curStep < 128 then
                 placeholderText =
                     'Funkin Team as COMPOSER(S)\n\nFunkin Team as CHARTER\n\nFunkin Team as SPRITE ARTIST(S)\n\nFunkin Team as BACKGROUND ARTIST'

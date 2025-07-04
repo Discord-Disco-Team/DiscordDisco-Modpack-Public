@@ -140,14 +140,14 @@ function generateCharSelect()
     makeLuaSprite('top', "TopSelect", 0, -300);
     setScrollFactor('top', 0, 0)
     setObjectCamera('top', 'other')
-    setProperty('top'..'.antialiasing', false);
+    setProperty('top' .. '.antialiasing', false);
     scaleObject('top', 1.02, 1.02)
     addLuaSprite('top');
 
     makeLuaSprite('bottom', "BottomSelect", 0, 300);
     setScrollFactor('bottom', 0, 0)
     setObjectCamera('bottom', 'other')
-    setProperty('bottom'..'.antialiasing', false);
+    setProperty('bottom' .. '.antialiasing', false);
     scaleObject('bottom', 1.02, 1.02)
     addLuaSprite('bottom');
 
@@ -158,7 +158,7 @@ function generateCharSelect()
     setScrollFactor('enter', 0, 0)
     setObjectCamera('enter', 'other')
     scaleObject('enter', 0.7, 0.7)
-    setProperty('enter'..'.antialiasing', false);
+    setProperty('enter' .. '.antialiasing', false);
     addLuaSprite('enter');
 
     makeLuaText("entertext", "To Confirm Character", 1000, 650, 685)
@@ -192,7 +192,7 @@ function changeSelection(indexHop)
     end
 
     if characters[curSelected].name ~= nil then
-        setTextString("charName", "< "..characters[curSelected].name.." >");
+        setTextString("charName", "< " .. characters[curSelected].name .. " >");
         screenCenter("charName", "x");
     end
 
@@ -205,8 +205,7 @@ function changeSelection(indexHop)
 end
 
 function loadCharacters()
-    local songID = callMethodFromClass('backend.Paths', 'formatToSongPath', {songName});
-    local charSelectJsonContent = getTextFromFile('data/' .. songID .. '/charSelect.json');
+    local charSelectJsonContent = getTextFromFile('data/' .. songPath .. '/charSelect.json');
     if charSelectJsonContent == nil then
         characters = nil;
         return;
