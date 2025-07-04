@@ -25,6 +25,12 @@ function onCreate()
         close()
     end
 
+    if songName == "Ruined" then
+        offsetWords = -300
+    else
+        offsetWords = 0
+    end
+
     precacheSound(pauseMusicLUA)
     precacheSound('scrollMenu')
     precacheSound('clickText')
@@ -104,7 +110,7 @@ function onCustomSubstateCreatePost(name)
 
         doTweenAlpha("bgalpha", "bgFade", 0.9, 0.4, 'linear')
 
-        makeLuaText('SongTitle', songName, 600, 640, 50)
+        makeLuaText('SongTitle', songName, 600 + offsetWords, 640, 50)
         setTextSize("SongTitle", 65)
         setObjectCamera("SongTitle", 'camOther')
         setProperty('SongTitle.alpha', 0)
@@ -113,7 +119,7 @@ function onCustomSubstateCreatePost(name)
         setTextFont('SongTitle', txtFont)
         setTextAlignment("SongTitle", 'center')
 
-        makeLuaText('descriptions', placeholderText, 600, 640, 125)
+        makeLuaText('descriptions', placeholderText, 600 + offsetWords, 640, 125)
         setTextSize("descriptions", 25)
         setTextAlignment("descriptions", 'center')
         setObjectCamera("descriptions", 'camOther')

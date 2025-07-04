@@ -64,6 +64,26 @@ function onUpdate()
 end
 
 function onDestroy()
+    revertWindow()
+end
+
+function onGameOver()
+    revertWindow()
+    setProperty('camGame.deadzone.width', 0)
+    setProperty('camGame.deadzone.height', 0)
+    screenCenter('camGame')
+    screenCenter('camHUD')
+    screenCenter('camOther')
+end
+
+function onEndSong()
+    revertWindow()
+    screenCenter('camGame')
+    screenCenter('camHUD')
+    screenCenter('camOther')
+end
+
+function revertWindow()
     setPropertyFromClass("openfl.Lib", "application.window.x", lastWindowPositions.x);
     setPropertyFromClass("openfl.Lib", "application.window.y", lastWindowPositions.y);
     setPropertyFromClass("openfl.Lib", "application.window.width", lastWindowPositions.width);
