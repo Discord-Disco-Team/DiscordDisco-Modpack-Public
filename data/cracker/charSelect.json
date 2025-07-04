@@ -1,0 +1,35 @@
+{
+	"characters":
+	[
+		{
+			"name": "Default"
+		},
+		{
+			"name": "Girlfriend",
+			"ids":
+			{
+				"bf": "gf-discord",
+				"gf": "no-gf",
+				"dad": "chris"
+			}
+		},
+		{
+			"name": "Boyfriend (Classic)",
+			"ids":
+			{
+				"bf": "bf",
+				"gf": "gf",
+				"dad": "chris"
+			}
+		},
+		{
+			"name": "Boyfriend (Old)",
+			"ids":
+			{
+				"bf": "Nitro bf",
+				"gf": "Nitro gf",
+				"dad": "Cornstarch"
+			}
+		}
+	]
+}

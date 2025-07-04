@@ -1,0 +1,50 @@
+{
+	"characters":
+	[
+		{
+			"name": "Default"
+		},
+		{
+			"name": "Luigifan (Injured)",
+			"ids":
+			{
+				"bf": "ttfanplay"
+			}
+		},
+		{
+			"name": "Luigifan (Old)",
+			"ids":
+			{
+				"bf": "Luigifan-Player"
+			}
+		},
+		{
+			"name": "Boyfriend",
+			"ids":
+			{
+				"bf": "bf-discord"
+			}
+		},
+		{
+			"name": "Girlfriend",
+			"ids":
+			{
+				"bf": "gf-discord"
+			}
+		},
+		{
+			"name": "Boyfriend (Classic)",
+			"ids":
+			{
+				"bf": "bf"
+			}
+		},
+		{
+			"name": "Boyfriend (Old)",
+			"ids":
+			{
+				"bf": "Nitro bf"
+			}
+		}
+	]
+}
