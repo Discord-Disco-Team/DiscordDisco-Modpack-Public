@@ -10,7 +10,7 @@ function onCreate()
     runHaxeCode([[
         var filter:ShaderFilter = new ShaderFilter(game.getLuaObject('heatwaveShader').shader);
 
-        game.camGame.setFilters([filter]);
+        game.camGame.filters = ([filter]);
     ]]);
 end
 

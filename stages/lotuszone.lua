@@ -21,16 +21,6 @@ function onCreate()
     scaleObject("sky2base", 1, 1)
     setScrollFactor("sky2base", 0, 0)
 
-    if flashingLights == true then
-        makeLuaSprite("sky2", "lotus/barfsky", -280, -420)
-        scaleObject("sky2", 2, 2)
-        setScrollFactor("sky2", 0, 0)
-
-        makeLuaSprite("sky2again", "lotus/barfsky", -3080, -420)
-        scaleObject("sky2again", 2, 2)
-        setScrollFactor("sky2again", 0, 0)
-    end
-
     makeLuaSprite("city2", "lotus/city", -280, -120)
     scaleObject("city2", 1, 1)
     setScrollFactor("city2", 0.8, 0.8)
@@ -48,12 +38,6 @@ end
 function onStepHit()
     if curStep == 1168 then
         addLuaSprite("sky2base", false)
-        if flashingLights == true then
-            addLuaSprite("sky2", false)
-            addLuaSprite("sky2again", false)
-            doTweenAngle("sky2speen", "sky2", 10000, 200)
-            doTweenAngle("sky2speenlol", "sky2again", -10000, 200)
-        end
 
         addLuaSprite("city2", false)
         addLuaSprite("stage2", false)
@@ -68,7 +52,6 @@ function onStepHit()
 
     if curStep == 1696 then
         Checker1 = true
-        Checker2 = true
     end
 
     if curStep == 1824 then
@@ -78,7 +61,6 @@ function onStepHit()
     end
 
     if curStep == 1952 then
-        Checker2 = false
         setProperty('camGame.angle', getRandomInt(0, 360))
         doTweenAngle('turn', 'camGame', 0, 4, 'expoOut')
     end
@@ -104,9 +86,6 @@ function onBeatHit()
     if Checker1 == true and flashingLights == true then
         setProperty('camGame.angle', getRandomInt(0, 360))
         setProperty("camGame.zoom", getRandomFloat(0.3, 1))
-    end
-
-    if Checker2 == true and flashingLights == true then
     end
 end
 

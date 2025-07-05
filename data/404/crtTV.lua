@@ -20,8 +20,8 @@ function onCreate()
         runHaxeCode([[
             var shader = game.getLuaObject("vhsrgb").shader;
             var filter = new ShaderFilter(shader);
-            game.camHUD.setFilters([filter]);
-            game.camGame.setFilters([filter]);
+            game.camHUD.filters = ([filter]);
+            game.camGame.filters = ([filter]);
         ]])
 
         reloadShader()

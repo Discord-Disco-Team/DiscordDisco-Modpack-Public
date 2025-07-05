@@ -19,7 +19,7 @@ function onUpdate(elapsed)
         runHaxeCode([[
         var shader = game.getLuaObject("awesomeGlow").shader;
         var filter = new ShaderFilter(shader);
-        game.camGame.setFilters([filter]);
+        game.camGame.filters = ([filter]);
     ]])
 
         reloadShader()
