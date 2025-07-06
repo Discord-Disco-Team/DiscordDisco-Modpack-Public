@@ -35,6 +35,14 @@ function onStepHit()
         addLuaSprite('Goop', false)
         playAnim('Goop', 'Goop', true)
     end
+
+    if curStep == 1792 then
+        toggleWindowTransparency(true)
+    end
+
+    if curStep == 2384 then
+        toggleWindowTransparency(false)
+    end
 end
 
 function onUpdate()
