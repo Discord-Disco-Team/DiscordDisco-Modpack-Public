@@ -1,7 +1,12 @@
-function onEndSong()
-    if isStoryMode and not botPlay then
-        loadSong(misses > 10 and 'moderator' or 'gaylord')
-        return Function_Stop
+function onCreate()
+    if isStoryMode then
+        callMethodFromClass("states.PlayState", "storyPlaylist.insert", {1, "Gaylord"});
+    end
+end
+
+function noteMiss()
+    if misses > 10 and isStoryMode then
+        setPropertyFromClass("states.PlayState", "storyPlaylist[1]", "Moderator");
     end
 end
 
