@@ -1,63 +1,193 @@
 {
+	"healthbar_colors": [
+		255,
+		0,
+		255
+	],
+	"position": [
+		750,
+		410
+	],
+	"no_antialiasing": false,
+	"scale": 1,
+	"noteColors": [
+		[
+			[
+				100,
+				110,
+				22
+			],
+			[
+				228,
+				255,
+				51
+			],
+			[
+				147,
+				165,
+				33
+			]
+		],
+		[
+			[
+				103,
+				80,
+				23
+			],
+			[
+				255,
+				222,
+				54
+			],
+			[
+				138,
+				118,
+				29
+			]
+		],
+		[
+			[
+				120,
+				59,
+				17
+			],
+			[
+				255,
+				128,
+				36
+			],
+			[
+				169,
+				85,
+				24
+			]
+		],
+		[
+			[
+				0,
+				47,
+				98
+			],
+			[
+				0,
+				123,
+				255
+			],
+			[
+				0,
+				74,
+				154
+			]
+		]
+	],
+	"image": "characters/pl-stella",
+	"camera_position": [
+		-500,
+		-280
+	],
+	"sing_duration": 6.1,
+	"healthicon": "stellatoriel",
+	"vocals_file": "",
+	"_editor_isPlayer": true,
+	"flip_x": true,
 	"animations": [
 		{
 			"loop": false,
-			"offsets": [747, 304],
+			"offsets": [
+				747,
+				304
+			],
+			"fps": 24,
 			"anim": "singRIGHT",
-			"fps": 24,
-			"name": "left",
-			"indices": []
+			"indices": {},
+			"name": "left"
 		},
 		{
 			"loop": false,
-			"offsets": [806, 175],
+			"offsets": [
+				806,
+				175
+			],
+			"fps": 24,
 			"anim": "singDOWN",
-			"fps": 24,
-			"name": "down",
-			"indices": []
+			"indices": {},
+			"name": "down"
 		},
 		{
 			"loop": false,
-			"offsets": [841, 313],
+			"offsets": [
+				841,
+				313
+			],
+			"fps": 24,
 			"anim": "singUP",
-			"fps": 24,
-			"name": "up",
-			"indices": []
+			"indices": {},
+			"name": "up"
 		},
 		{
 			"loop": false,
-			"offsets": [869, 298],
+			"offsets": [
+				869,
+				298
+			],
+			"fps": 24,
 			"anim": "singLEFT",
-			"fps": 24,
-			"name": "right",
-			"indices": []
+			"indices": {},
+			"name": "right"
 		},
 		{
 			"loop": false,
-			"offsets": [859, 313],
+			"offsets": [
+				859,
+				313
+			],
+			"fps": 24,
 			"anim": "danceRight",
-			"fps": 24,
-			"name": "idle",
-			"indices": [14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30
+			],
+			"name": "idle"
 		},
 		{
 			"loop": false,
-			"offsets": [859, 313],
-			"anim": "danceLeft",
+			"offsets": [
+				859,
+				313
+			],
 			"fps": 24,
-			"name": "idle",
-			"indices": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+			"anim": "danceLeft",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"name": "idle"
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/pl-stella",
-	"position": [750, 410],
-	"healthicon": "stellatoriel",
-	"flip_x": true,
-	"healthbar_colors": [255, 0, 255],
-	"camera_position": [-500, -280],
-	"sing_duration": 6.1,
-	"scale": 1,
-	"_editor_isPlayer": true
+	]
 }

@@ -1,55 +1,150 @@
 {
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"position": [
+		730,
+		50
+	],
+	"no_antialiasing": false,
+	"scale": 0.8,
+	"noteColors": [
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		]
+	],
+	"image": "characters/scrimgoober",
+	"camera_position": [
+		830,
+		390
+	],
+	"sing_duration": 4,
+	"healthicon": "gooblo",
+	"vocals_file": "",
+	"_editor_isPlayer": true,
+	"flip_x": true,
 	"animations": [
 		{
 			"loop": false,
-			"offsets": [741, -279],
+			"offsets": [
+				741,
+				-279
+			],
+			"fps": 24,
 			"anim": "idle",
-			"fps": 24,
-			"name": "idle",
-			"indices": []
+			"indices": {},
+			"name": "idle"
 		},
 		{
 			"loop": false,
-			"offsets": [777, -88],
+			"offsets": [
+				777,
+				-88
+			],
+			"fps": 24,
 			"anim": "singUP",
-			"fps": 24,
-			"name": "up",
-			"indices": []
+			"indices": {},
+			"name": "up"
 		},
 		{
 			"loop": false,
-			"offsets": [746, -353],
+			"offsets": [
+				746,
+				-353
+			],
+			"fps": 24,
 			"anim": "singDOWN",
-			"fps": 24,
-			"name": "down",
-			"indices": []
+			"indices": {},
+			"name": "down"
 		},
 		{
-			"offsets": [753, -250],
 			"loop": false,
+			"offsets": [
+				753,
+				-250
+			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		},
 		{
-			"offsets": [767, -292],
 			"loop": false,
+			"offsets": [
+				767,
+				-292
+			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/scrimgoober",
-	"position": [730, 50],
-	"healthicon": "gooblo",
-	"flip_x": true,
-	"healthbar_colors": [161, 161, 161],
-	"camera_position": [830, 390],
-	"sing_duration": 4,
-	"scale": 0.8,
-	"_editor_isPlayer": true
+	]
 }

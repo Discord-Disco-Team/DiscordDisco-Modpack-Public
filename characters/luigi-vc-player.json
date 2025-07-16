@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		19,
+		147,
+		130
+	],
+	"position": [
+		-90,
+		200
+	],
+	"no_antialiasing": true,
+	"scale": 1,
+	"noteColors": [
+		[
+			[
+				51,
+				84,
+				35
+			],
+			[
+				213,
+				255,
+				190
+			],
+			[
+				152,
+				248,
+				104
+			]
+		],
+		[
+			[
+				51,
+				84,
+				35
+			],
+			[
+				213,
+				255,
+				190
+			],
+			[
+				152,
+				248,
+				104
+			]
+		],
+		[
+			[
+				0,
+				34,
+				71
+			],
+			[
+				210,
+				213,
+				255
+			],
+			[
+				0,
+				120,
+				248
+			]
+		],
+		[
+			[
+				0,
+				34,
+				71
+			],
+			[
+				210,
+				213,
+				255
+			],
+			[
+				0,
+				120,
+				248
+			]
+		]
+	],
+	"image": "characters/luigi-vc",
+	"camera_position": [
+		210,
+		-40
+	],
+	"sing_duration": 4,
+	"healthicon": "luigifan",
+	"vocals_file": "",
+	"_editor_isPlayer": true,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,10 +97,10 @@
 				6,
 				-2
 			],
+			"fps": 24,
 			"anim": "idle",
-			"fps": 24,
-			"name": "idle",
-			"indices": []
+			"indices": {},
+			"name": "idle"
 		},
 		{
 			"loop": false,
@@ -17,10 +108,10 @@
 				0,
 				0
 			],
+			"fps": 24,
 			"anim": "singDOWN",
-			"fps": 24,
-			"name": "down",
-			"indices": []
+			"indices": {},
+			"name": "down"
 		},
 		{
 			"loop": false,
@@ -28,53 +119,32 @@
 				0,
 				0
 			],
+			"fps": 24,
 			"anim": "singUP",
-			"fps": 24,
-			"name": "up",
-			"indices": []
+			"indices": {},
+			"name": "up"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		},
 		{
+			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": true,
-	"image": "characters/luigi-vc",
-	"position": [
-		-90,
-		200
-	],
-	"healthicon": "luigifan",
-	"flip_x": false,
-	"healthbar_colors": [
-		19,
-		147,
-		130
-	],
-	"camera_position": [
-		210,
-		-40
-	],
-	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": true
+	]
 }

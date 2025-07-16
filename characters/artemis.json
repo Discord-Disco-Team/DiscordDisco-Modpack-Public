@@ -1,84 +1,154 @@
 {
-	"animations": [
-		{
-			"offsets": [
-				573,
-				292
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "singLEFT",
-			"indices": [],
-			"name": "singLEFT"
-		},
-		{
-			"offsets": [
-				573,
-				292
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "singRIGHT",
-			"indices": [],
-			"name": "singRIGHT"
-		},
-		{
-			"offsets": [
-				573,
-				292
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "singDOWN",
-			"indices": [],
-			"name": "singDOWN"
-		},
-		{
-			"offsets": [
-				573,
-				292
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "singUP",
-			"indices": [],
-			"name": "singUP"
-		},
-		{
-			"offsets": [
-				573,
-				292
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "idle",
-			"indices": [
-				2,
-				1,
-				0
-			],
-			"name": "idle"
-		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": true,
-	"image": "characters/artemis",
-	"position": [
-		120,
-		-50
-	],
-	"healthicon": "iron",
-	"flip_x": false,
 	"healthbar_colors": [
 		95,
 		100,
 		255
 	],
+	"position": [
+		120,
+		-50
+	],
+	"no_antialiasing": true,
+	"scale": 0.8,
+	"noteColors": [
+		[
+			[
+				157,
+				0,
+				3
+			],
+			[
+				255,
+				0,
+				4
+			],
+			[
+				221,
+				0,
+				4
+			]
+		],
+		[
+			[
+				65,
+				149,
+				64
+			],
+			[
+				150,
+				255,
+				167
+			],
+			[
+				81,
+				194,
+				96
+			]
+		],
+		[
+			[
+				157,
+				0,
+				3
+			],
+			[
+				255,
+				0,
+				4
+			],
+			[
+				221,
+				0,
+				4
+			]
+		],
+		[
+			[
+				65,
+				149,
+				64
+			],
+			[
+				150,
+				255,
+				167
+			],
+			[
+				81,
+				194,
+				96
+			]
+		]
+	],
+	"image": "characters/artemis",
 	"camera_position": [
 		-380,
 		-200
 	],
 	"sing_duration": 4,
-	"scale": 0.8,
-	"_editor_isPlayer": false
+	"healthicon": "iron",
+	"vocals_file": "",
+	"_editor_isPlayer": false,
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"fps": 12,
+			"anim": "singLEFT",
+			"name": "singLEFT",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"name": "singRIGHT",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"fps": 12,
+			"anim": "singDOWN",
+			"name": "singDOWN",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"fps": 12,
+			"anim": "singUP",
+			"name": "singUP",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				573,
+				292
+			],
+			"fps": 12,
+			"anim": "idle",
+			"name": "idle",
+			"indices": [
+				2,
+				1,
+				0
+			]
+		}
+	]
 }

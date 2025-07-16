@@ -1,13 +1,105 @@
 {
+	"healthbar_colors": [
+		203,
+		99,
+		255
+	],
+	"position": [
+		-120,
+		80
+	],
+	"no_antialiasing": true,
+	"scale": 1.1,
+	"noteColors": [
+		[
+			[
+				48,
+				115,
+				12
+			],
+			[
+				120,
+				161,
+				26
+			],
+			[
+				196,
+				224,
+				94
+			]
+		],
+		[
+			[
+				48,
+				115,
+				12
+			],
+			[
+				120,
+				161,
+				26
+			],
+			[
+				196,
+				224,
+				94
+			]
+		],
+		[
+			[
+				158,
+				13,
+				68
+			],
+			[
+				217,
+				11,
+				107
+			],
+			[
+				235,
+				70,
+				147
+			]
+		],
+		[
+			[
+				158,
+				13,
+				68
+			],
+			[
+				217,
+				11,
+				107
+			],
+			[
+				235,
+				70,
+				147
+			]
+		]
+	],
+	"image": "characters/nina",
+	"camera_position": [
+		0,
+		-50
+	],
+	"sing_duration": 4,
+	"healthicon": "nina",
+	"vocals_file": "nina",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				93,
 				-62
 			],
-			"loop": false,
 			"fps": 12,
 			"anim": "singLEFT",
+			"name": "left",
 			"indices": [
 				1,
 				2,
@@ -18,17 +110,17 @@
 				7,
 				8,
 				9
-			],
-			"name": "left"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-6,
 				-62
 			],
-			"loop": false,
 			"fps": 12,
 			"anim": "singUP",
+			"name": "up",
 			"indices": [
 				1,
 				2,
@@ -39,17 +131,17 @@
 				7,
 				8,
 				9
-			],
-			"name": "up"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-6,
 				-62
 			],
-			"loop": false,
 			"fps": 12,
 			"anim": "singDOWN",
+			"name": "down",
 			"indices": [
 				1,
 				2,
@@ -60,17 +152,17 @@
 				7,
 				8,
 				9
-			],
-			"name": "down"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-6,
 				-62
 			],
-			"loop": false,
 			"fps": 12,
 			"anim": "singRIGHT",
+			"name": "right",
 			"indices": [
 				1,
 				2,
@@ -81,8 +173,7 @@
 				7,
 				8,
 				9
-			],
-			"name": "right"
+			]
 		},
 		{
 			"loop": false,
@@ -90,10 +181,10 @@
 				-6,
 				-62
 			],
-			"anim": "idle",
 			"fps": 24,
-			"name": "idle",
-			"indices": []
+			"anim": "idle",
+			"indices": {},
+			"name": "idle"
 		},
 		{
 			"loop": false,
@@ -101,10 +192,10 @@
 				-26,
 				-98
 			],
-			"anim": "woo",
 			"fps": 24,
-			"name": "yay",
-			"indices": []
+			"anim": "woo",
+			"indices": {},
+			"name": "yay"
 		},
 		{
 			"loop": false,
@@ -112,9 +203,8 @@
 				94,
 				-101
 			],
-			"anim": "guh",
 			"fps": 24,
-			"name": "guh",
+			"anim": "guh",
 			"indices": [
 				0,
 				1,
@@ -184,7 +274,8 @@
 				21,
 				21,
 				21
-			]
+			],
+			"name": "guh"
 		},
 		{
 			"loop": false,
@@ -192,31 +283,10 @@
 				94,
 				-101
 			],
-			"anim": "idle-guh",
 			"fps": 24,
-			"name": "guh0021",
-			"indices": []
+			"anim": "idle-guh",
+			"indices": {},
+			"name": "guh0021"
 		}
-	],
-	"vocals_file": "nina",
-	"no_antialiasing": true,
-	"image": "characters/nina",
-	"position": [
-		-120,
-		80
-	],
-	"healthicon": "nina",
-	"flip_x": false,
-	"healthbar_colors": [
-		203,
-		99,
-		255
-	],
-	"camera_position": [
-		0,
-		-50
-	],
-	"sing_duration": 4,
-	"scale": 1.1,
-	"_editor_isPlayer": false
+	]
 }

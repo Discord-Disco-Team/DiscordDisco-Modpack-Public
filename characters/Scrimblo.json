@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"position": [
+		-140,
+		250
+	],
+	"no_antialiasing": true,
+	"scale": 1,
+	"noteColors": [
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		]
+	],
+	"image": "characters/Scrimblo",
+	"camera_position": [
+		-60,
+		10
+	],
+	"sing_duration": 4,
+	"healthicon": "Scramblo",
+	"vocals_file": "Scrim",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,16 +97,16 @@
 				-1,
 				0
 			],
-			"anim": "idle",
 			"fps": 24,
-			"name": "Idle",
+			"anim": "idle",
 			"indices": [
 				1,
 				1,
 				2,
 				0,
 				0
-			]
+			],
+			"name": "Idle"
 		},
 		{
 			"loop": false,
@@ -23,15 +114,15 @@
 				-3,
 				-3
 			],
-			"anim": "singRIGHT",
 			"fps": 24,
-			"name": "singRIGHT",
+			"anim": "singRIGHT",
 			"indices": [
 				1,
 				1,
 				0,
 				0
-			]
+			],
+			"name": "singRIGHT"
 		},
 		{
 			"loop": false,
@@ -39,15 +130,15 @@
 				-3,
 				-1
 			],
-			"anim": "singUP",
 			"fps": 24,
-			"name": "singUP",
+			"anim": "singUP",
 			"indices": [
 				1,
 				1,
 				0,
 				0
-			]
+			],
+			"name": "singUP"
 		},
 		{
 			"loop": false,
@@ -55,15 +146,15 @@
 				-4,
 				-9
 			],
-			"anim": "singDOWN",
 			"fps": 24,
-			"name": "singDOWN",
+			"anim": "singDOWN",
 			"indices": [
 				1,
 				1,
 				0,
 				0
-			]
+			],
+			"name": "singDOWN"
 		},
 		{
 			"loop": false,
@@ -71,36 +162,15 @@
 				-2,
 				-4
 			],
-			"anim": "singLEFT",
 			"fps": 24,
-			"name": "singLEFT",
+			"anim": "singLEFT",
 			"indices": [
 				1,
 				1,
 				0,
 				0
-			]
+			],
+			"name": "singLEFT"
 		}
-	],
-	"vocals_file": "Scrim",
-	"no_antialiasing": true,
-	"image": "characters/Scrimblo",
-	"position": [
-		-140,
-		250
-	],
-	"healthicon": "Scramblo",
-	"flip_x": false,
-	"healthbar_colors": [
-		255,
-		255,
-		255
-	],
-	"camera_position": [
-		-60,
-		10
-	],
-	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": false
+	]
 }

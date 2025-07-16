@@ -1,63 +1,161 @@
 {
+	"healthbar_colors": [
+		121,
+		121,
+		261
+	],
+	"position": [
+		200,
+		410
+	],
+	"no_antialiasing": false,
+	"scale": 0.6,
+	"noteColors": [
+		[
+			[
+				40,
+				121,
+				45
+			],
+			[
+				125,
+				255,
+				254
+			],
+			[
+				12,
+				226,
+				127
+			]
+		],
+		[
+			[
+				31,
+				118,
+				50
+			],
+			[
+				80,
+				255,
+				83
+			],
+			[
+				131,
+				235,
+				218
+			]
+		],
+		[
+			[
+				40,
+				121,
+				45
+			],
+			[
+				125,
+				255,
+				254
+			],
+			[
+				12,
+				226,
+				127
+			]
+		],
+		[
+			[
+				31,
+				118,
+				50
+			],
+			[
+				80,
+				255,
+				83
+			],
+			[
+				131,
+				235,
+				218
+			]
+		]
+	],
+	"image": "characters/lotus",
+	"camera_position": [
+		-100,
+		-230
+	],
+	"sing_duration": 6.1,
+	"healthicon": "lotus",
+	"vocals_file": "",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
-			"offsets": [434, 484],
 			"loop": false,
+			"offsets": [
+				434,
+				484
+			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		},
 		{
-			"offsets": [334, 360],
 			"loop": false,
+			"offsets": [
+				334,
+				360
+			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
+			"name": "down",
+			"indices": {}
 		},
 		{
-			"offsets": [329, 509],
 			"loop": false,
+			"offsets": [
+				329,
+				509
+			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": [],
-			"name": "up"
+			"name": "up",
+			"indices": {}
 		},
 		{
-			"offsets": [323, 431],
 			"loop": false,
+			"offsets": [
+				323,
+				431
+			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		},
 		{
-			"offsets": [373, 475],
 			"loop": false,
+			"offsets": [
+				373,
+				475
+			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": [],
-			"name": "idle"
+			"name": "idle",
+			"indices": {}
 		},
 		{
-			"offsets": [373, 474],
-			"indices": [],
+			"loop": false,
+			"offsets": [
+				373,
+				474
+			],
 			"fps": 24,
 			"anim": "look",
-			"loop": false,
-			"name": "look"
+			"name": "look",
+			"indices": {}
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/lotus",
-	"position": [200, 410],
-	"healthicon": "lotus",
-	"flip_x": false,
-	"healthbar_colors": [121, 121, 261],
-	"camera_position": [-100, -230],
-	"sing_duration": 6.1,
-	"scale": 0.6,
-	"_editor_isPlayer": false
+	]
 }

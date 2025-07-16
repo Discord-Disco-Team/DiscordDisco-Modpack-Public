@@ -1,91 +1,161 @@
 {
-	"animations": [
-		{
-			"offsets": [
-				2,
-				0
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "idle",
-			"indices": [],
-			"name": "Idle"
-		},
-		{
-			"offsets": [
-				0,
-				0
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singUP",
-			"indices": [],
-			"name": "singUP"
-		},
-		{
-			"offsets": [
-				0,
-				0
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singDOWN",
-			"indices": [],
-			"name": "singDOWN"
-		},
-		{
-			"offsets": [
-				0,
-				0
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singLEFT",
-			"indices": [],
-			"name": "singLEFT"
-		},
-		{
-			"offsets": [
-				0,
-				0
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singRIGHT",
-			"indices": [],
-			"name": "singRIGHT"
-		},
-		{
-			"loop": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "spin",
-			"fps": 24,
-			"name": "spin",
-			"indices": []
-		}
-	],
-	"vocals_file": "Mid",
-	"no_antialiasing": false,
-	"image": "characters/Mid",
-	"position": [
-		-380,
-		-260
-	],
-	"healthicon": "midlol",
-	"flip_x": false,
 	"healthbar_colors": [
 		232,
 		56,
 		79
 	],
+	"position": [
+		-380,
+		-260
+	],
+	"no_antialiasing": false,
+	"scale": 0.9,
+	"noteColors": [
+		[
+			[
+				99,
+				19,
+				18
+			],
+			[
+				255,
+				164,
+				164
+			],
+			[
+				255,
+				50,
+				45
+			]
+		],
+		[
+			[
+				125,
+				125,
+				125
+			],
+			[
+				255,
+				255,
+				255
+			],
+			[
+				236,
+				236,
+				236
+			]
+		],
+		[
+			[
+				93,
+				39,
+				12
+			],
+			[
+				255,
+				197,
+				179
+			],
+			[
+				171,
+				74,
+				22
+			]
+		],
+		[
+			[
+				17,
+				17,
+				17
+			],
+			[
+				95,
+				95,
+				95
+			],
+			[
+				33,
+				33,
+				33
+			]
+		]
+	],
+	"image": "characters/Mid",
 	"camera_position": [
 		10,
 		-30
 	],
 	"sing_duration": 6.1,
-	"scale": 0.9,
-	"_editor_isPlayer": false
+	"healthicon": "midlol",
+	"vocals_file": "Mid",
+	"_editor_isPlayer": false,
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				2,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"name": "Idle",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"name": "singUP",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"name": "singDOWN",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"name": "singLEFT",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"name": "singRIGHT",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "spin",
+			"indices": {},
+			"name": "spin"
+		}
+	]
 }

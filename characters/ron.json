@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		255,
+		235,
+		0
+	],
+	"position": [
+		20,
+		250
+	],
+	"no_antialiasing": false,
+	"scale": 1.3,
+	"noteColors": [
+		[
+			[
+				220,
+				28,
+				173
+			],
+			[
+				255,
+				159,
+				240
+			],
+			[
+				201,
+				45,
+				229
+			]
+		],
+		[
+			[
+				220,
+				28,
+				173
+			],
+			[
+				255,
+				159,
+				240
+			],
+			[
+				201,
+				45,
+				229
+			]
+		],
+		[
+			[
+				220,
+				28,
+				173
+			],
+			[
+				255,
+				159,
+				240
+			],
+			[
+				201,
+				45,
+				229
+			]
+		],
+		[
+			[
+				220,
+				28,
+				173
+			],
+			[
+				255,
+				159,
+				240
+			],
+			[
+				201,
+				45,
+				229
+			]
+		]
+	],
+	"image": "characters/Tankman",
+	"camera_position": [
+		-100,
+		-180
+	],
+	"sing_duration": 4,
+	"healthicon": "ron",
+	"vocals_file": "",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,10 +97,10 @@
 				88,
 				203
 			],
-			"anim": "singRIGHT",
 			"fps": 24,
-			"name": "singRIGHT",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": {},
+			"name": "singRIGHT"
 		},
 		{
 			"loop": false,
@@ -17,10 +108,10 @@
 				51,
 				199
 			],
-			"anim": "singDOWN",
 			"fps": 24,
-			"name": "singDOWN",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": {},
+			"name": "singDOWN"
 		},
 		{
 			"loop": false,
@@ -28,10 +119,10 @@
 				78,
 				222
 			],
-			"anim": "singLEFT",
 			"fps": 24,
-			"name": "singLEFT",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": {},
+			"name": "singLEFT"
 		},
 		{
 			"loop": false,
@@ -39,42 +130,21 @@
 				60,
 				191
 			],
-			"anim": "singUP",
 			"fps": 24,
-			"name": "singUP",
-			"indices": []
+			"anim": "singUP",
+			"indices": {},
+			"name": "singUP"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				42,
 				187
 			],
-			"indices": [],
 			"fps": 12,
 			"anim": "idle",
-			"loop": false,
-			"name": "idle"
+			"name": "idle",
+			"indices": {}
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/Tankman",
-	"position": [
-		20,
-		250
-	],
-	"healthicon": "ron",
-	"flip_x": false,
-	"healthbar_colors": [
-		255,
-		235,
-		0
-	],
-	"camera_position": [
-		-100,
-		-180
-	],
-	"sing_duration": 4,
-	"scale": 1.3,
-	"_editor_isPlayer": false
+	]
 }

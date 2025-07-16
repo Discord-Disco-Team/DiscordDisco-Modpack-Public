@@ -1,0 +1,179 @@
+{
+	"healthbar_colors": [
+		213,
+		126,
+		0
+	],
+	"position": [
+		0,
+		200
+	],
+	"no_antialiasing": false,
+	"scale": 1,
+	"noteColors": [
+		[
+			[
+				255,
+				0,
+				221
+			],
+			[
+				255,
+				136,
+				221
+			],
+			[
+				136,
+				0,
+				68
+			]
+		],
+		[
+			[
+				221,
+				221,
+				221
+			],
+			[
+				255,
+				255,
+				255
+			],
+			[
+				68,
+				68,
+				68
+			]
+		],
+		[
+			[
+				255,
+				0,
+				221
+			],
+			[
+				255,
+				136,
+				221
+			],
+			[
+				136,
+				0,
+				68
+			]
+		],
+		[
+			[
+				221,
+				221,
+				221
+			],
+			[
+				255,
+				255,
+				255
+			],
+			[
+				68,
+				68,
+				68
+			]
+		]
+	],
+	"image": "characters/spooky_kids_assets",
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"healthicon": "spooky",
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				59,
+				-20
+			],
+			"fps": 24,
+			"anim": "hey",
+			"indices": {},
+			"name": "spooky kids YEAH!!"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				130,
+				-10
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": {},
+			"name": "note sing left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-130,
+				-14
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": {},
+			"name": "spooky sing right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-50,
+				-130
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": {},
+			"name": "spooky DOWN note"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 12,
+			"anim": "danceLeft",
+			"name": "spooky dance idle",
+			"indices": [
+				0,
+				2,
+				6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 12,
+			"anim": "danceRight",
+			"name": "spooky dance idle",
+			"indices": [
+				8,
+				10,
+				12,
+				14
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				26
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"name": "spooky UP NOTE",
+			"indices": {}
+		}
+	]
+}

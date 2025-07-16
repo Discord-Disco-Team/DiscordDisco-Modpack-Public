@@ -1,63 +1,154 @@
 {
+	"healthbar_colors": [
+		91,
+		35,
+		237
+	],
+	"position": [
+		150,
+		-120
+	],
+	"no_antialiasing": true,
+	"scale": 1.2,
+	"noteColors": [
+		[
+			[
+				80,
+				33,
+				84
+			],
+			[
+				255,
+				0,
+				251
+			],
+			[
+				186,
+				0,
+				186
+			]
+		],
+		[
+			[
+				65,
+				67,
+				10
+			],
+			[
+				240,
+				255,
+				37
+			],
+			[
+				100,
+				103,
+				15
+			]
+		],
+		[
+			[
+				80,
+				33,
+				84
+			],
+			[
+				255,
+				0,
+				251
+			],
+			[
+				186,
+				0,
+				186
+			]
+		],
+		[
+			[
+				65,
+				67,
+				10
+			],
+			[
+				240,
+				255,
+				37
+			],
+			[
+				100,
+				103,
+				15
+			]
+		]
+	],
+	"image": "characters/SENetherite",
+	"camera_position": [
+		-300,
+		60
+	],
+	"sing_duration": 4,
+	"healthicon": "netherite",
+	"vocals_file": "Iron",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				197,
 				11
 			],
-			"loop": false,
 			"fps": 12,
 			"anim": "Hey",
-			"indices": [],
-			"name": "Hey"
+			"name": "Hey",
+			"indices": {}
 		},
 		{
+			"loop": false,
 			"offsets": [
 				170,
 				0
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singRIGHT",
+			"name": "singRIGHT",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			],
-			"name": "singRIGHT"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				200,
 				10
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singDOWN",
+			"name": "singDOWN",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			],
-			"name": "singDOWN"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				194,
 				21
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singUP",
+			"name": "singUP",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			],
-			"name": "singUP"
+			]
 		},
 		{
 			"loop": false,
@@ -65,10 +156,10 @@
 				181,
 				10
 			],
-			"anim": "idle",
 			"fps": 12,
-			"name": "Idle",
-			"indices": []
+			"anim": "idle",
+			"indices": {},
+			"name": "Idle"
 		},
 		{
 			"loop": false,
@@ -76,10 +167,10 @@
 				200,
 				10
 			],
-			"anim": "singDOWN-alt",
 			"fps": 24,
-			"name": "singDOWNalt",
-			"indices": []
+			"anim": "singDOWN-alt",
+			"indices": {},
+			"name": "singDOWNalt"
 		},
 		{
 			"loop": false,
@@ -87,10 +178,10 @@
 				190,
 				17
 			],
-			"anim": "singLEFT-alt",
 			"fps": 24,
-			"name": "singLEFTalt",
-			"indices": []
+			"anim": "singLEFT-alt",
+			"indices": {},
+			"name": "singLEFTalt"
 		},
 		{
 			"loop": false,
@@ -98,10 +189,10 @@
 				169,
 				0
 			],
-			"anim": "singRIGHT-alt",
 			"fps": 24,
-			"name": "singRIGHTalt",
-			"indices": []
+			"anim": "singRIGHT-alt",
+			"indices": {},
+			"name": "singRIGHTalt"
 		},
 		{
 			"loop": false,
@@ -109,10 +200,10 @@
 				194,
 				21
 			],
-			"anim": "singUP-alt",
 			"fps": 24,
-			"name": "singUPalt",
-			"indices": []
+			"anim": "singUP-alt",
+			"indices": {},
+			"name": "singUPalt"
 		},
 		{
 			"loop": false,
@@ -120,9 +211,8 @@
 				197,
 				11
 			],
-			"anim": "hey",
 			"fps": 12,
-			"name": "Hey",
+			"anim": "hey",
 			"indices": [
 				0,
 				1,
@@ -136,7 +226,8 @@
 				5,
 				5,
 				5
-			]
+			],
+			"name": "Hey"
 		},
 		{
 			"loop": false,
@@ -144,36 +235,15 @@
 				190,
 				17
 			],
-			"anim": "singLEFT",
 			"fps": 16,
-			"name": "singLEFT",
+			"anim": "singLEFT",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			]
+			],
+			"name": "singLEFT"
 		}
-	],
-	"vocals_file": "Iron",
-	"no_antialiasing": true,
-	"image": "characters/SENetherite",
-	"position": [
-		150,
-		-120
-	],
-	"healthicon": "netherite",
-	"flip_x": false,
-	"healthbar_colors": [
-		91,
-		35,
-		237
-	],
-	"camera_position": [
-		-300,
-		60
-	],
-	"sing_duration": 4,
-	"scale": 1.2,
-	"_editor_isPlayer": false
+	]
 }

@@ -90,7 +90,7 @@ local charColors = {
     ['parents-christmas'] = {{'ff88ff', 'ffddff', '884488'}, {'ff8888', 'ffdddd', '880000'}},
     ['Facte'] = {{'dd0000', 'ffffff', '000000'}}
 }
-local noteTypeColors = {
+--[[local noteTypeColors = {
     ['Hurt Note'] = {{'ff0000', '440000', '000000'}}
 }
 
@@ -125,38 +125,6 @@ end
 -- setAchievementScore('ultimate', longOugh)
 -- end
 
-function onCreatePost()
-    luaDebugMode = true
-    if charColors[boyfriendName] then
-        for i = 0, 3 do
-            local e = #charColors[boyfriendName]
-            local a = (i % e) + 1
-            local colors = {}
-            colors[1] = getColorFromHex(charColors[boyfriendName][a][1])
-            colors[2] = getColorFromHex(charColors[boyfriendName][a][2])
-            colors[3] = getColorFromHex(charColors[boyfriendName][a][3])
-            setColors(i + 4, colors)
-        end
-    end
-    if charColors[dadName] then
-        for i = 0, 3 do
-            local e = #charColors[dadName]
-            local a = (i % e) + 1
-            local colors = {}
-            colors[1] = getColorFromHex(charColors[dadName][a][1])
-            colors[2] = getColorFromHex(charColors[dadName][a][2])
-            colors[3] = getColorFromHex(charColors[dadName][a][3])
-            setColors(i, colors)
-        end
-    end
-    runHaxeCode([[
-    for (strum in game.strumLineNotes){
-      strum.playAnim('pressed', true);
-      strum.resetAnim = 0.15;
-    }
-  ]])
-    runHaxeCode([[game.callOnLuas('addCharColors', ['Blenis',[['fffffff','000000','000000'] ] ])]])
-end
 function onSpawnNote(i, d, nt, s)
     if noteTypeColors[nt] then
         local e = #noteTypeColors[nt]
@@ -264,11 +232,63 @@ function addCharColors(char, colors)
 end
 function addNoteColors(t, colors)
     noteTypeColors[t] = colors
-end
-
+end]]
 function onCreatePost()
     setTextColor('scoreTxt', getHealthColor('dad'));
     setTextColor('botplayTxt', getHealthColor('dad'));
+
+    -- moveColorsToCharFile();
+end
+
+function moveColorsToCharFile()
+    luaDebugMode = true;
+
+    runHaxeCode([[
+        function convertToRed(color:Int):Int
+        {
+            return (color >> 16) & 0xff;
+        }
+
+        function convertToGreen(color:Int):Int
+        {
+            return (color >> 8) & 0xff;
+        }
+
+        function convertToBlue(color:Int):Int
+        {
+            return color & 0xff;
+        }
+    ]]);
+
+    callMethodFromClass('sys.FileSystem', 'createDirectory', {'./convert_characters/'});
+
+    for char, value in pairs(charColors) do
+        local jsonContent = getTextFromFile('characters/' .. char .. '.json');
+        if jsonContent ~= nil then
+            local json = callMethodFromClass('tjson.TJSON', 'parse', {jsonContent});
+
+            local colorArrayButChar = {};
+            for i = 0, 4 do
+                colorArrayButChar[i] = {};
+
+                local rgbColors = value[(i % #value) + 1];
+                for j, color in pairs(rgbColors) do
+                    colorArrayButChar[i][j] = {};
+
+                    local hexColor = getColorFromHex(color);
+                    local red = runHaxeFunction('convertToRed', {hexColor});
+                    local blue = runHaxeFunction('convertToBlue', {hexColor});
+                    local green = runHaxeFunction('convertToGreen', {hexColor});
+                    colorArrayButChar[i][j] = {red, blue, green};
+                end
+            end
+
+            json.noteColors = colorArrayButChar;
+
+            local stringifyFile = callMethodFromClass('haxe.format.JsonPrinter', 'print', {json, nil, '\t'});
+            saveFile('./convert_characters/' .. char .. '.json', stringifyFile, true);
+        end
+    end
 end
 function onUpdatePost(e)
     setProperty('iconP1.origin.x', 20);

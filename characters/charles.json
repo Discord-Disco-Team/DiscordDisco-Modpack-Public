@@ -1,80 +1,150 @@
 {
-	"animations": [
-		{
-			"offsets": [
-				641,
-				534
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "singLEFT",
-			"indices": [],
-			"name": "charles left"
-		},
-		{
-			"offsets": [
-				641,
-				534
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singRIGHT",
-			"indices": [],
-			"name": "charles right"
-		},
-		{
-			"offsets": [
-				641,
-				534
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singUP",
-			"indices": [],
-			"name": "charles up"
-		},
-		{
-			"offsets": [
-				641,
-				534
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singDOWN",
-			"indices": [],
-			"name": "charles down"
-		},
-		{
-			"offsets": [
-				641,
-				534
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "idle",
-			"indices": [],
-			"name": "charles idle"
-		}
-	],
-	"vocals_file": "charles",
-	"no_antialiasing": false,
-	"image": "characters/Charles",
-	"position": [
-		50,
-		0
-	],
-	"healthicon": "charles",
-	"flip_x": false,
 	"healthbar_colors": [
 		5,
 		109,
 		67
 	],
+	"position": [
+		50,
+		0
+	],
+	"no_antialiasing": false,
+	"scale": 0.4,
+	"noteColors": [
+		[
+			[
+				16,
+				16,
+				16
+			],
+			[
+				86,
+				86,
+				86
+			],
+			[
+				48,
+				48,
+				48
+			]
+		],
+		[
+			[
+				16,
+				16,
+				16
+			],
+			[
+				86,
+				86,
+				86
+			],
+			[
+				48,
+				48,
+				48
+			]
+		],
+		[
+			[
+				3,
+				48,
+				59
+			],
+			[
+				48,
+				177,
+				208
+			],
+			[
+				30,
+				90,
+				143
+			]
+		],
+		[
+			[
+				3,
+				48,
+				59
+			],
+			[
+				48,
+				177,
+				208
+			],
+			[
+				30,
+				90,
+				143
+			]
+		]
+	],
+	"image": "characters/Charles",
 	"camera_position": [
 		-110,
 		-30
 	],
 	"sing_duration": 6.1,
-	"scale": 0.4,
-	"_editor_isPlayer": false
+	"healthicon": "charles",
+	"vocals_file": "charles",
+	"_editor_isPlayer": false,
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				641,
+				534
+			],
+			"fps": 12,
+			"anim": "singLEFT",
+			"name": "charles left",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				641,
+				534
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"name": "charles right",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				641,
+				534
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"name": "charles up",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				641,
+				534
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"name": "charles down",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				641,
+				534
+			],
+			"fps": 12,
+			"anim": "idle",
+			"name": "charles idle",
+			"indices": {}
+		}
+	]
 }

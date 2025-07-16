@@ -1,80 +1,150 @@
 {
-	"animations": [
-		{
-			"offsets": [
-				0,
-				0
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "idle",
-			"indices": [],
-			"name": "idle"
-		},
-		{
-			"offsets": [
-				-18,
-				-17
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
-		},
-		{
-			"offsets": [
-				20,
-				-114
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
-		},
-		{
-			"offsets": [
-				-16,
-				136
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singUP",
-			"indices": [],
-			"name": "up"
-		},
-		{
-			"offsets": [
-				-72,
-				7
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
-		}
-	],
-	"vocals_file": "Luigifan",
-	"no_antialiasing": false,
-	"image": "characters/luigifan",
-	"position": [
-		-100,
-		120
-	],
-	"healthicon": "luigifan",
-	"flip_x": false,
 	"healthbar_colors": [
 		19,
 		147,
 		130
 	],
+	"position": [
+		-100,
+		120
+	],
+	"no_antialiasing": false,
+	"scale": 0.9,
+	"noteColors": [
+		[
+			[
+				51,
+				84,
+				35
+			],
+			[
+				213,
+				255,
+				190
+			],
+			[
+				152,
+				248,
+				104
+			]
+		],
+		[
+			[
+				51,
+				84,
+				35
+			],
+			[
+				213,
+				255,
+				190
+			],
+			[
+				152,
+				248,
+				104
+			]
+		],
+		[
+			[
+				0,
+				34,
+				71
+			],
+			[
+				210,
+				213,
+				255
+			],
+			[
+				0,
+				120,
+				248
+			]
+		],
+		[
+			[
+				0,
+				34,
+				71
+			],
+			[
+				210,
+				213,
+				255
+			],
+			[
+				0,
+				120,
+				248
+			]
+		]
+	],
+	"image": "characters/luigifan",
 	"camera_position": [
 		50,
 		10
 	],
 	"sing_duration": 4,
-	"scale": 0.9,
-	"_editor_isPlayer": false
+	"healthicon": "luigifan",
+	"vocals_file": "Luigifan",
+	"_editor_isPlayer": false,
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"name": "idle",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-18,
+				-17
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"name": "left",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-114
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"name": "down",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-16,
+				136
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"name": "up",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-72,
+				7
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"name": "right",
+			"indices": {}
+		}
+	]
 }

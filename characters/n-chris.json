@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		175,
+		235,
+		151
+	],
+	"position": [
+		130,
+		-30
+	],
+	"no_antialiasing": false,
+	"scale": 1,
+	"noteColors": [
+		[
+			[
+				100,
+				24,
+				83
+			],
+			[
+				255,
+				27,
+				244
+			],
+			[
+				227,
+				0,
+				200
+			]
+		],
+		[
+			[
+				85,
+				103,
+				49
+			],
+			[
+				212,
+				255,
+				18
+			],
+			[
+				170,
+				221,
+				0
+			]
+		],
+		[
+			[
+				44,
+				102,
+				52
+			],
+			[
+				103,
+				255,
+				9
+			],
+			[
+				44,
+				202,
+				0
+			]
+		],
+		[
+			[
+				102,
+				13,
+				14
+			],
+			[
+				255,
+				0,
+				0
+			],
+			[
+				220,
+				0,
+				0
+			]
+		]
+	],
+	"image": "characters/n-chris",
+	"camera_position": [
+		-70,
+		170
+	],
+	"sing_duration": 4,
+	"healthicon": "nitrocorn",
+	"vocals_file": "Chris",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,10 +97,10 @@
 				172,
 				-126
 			],
-			"anim": "singLEFT",
 			"fps": 24,
-			"name": "left",
-			"indices": []
+			"anim": "singLEFT",
+			"indices": {},
+			"name": "left"
 		},
 		{
 			"loop": false,
@@ -17,10 +108,10 @@
 				90,
 				-103
 			],
-			"anim": "singRIGHT",
 			"fps": 24,
-			"name": "right",
-			"indices": []
+			"anim": "singRIGHT",
+			"indices": {},
+			"name": "right"
 		},
 		{
 			"loop": false,
@@ -28,10 +119,10 @@
 				112,
 				-138
 			],
-			"anim": "singDOWN",
 			"fps": 24,
-			"name": "down",
-			"indices": []
+			"anim": "singDOWN",
+			"indices": {},
+			"name": "down"
 		},
 		{
 			"loop": false,
@@ -39,10 +130,10 @@
 				109,
 				-73
 			],
-			"anim": "singUP",
 			"fps": 24,
-			"name": "up",
-			"indices": []
+			"anim": "singUP",
+			"indices": {},
+			"name": "up"
 		},
 		{
 			"loop": true,
@@ -50,31 +141,10 @@
 				180,
 				-70
 			],
-			"anim": "idle",
 			"fps": 24,
-			"name": "idle",
-			"indices": []
+			"anim": "idle",
+			"indices": {},
+			"name": "idle"
 		}
-	],
-	"vocals_file": "Chris",
-	"no_antialiasing": false,
-	"image": "characters/n-chris",
-	"position": [
-		130,
-		-30
-	],
-	"healthicon": "nitrocorn",
-	"flip_x": false,
-	"healthbar_colors": [
-		175,
-		235,
-		151
-	],
-	"camera_position": [
-		-70,
-		170
-	],
-	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": false
+	]
 }
