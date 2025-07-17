@@ -8,14 +8,12 @@
 		-650,
 		200
 	],
-	"no_antialiasing": true,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
 				64,
-				83,
-				71
+				71,
+				83
 			],
 			[
 				255,
@@ -31,8 +29,8 @@
 		[
 			[
 				64,
-				83,
-				71
+				71,
+				83
 			],
 			[
 				255,
@@ -48,46 +46,48 @@
 		[
 			[
 				45,
-				86,
-				71
+				71,
+				86
 			],
 			[
 				176,
-				234,
-				216
+				216,
+				234
 			],
 			[
 				121,
-				161,
-				148
+				148,
+				161
 			]
 		],
 		[
 			[
 				45,
-				86,
-				71
+				71,
+				86
 			],
 			[
 				176,
-				234,
-				216
+				216,
+				234
 			],
 			[
 				121,
-				161,
-				148
+				148,
+				161
 			]
 		]
 	],
-	"image": "characters/iron-vc",
+	"no_antialiasing": true,
+	"scale": 1,
 	"camera_position": [
 		-380,
 		-40
 	],
+	"image": "characters/iron-vc",
 	"sing_duration": 4,
-	"healthicon": "ironed",
 	"vocals_file": "",
+	"healthicon": "ironed",
 	"_editor_isPlayer": false,
 	"flip_x": true,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": {},
-			"name": "idle"
+			"name": "idle",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "down"
+			"name": "down",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "up"
+			"name": "up",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		}
 	]
 }

@@ -8,86 +8,86 @@
 		120,
 		-50
 	],
-	"no_antialiasing": true,
-	"scale": 0.8,
 	"noteColors": [
 		[
 			[
 				157,
-				0,
-				3
+				3,
+				0
 			],
 			[
 				255,
-				0,
-				4
+				4,
+				0
 			],
 			[
 				221,
-				0,
-				4
+				4,
+				0
 			]
 		],
 		[
 			[
 				65,
-				149,
-				64
+				64,
+				149
 			],
 			[
 				150,
-				255,
-				167
+				167,
+				255
 			],
 			[
 				81,
-				194,
-				96
+				96,
+				194
 			]
 		],
 		[
 			[
 				157,
-				0,
-				3
+				3,
+				0
 			],
 			[
 				255,
-				0,
-				4
+				4,
+				0
 			],
 			[
 				221,
-				0,
-				4
+				4,
+				0
 			]
 		],
 		[
 			[
 				65,
-				149,
-				64
+				64,
+				149
 			],
 			[
 				150,
-				255,
-				167
+				167,
+				255
 			],
 			[
 				81,
-				194,
-				96
+				96,
+				194
 			]
 		]
 	],
-	"image": "characters/artemis",
+	"no_antialiasing": true,
+	"scale": 0.8,
 	"camera_position": [
 		-380,
 		-200
 	],
+	"image": "characters/artemis",
 	"sing_duration": 4,
-	"healthicon": "iron",
 	"vocals_file": "",
+	"healthicon": "iron",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 12,
 			"anim": "singLEFT",
-			"name": "singLEFT",
-			"indices": {}
+			"indices": {},
+			"name": "singLEFT"
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 12,
 			"anim": "singRIGHT",
-			"name": "singRIGHT",
-			"indices": {}
+			"indices": {},
+			"name": "singRIGHT"
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 12,
 			"anim": "singDOWN",
-			"name": "singDOWN",
-			"indices": {}
+			"indices": {},
+			"name": "singDOWN"
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 12,
 			"anim": "singUP",
-			"name": "singUP",
-			"indices": {}
+			"indices": {},
+			"name": "singUP"
 		},
 		{
 			"loop": false,
@@ -143,12 +143,12 @@
 			],
 			"fps": 12,
 			"anim": "idle",
-			"name": "idle",
 			"indices": [
 				2,
 				1,
 				0
-			]
+			],
+			"name": "idle"
 		}
 	]
 }

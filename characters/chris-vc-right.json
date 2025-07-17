@@ -8,8 +8,6 @@
 		580,
 		200
 	],
-	"no_antialiasing": true,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
@@ -48,46 +46,48 @@
 		[
 			[
 				30,
-				64,
-				38
+				38,
+				64
 			],
 			[
 				91,
-				193,
-				117
+				117,
+				193
 			],
 			[
 				56,
-				118,
-				70
+				70,
+				118
 			]
 		],
 		[
 			[
 				220,
-				28,
-				109
+				109,
+				28
 			],
 			[
 				255,
-				159,
-				240
+				240,
+				159
 			],
 			[
 				229,
-				45,
-				200
+				200,
+				45
 			]
 		]
 	],
-	"image": "characters/chris-vc",
+	"no_antialiasing": true,
+	"scale": 1,
 	"camera_position": [
 		-440,
 		-40
 	],
+	"image": "characters/chris-vc",
 	"sing_duration": 4,
-	"healthicon": "cornnormal",
 	"vocals_file": "",
+	"healthicon": "cornnormal",
 	"_editor_isPlayer": false,
 	"flip_x": true,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": {},
-			"name": "idle"
+			"name": "idle",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "down"
+			"name": "down",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "up"
+			"name": "up",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		}
 	]
 }

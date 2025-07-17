@@ -8,8 +8,6 @@
 		0,
 		0
 	],
-	"no_antialiasing": false,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
@@ -80,11 +78,13 @@
 			]
 		]
 	],
-	"image": "characters/Mom_Assets",
+	"scale": 1,
+	"no_antialiasing": false,
 	"camera_position": [
 		0,
 		0
 	],
+	"image": "characters/Mom_Assets",
 	"sing_duration": 4,
 	"healthicon": "mom",
 	"flip_x": false,
@@ -97,8 +97,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": {},
-			"name": "Mom Idle"
+			"name": "Mom Idle",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -108,8 +108,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "Mom Left Pose"
+			"name": "Mom Left Pose",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -119,8 +119,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "Mom Pose Left"
+			"name": "Mom Pose Left",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -130,8 +130,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "MOM DOWN POSE"
+			"name": "MOM DOWN POSE",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -141,8 +141,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "Mom Up Pose"
+			"name": "Mom Up Pose",
+			"indices": {}
 		}
 	]
 }

@@ -8,19 +8,17 @@
 		0,
 		0
 	],
-	"no_antialiasing": false,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
 				255,
-				221,
-				136
+				136,
+				221
 			],
 			[
 				255,
-				255,
-				221
+				221,
+				255
 			],
 			[
 				136,
@@ -31,13 +29,13 @@
 		[
 			[
 				255,
-				221,
-				136
+				136,
+				221
 			],
 			[
 				255,
-				255,
-				221
+				221,
+				255
 			],
 			[
 				136,
@@ -48,13 +46,13 @@
 		[
 			[
 				255,
-				221,
-				136
+				136,
+				221
 			],
 			[
 				255,
-				255,
-				221
+				221,
+				255
 			],
 			[
 				136,
@@ -65,13 +63,13 @@
 		[
 			[
 				255,
-				221,
-				136
+				136,
+				221
 			],
 			[
 				255,
-				255,
-				221
+				221,
+				255
 			],
 			[
 				136,
@@ -80,11 +78,13 @@
 			]
 		]
 	],
-	"image": "characters/GF_assets",
+	"scale": 1,
+	"no_antialiasing": false,
 	"camera_position": [
 		0,
 		0
 	],
+	"image": "characters/GF_assets",
 	"sing_duration": 4,
 	"healthicon": "gf",
 	"flip_x": false,
@@ -97,8 +97,8 @@
 			],
 			"fps": 24,
 			"anim": "cheer",
-			"name": "GF Cheer",
-			"indices": {}
+			"indices": {},
+			"name": "GF Cheer"
 		},
 		{
 			"loop": false,
@@ -108,8 +108,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"name": "GF left note",
-			"indices": {}
+			"indices": {},
+			"name": "GF left note"
 		},
 		{
 			"loop": false,
@@ -119,8 +119,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"name": "GF Down Note",
-			"indices": {}
+			"indices": {},
+			"name": "GF Down Note"
 		},
 		{
 			"loop": false,
@@ -130,8 +130,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"name": "GF Up Note",
-			"indices": {}
+			"indices": {},
+			"name": "GF Up Note"
 		},
 		{
 			"loop": false,
@@ -141,8 +141,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"name": "GF Right Note",
-			"indices": {}
+			"indices": {},
+			"name": "GF Right Note"
 		},
 		{
 			"loop": false,
@@ -152,7 +152,6 @@
 			],
 			"fps": 24,
 			"anim": "sad",
-			"name": "gf sad",
 			"indices": [
 				0,
 				1,
@@ -167,7 +166,8 @@
 				10,
 				11,
 				12
-			]
+			],
+			"name": "gf sad"
 		},
 		{
 			"loop": false,
@@ -177,7 +177,6 @@
 			],
 			"fps": 24,
 			"anim": "danceLeft",
-			"name": "GF Dancing Beat",
 			"indices": [
 				30,
 				0,
@@ -195,7 +194,8 @@
 				12,
 				13,
 				14
-			]
+			],
+			"name": "GF Dancing Beat"
 		},
 		{
 			"loop": false,
@@ -205,7 +205,6 @@
 			],
 			"fps": 24,
 			"anim": "danceRight",
-			"name": "GF Dancing Beat",
 			"indices": [
 				15,
 				16,
@@ -222,7 +221,8 @@
 				27,
 				28,
 				29
-			]
+			],
+			"name": "GF Dancing Beat"
 		},
 		{
 			"loop": true,
@@ -232,13 +232,13 @@
 			],
 			"fps": 24,
 			"anim": "hairBlow",
-			"name": "GF Dancing Beat Hair blowing",
 			"indices": [
 				0,
 				1,
 				2,
 				3
-			]
+			],
+			"name": "GF Dancing Beat Hair blowing"
 		},
 		{
 			"loop": false,
@@ -248,7 +248,6 @@
 			],
 			"fps": 24,
 			"anim": "hairFall",
-			"name": "GF Dancing Beat Hair Landing",
 			"indices": [
 				0,
 				1,
@@ -262,7 +261,8 @@
 				9,
 				10,
 				11
-			]
+			],
+			"name": "GF Dancing Beat Hair Landing"
 		},
 		{
 			"loop": true,
@@ -272,8 +272,8 @@
 			],
 			"fps": 24,
 			"anim": "scared",
-			"name": "GF FEAR",
-			"indices": {}
+			"indices": {},
+			"name": "GF FEAR"
 		}
 	]
 }

@@ -8,8 +8,6 @@
 		-470,
 		-490
 	],
-	"no_antialiasing": false,
-	"scale": 2,
 	"noteColors": [
 		[
 			[
@@ -80,14 +78,16 @@
 			]
 		]
 	],
-	"image": "characters/tt",
+	"no_antialiasing": false,
+	"scale": 2,
 	"camera_position": [
 		-80,
 		-110
 	],
+	"image": "characters/tt",
 	"sing_duration": 6.1,
-	"healthicon": "tt",
 	"vocals_file": "",
+	"healthicon": "tt",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"name": "left",
-			"indices": {}
+			"indices": {},
+			"name": "left"
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"name": "down",
-			"indices": {}
+			"indices": {},
+			"name": "down"
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"name": "up",
-			"indices": {}
+			"indices": {},
+			"name": "up"
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"name": "right",
-			"indices": {}
+			"indices": {},
+			"name": "right"
 		},
 		{
 			"loop": false,
@@ -143,7 +143,6 @@
 			],
 			"fps": 24,
 			"anim": "danceRight",
-			"name": "idle",
 			"indices": [
 				1,
 				2,
@@ -163,7 +162,8 @@
 				16,
 				17,
 				18
-			]
+			],
+			"name": "idle"
 		},
 		{
 			"loop": false,
@@ -173,7 +173,6 @@
 			],
 			"fps": 24,
 			"anim": "danceLeft",
-			"name": "idle",
 			"indices": [
 				19,
 				20,
@@ -196,7 +195,8 @@
 				37,
 				38,
 				39
-			]
+			],
+			"name": "idle"
 		},
 		{
 			"loop": false,
@@ -206,8 +206,8 @@
 			],
 			"fps": 24,
 			"anim": "scream",
-			"indices": {},
-			"name": "scream"
+			"name": "scream",
+			"indices": {}
 		}
 	]
 }

@@ -8,8 +8,6 @@
 		730,
 		50
 	],
-	"no_antialiasing": false,
-	"scale": 0.8,
 	"noteColors": [
 		[
 			[
@@ -80,14 +78,16 @@
 			]
 		]
 	],
-	"image": "characters/scrimgoober",
+	"no_antialiasing": false,
+	"scale": 0.8,
 	"camera_position": [
 		830,
 		390
 	],
+	"image": "characters/scrimgoober",
 	"sing_duration": 4,
-	"healthicon": "gooblo",
 	"vocals_file": "",
+	"healthicon": "gooblo",
 	"_editor_isPlayer": true,
 	"flip_x": true,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": {},
-			"name": "idle"
+			"name": "idle",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "up"
+			"name": "up",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "down"
+			"name": "down",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"name": "left",
-			"indices": {}
+			"indices": {},
+			"name": "left"
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"name": "right",
-			"indices": {}
+			"indices": {},
+			"name": "right"
 		}
 	]
 }

@@ -8,8 +8,6 @@
 		200,
 		420
 	],
-	"no_antialiasing": true,
-	"scale": 1.3,
 	"noteColors": [
 		[
 			[
@@ -80,14 +78,16 @@
 			]
 		]
 	],
-	"image": "characters/furret",
+	"no_antialiasing": true,
+	"scale": 1.3,
 	"camera_position": [
 		-260,
 		-20
 	],
+	"image": "characters/furret",
 	"sing_duration": 6.1,
-	"healthicon": "paintret",
 	"vocals_file": "",
+	"healthicon": "paintret",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,6 +99,20 @@
 			],
 			"fps": 12,
 			"anim": "idle",
+			"indices": [
+				0,
+				1
+			],
+			"name": "idle"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				258,
+				-19
+			],
+			"fps": 12,
+			"anim": "singLEFT",
 			"name": "idle",
 			"indices": [
 				0,
@@ -112,26 +126,12 @@
 				-19
 			],
 			"fps": 12,
-			"anim": "singLEFT",
-			"indices": [
-				0,
-				1
-			],
-			"name": "idle"
-		},
-		{
-			"loop": true,
-			"offsets": [
-				258,
-				-19
-			],
-			"fps": 12,
 			"anim": "singRIGHT",
+			"name": "idle",
 			"indices": [
 				0,
 				1
-			],
-			"name": "idle"
+			]
 		},
 		{
 			"loop": true,
@@ -141,11 +141,11 @@
 			],
 			"fps": 12,
 			"anim": "singDOWN",
+			"name": "idle",
 			"indices": [
 				0,
 				1
-			],
-			"name": "idle"
+			]
 		},
 		{
 			"loop": true,
@@ -155,11 +155,11 @@
 			],
 			"fps": 12,
 			"anim": "singUP",
+			"name": "idle",
 			"indices": [
 				0,
 				1
-			],
-			"name": "idle"
+			]
 		}
 	]
 }

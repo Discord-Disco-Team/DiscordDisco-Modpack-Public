@@ -8,14 +8,12 @@
 		150,
 		-120
 	],
-	"no_antialiasing": true,
-	"scale": 1.2,
 	"noteColors": [
 		[
 			[
 				64,
-				83,
-				71
+				71,
+				83
 			],
 			[
 				255,
@@ -31,8 +29,8 @@
 		[
 			[
 				64,
-				83,
-				71
+				71,
+				83
 			],
 			[
 				255,
@@ -48,46 +46,48 @@
 		[
 			[
 				45,
-				86,
-				71
+				71,
+				86
 			],
 			[
 				176,
-				234,
-				216
+				216,
+				234
 			],
 			[
 				121,
-				161,
-				148
+				148,
+				161
 			]
 		],
 		[
 			[
 				45,
-				86,
-				71
+				71,
+				86
 			],
 			[
 				176,
-				234,
-				216
+				216,
+				234
 			],
 			[
 				121,
-				161,
-				148
+				148,
+				161
 			]
 		]
 	],
-	"image": "characters/ironed",
+	"no_antialiasing": true,
+	"scale": 1.2,
 	"camera_position": [
 		-300,
 		60
 	],
+	"image": "characters/ironed",
 	"sing_duration": 4,
-	"healthicon": "ironed",
 	"vocals_file": "Iron",
+	"healthicon": "ironed",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFTmiss",
-			"name": "singLEFTmiss",
-			"indices": {}
+			"indices": {},
+			"name": "singLEFTmiss"
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWNmiss",
-			"name": "singDOWNmiss",
-			"indices": {}
+			"indices": {},
+			"name": "singDOWNmiss"
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHTmiss",
-			"name": "singRIGHTmiss",
-			"indices": {}
+			"indices": {},
+			"name": "singRIGHTmiss"
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singUPmiss",
-			"name": "singUPmiss",
-			"indices": {}
+			"indices": {},
+			"name": "singUPmiss"
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 12,
 			"anim": "Hey",
-			"name": "Hey",
-			"indices": {}
+			"indices": {},
+			"name": "Hey"
 		},
 		{
 			"loop": false,
@@ -154,7 +154,6 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"name": "Idle",
 			"indices": [
 				0,
 				0,
@@ -163,7 +162,8 @@
 				2,
 				3,
 				4
-			]
+			],
+			"name": "Idle"
 		},
 		{
 			"loop": false,
@@ -173,13 +173,13 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"name": "singLEFT",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			]
+			],
+			"name": "singLEFT"
 		},
 		{
 			"loop": false,
@@ -189,13 +189,13 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"name": "singRIGHT",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			]
+			],
+			"name": "singRIGHT"
 		},
 		{
 			"loop": false,
@@ -205,13 +205,13 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"name": "singDOWN",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			]
+			],
+			"name": "singDOWN"
 		},
 		{
 			"loop": false,
@@ -221,13 +221,13 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"name": "singUP",
 			"indices": [
 				0,
 				0,
 				1,
 				1
-			]
+			],
+			"name": "singUP"
 		},
 		{
 			"loop": false,
@@ -237,8 +237,8 @@
 			],
 			"fps": 12,
 			"anim": "hey",
-			"indices": {},
-			"name": "Hey"
+			"name": "Hey",
+			"indices": {}
 		}
 	]
 }

@@ -8,86 +8,86 @@
 		0,
 		200
 	],
-	"no_antialiasing": false,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
 				51,
-				84,
-				35
+				35,
+				84
 			],
 			[
 				213,
-				255,
-				190
+				190,
+				255
 			],
 			[
 				152,
-				248,
-				104
+				104,
+				248
 			]
 		],
 		[
 			[
 				51,
-				84,
-				35
+				35,
+				84
 			],
 			[
 				213,
-				255,
-				190
+				190,
+				255
 			],
 			[
 				152,
+				104,
+				248
+			]
+		],
+		[
+			[
+				0,
+				71,
+				34
+			],
+			[
+				210,
+				255,
+				213
+			],
+			[
+				0,
 				248,
-				104
+				120
 			]
 		],
 		[
 			[
 				0,
-				34,
-				71
+				71,
+				34
 			],
 			[
 				210,
-				213,
-				255
+				255,
+				213
 			],
 			[
 				0,
-				120,
-				248
-			]
-		],
-		[
-			[
-				0,
-				34,
-				71
-			],
-			[
-				210,
-				213,
-				255
-			],
-			[
-				0,
-				120,
-				248
+				248,
+				120
 			]
 		]
 	],
-	"image": "characters/luigi-vc",
+	"no_antialiasing": false,
+	"scale": 1,
 	"camera_position": [
 		210,
 		-40
 	],
+	"image": "characters/luigi-vc",
 	"sing_duration": 4,
-	"healthicon": "luigifan",
 	"vocals_file": "",
+	"healthicon": "luigifan",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"name": "idle",
-			"indices": {}
+			"indices": {},
+			"name": "idle"
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"name": "down",
-			"indices": {}
+			"indices": {},
+			"name": "down"
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"name": "up",
-			"indices": {}
+			"indices": {},
+			"name": "up"
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		}
 	]
 }

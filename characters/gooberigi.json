@@ -8,86 +8,86 @@
 		0,
 		290
 	],
-	"no_antialiasing": false,
-	"scale": 0.9,
 	"noteColors": [
 		[
 			[
 				51,
-				84,
-				35
+				35,
+				84
 			],
 			[
 				213,
-				255,
-				190
+				190,
+				255
 			],
 			[
 				152,
-				248,
-				104
+				104,
+				248
 			]
 		],
 		[
 			[
 				51,
-				84,
-				35
+				35,
+				84
 			],
 			[
 				213,
-				255,
-				190
+				190,
+				255
 			],
 			[
 				152,
+				104,
+				248
+			]
+		],
+		[
+			[
+				0,
+				71,
+				34
+			],
+			[
+				210,
+				255,
+				213
+			],
+			[
+				0,
 				248,
-				104
+				120
 			]
 		],
 		[
 			[
 				0,
-				34,
-				71
+				71,
+				34
 			],
 			[
 				210,
-				213,
-				255
+				255,
+				213
 			],
 			[
 				0,
-				120,
-				248
-			]
-		],
-		[
-			[
-				0,
-				34,
-				71
-			],
-			[
-				210,
-				213,
-				255
-			],
-			[
-				0,
-				120,
-				248
+				248,
+				120
 			]
 		]
 	],
-	"image": "characters/gooberigi",
+	"no_antialiasing": false,
+	"scale": 0.9,
 	"camera_position": [
 		50,
 		110
 	],
+	"image": "characters/gooberigi",
 	"sing_duration": 4,
-	"healthicon": "goobigi",
 	"vocals_file": "",
+	"healthicon": "goobigi",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": {},
-			"name": "idle"
+			"name": "idle",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "down"
+			"name": "down",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "up"
+			"name": "up",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		},
 		{
 			"loop": true,
@@ -154,8 +154,8 @@
 			],
 			"fps": 24,
 			"anim": "griddy",
-			"indices": {},
-			"name": "griddy"
+			"name": "griddy",
+			"indices": {}
 		}
 	]
 }

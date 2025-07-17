@@ -8,86 +8,86 @@
 		200,
 		410
 	],
-	"no_antialiasing": false,
-	"scale": 0.6,
 	"noteColors": [
 		[
 			[
 				40,
-				121,
-				45
+				45,
+				121
 			],
 			[
 				125,
-				255,
-				254
+				254,
+				255
 			],
 			[
 				12,
-				226,
-				127
+				127,
+				226
 			]
 		],
 		[
 			[
 				31,
-				118,
-				50
+				50,
+				118
 			],
 			[
 				80,
-				255,
-				83
+				83,
+				255
 			],
 			[
 				131,
-				235,
-				218
+				218,
+				235
 			]
 		],
 		[
 			[
 				40,
-				121,
-				45
+				45,
+				121
 			],
 			[
 				125,
-				255,
-				254
+				254,
+				255
 			],
 			[
 				12,
-				226,
-				127
+				127,
+				226
 			]
 		],
 		[
 			[
 				31,
-				118,
-				50
+				50,
+				118
 			],
 			[
 				80,
-				255,
-				83
+				83,
+				255
 			],
 			[
 				131,
-				235,
-				218
+				218,
+				235
 			]
 		]
 	],
-	"image": "characters/lotus",
+	"no_antialiasing": false,
+	"scale": 0.6,
 	"camera_position": [
 		-100,
 		-230
 	],
+	"image": "characters/lotus",
 	"sing_duration": 6.1,
-	"healthicon": "lotus",
 	"vocals_file": "",
+	"healthicon": "lotus",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"name": "left",
-			"indices": {}
+			"indices": {},
+			"name": "left"
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"name": "down",
-			"indices": {}
+			"indices": {},
+			"name": "down"
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"name": "up",
-			"indices": {}
+			"indices": {},
+			"name": "up"
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"name": "right",
-			"indices": {}
+			"indices": {},
+			"name": "right"
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"name": "idle",
-			"indices": {}
+			"indices": {},
+			"name": "idle"
 		},
 		{
 			"loop": false,
@@ -154,8 +154,8 @@
 			],
 			"fps": 24,
 			"anim": "look",
-			"name": "look",
-			"indices": {}
+			"indices": {},
+			"name": "look"
 		}
 	]
 }

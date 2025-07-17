@@ -8,8 +8,6 @@
 		50,
 		0
 	],
-	"no_antialiasing": false,
-	"scale": 0.4,
 	"noteColors": [
 		[
 			[
@@ -48,46 +46,48 @@
 		[
 			[
 				3,
-				48,
-				59
+				59,
+				48
 			],
 			[
 				48,
-				177,
-				208
+				208,
+				177
 			],
 			[
 				30,
-				90,
-				143
+				143,
+				90
 			]
 		],
 		[
 			[
 				3,
-				48,
-				59
+				59,
+				48
 			],
 			[
 				48,
-				177,
-				208
+				208,
+				177
 			],
 			[
 				30,
-				90,
-				143
+				143,
+				90
 			]
 		]
 	],
-	"image": "characters/Charles",
+	"no_antialiasing": false,
+	"scale": 0.4,
 	"camera_position": [
 		-110,
 		-30
 	],
+	"image": "characters/Charles",
 	"sing_duration": 6.1,
-	"healthicon": "charles",
 	"vocals_file": "charles",
+	"healthicon": "charles",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 12,
 			"anim": "singLEFT",
-			"name": "charles left",
-			"indices": {}
+			"indices": {},
+			"name": "charles left"
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"name": "charles right",
-			"indices": {}
+			"indices": {},
+			"name": "charles right"
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"name": "charles up",
-			"indices": {}
+			"indices": {},
+			"name": "charles up"
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"name": "charles down",
-			"indices": {}
+			"indices": {},
+			"name": "charles down"
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 12,
 			"anim": "idle",
-			"name": "charles idle",
-			"indices": {}
+			"indices": {},
+			"name": "charles idle"
 		}
 	]
 }

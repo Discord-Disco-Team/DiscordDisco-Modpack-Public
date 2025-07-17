@@ -8,86 +8,86 @@
 		200,
 		360
 	],
-	"no_antialiasing": false,
-	"scale": 1.3,
 	"noteColors": [
 		[
 			[
 				132,
-				223,
-				98
+				98,
+				223
 			],
 			[
 				157,
-				255,
-				10
+				10,
+				255
 			],
 			[
 				66,
-				149,
-				53
+				53,
+				149
 			]
 		],
 		[
 			[
 				132,
-				223,
-				98
+				98,
+				223
 			],
 			[
 				157,
-				255,
-				10
+				10,
+				255
 			],
 			[
 				66,
-				149,
-				53
+				53,
+				149
 			]
 		],
 		[
 			[
 				132,
-				223,
-				98
+				98,
+				223
 			],
 			[
 				157,
-				255,
-				10
+				10,
+				255
 			],
 			[
 				66,
-				149,
-				53
+				53,
+				149
 			]
 		],
 		[
 			[
 				132,
-				223,
-				98
+				98,
+				223
 			],
 			[
 				157,
-				255,
-				10
+				10,
+				255
 			],
 			[
 				66,
-				149,
-				53
+				53,
+				149
 			]
 		]
 	],
-	"image": "characters/sam",
+	"no_antialiasing": false,
+	"scale": 1.3,
 	"camera_position": [
 		-250,
 		-260
 	],
+	"image": "characters/sam",
 	"sing_duration": 6.1,
-	"healthicon": "sam",
 	"vocals_file": "",
+	"healthicon": "sam",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "down"
+			"name": "down",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "up"
+			"name": "up",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": {},
-			"name": "idle"
+			"name": "idle",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -154,8 +154,8 @@
 			],
 			"fps": 24,
 			"anim": "co tu sie",
-			"indices": {},
-			"name": "co tu sie"
+			"name": "co tu sie",
+			"indices": {}
 		}
 	]
 }

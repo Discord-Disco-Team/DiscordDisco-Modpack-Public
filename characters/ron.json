@@ -8,86 +8,86 @@
 		20,
 		250
 	],
-	"no_antialiasing": false,
-	"scale": 1.3,
 	"noteColors": [
 		[
 			[
 				220,
-				28,
-				173
+				173,
+				28
 			],
 			[
 				255,
-				159,
-				240
+				240,
+				159
 			],
 			[
 				201,
-				45,
-				229
+				229,
+				45
 			]
 		],
 		[
 			[
 				220,
-				28,
-				173
+				173,
+				28
 			],
 			[
 				255,
-				159,
-				240
+				240,
+				159
 			],
 			[
 				201,
-				45,
-				229
+				229,
+				45
 			]
 		],
 		[
 			[
 				220,
-				28,
-				173
+				173,
+				28
 			],
 			[
 				255,
-				159,
-				240
+				240,
+				159
 			],
 			[
 				201,
-				45,
-				229
+				229,
+				45
 			]
 		],
 		[
 			[
 				220,
-				28,
-				173
+				173,
+				28
 			],
 			[
 				255,
-				159,
-				240
+				240,
+				159
 			],
 			[
 				201,
-				45,
-				229
+				229,
+				45
 			]
 		]
 	],
-	"image": "characters/Tankman",
+	"no_antialiasing": false,
+	"scale": 1.3,
 	"camera_position": [
 		-100,
 		-180
 	],
+	"image": "characters/Tankman",
 	"sing_duration": 4,
-	"healthicon": "ron",
 	"vocals_file": "",
+	"healthicon": "ron",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "singRIGHT"
+			"name": "singRIGHT",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "singDOWN"
+			"name": "singDOWN",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "singLEFT"
+			"name": "singLEFT",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "singUP"
+			"name": "singUP",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -143,8 +143,8 @@
 			],
 			"fps": 12,
 			"anim": "idle",
-			"name": "idle",
-			"indices": {}
+			"indices": {},
+			"name": "idle"
 		}
 	]
 }

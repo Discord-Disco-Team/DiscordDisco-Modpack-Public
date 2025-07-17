@@ -8,86 +8,86 @@
 		750,
 		410
 	],
-	"no_antialiasing": false,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
 				100,
-				110,
-				22
+				22,
+				110
 			],
 			[
 				228,
-				255,
-				51
+				51,
+				255
 			],
 			[
 				147,
-				165,
-				33
+				33,
+				165
 			]
 		],
 		[
 			[
 				103,
-				80,
-				23
+				23,
+				80
 			],
 			[
 				255,
-				222,
-				54
+				54,
+				222
 			],
 			[
 				138,
-				118,
-				29
+				29,
+				118
 			]
 		],
 		[
 			[
 				120,
-				59,
-				17
+				17,
+				59
 			],
 			[
 				255,
-				128,
-				36
+				36,
+				128
 			],
 			[
 				169,
-				85,
-				24
+				24,
+				85
 			]
 		],
 		[
 			[
 				0,
-				47,
-				98
+				98,
+				47
 			],
 			[
 				0,
-				123,
-				255
+				255,
+				123
 			],
 			[
 				0,
-				74,
-				154
+				154,
+				74
 			]
 		]
 	],
-	"image": "characters/pl-stella",
+	"no_antialiasing": false,
+	"scale": 1,
 	"camera_position": [
 		-500,
 		-280
 	],
+	"image": "characters/pl-stella",
 	"sing_duration": 6.1,
-	"healthicon": "stellatoriel",
 	"vocals_file": "",
+	"healthicon": "stellatoriel",
 	"_editor_isPlayer": true,
 	"flip_x": true,
 	"animations": [
@@ -99,8 +99,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -110,8 +110,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "down"
+			"name": "down",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -121,8 +121,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "up"
+			"name": "up",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -132,8 +132,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -143,6 +143,7 @@
 			],
 			"fps": 24,
 			"anim": "danceRight",
+			"name": "idle",
 			"indices": [
 				14,
 				15,
@@ -161,8 +162,7 @@
 				28,
 				29,
 				30
-			],
-			"name": "idle"
+			]
 		},
 		{
 			"loop": false,
@@ -172,6 +172,7 @@
 			],
 			"fps": 24,
 			"anim": "danceLeft",
+			"name": "idle",
 			"indices": [
 				1,
 				2,
@@ -186,8 +187,7 @@
 				11,
 				12,
 				13
-			],
-			"name": "idle"
+			]
 		}
 	]
 }

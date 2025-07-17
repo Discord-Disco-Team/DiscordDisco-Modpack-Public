@@ -8,83 +8,83 @@
 		-10,
 		330
 	],
-	"no_antialiasing": false,
-	"scale": 1.2,
 	"noteColors": [
 		[
 			[
 				79,
-				26,
-				40
+				40,
+				26
 			],
 			[
 				255,
-				154,
-				162
+				162,
+				154
 			],
 			[
 				159,
-				53,
-				82
+				82,
+				53
 			]
 		],
 		[
 			[
 				0,
-				69,
-				62
+				62,
+				69
 			],
 			[
 				0,
-				255,
-				221
+				221,
+				255
 			],
 			[
 				0,
-				153,
-				130
+				130,
+				153
 			]
 		],
 		[
 			[
 				51,
-				84,
-				35
+				35,
+				84
 			],
 			[
 				213,
-				255,
-				190
+				190,
+				255
 			],
 			[
 				152,
-				248,
-				104
+				104,
+				248
 			]
 		],
 		[
 			[
 				0,
-				34,
-				71
+				71,
+				34
 			],
 			[
 				210,
-				213,
-				255
+				255,
+				213
 			],
 			[
 				0,
-				120,
-				248
+				248,
+				120
 			]
 		]
 	],
-	"image": "characters/LuigiLore",
+	"scale": 1.2,
+	"no_antialiasing": false,
 	"camera_position": [
 		-230,
 		-20
 	],
+	"image": "characters/LuigiLore",
 	"sing_duration": 4,
 	"healthicon": "Luigilore",
 	"flip_x": false,
@@ -97,8 +97,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": {},
-			"name": "idle"
+			"name": "idle",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -108,8 +108,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "left"
+			"name": "left",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -119,8 +119,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "right"
+			"name": "right",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -130,8 +130,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "up"
+			"name": "up",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -141,8 +141,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "down"
+			"name": "down",
+			"indices": {}
 		}
 	]
 }

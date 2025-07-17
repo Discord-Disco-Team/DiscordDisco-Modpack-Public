@@ -8,83 +8,83 @@
 		0,
 		0
 	],
-	"no_antialiasing": false,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
 				255,
+				136,
+				255
+			],
+			[
 				255,
+				221,
+				255
+			],
+			[
+				136,
+				68,
 				136
-			],
-			[
-				255,
-				255,
-				221
-			],
-			[
-				136,
-				136,
-				68
 			]
 		],
 		[
 			[
 				255,
+				136,
+				255
+			],
+			[
 				255,
+				221,
+				255
+			],
+			[
+				136,
+				68,
 				136
-			],
-			[
-				255,
-				255,
-				221
-			],
-			[
-				136,
-				136,
-				68
 			]
 		],
 		[
 			[
 				255,
+				136,
+				255
+			],
+			[
 				255,
+				221,
+				255
+			],
+			[
+				136,
+				68,
 				136
-			],
-			[
-				255,
-				255,
-				221
-			],
-			[
-				136,
-				136,
-				68
 			]
 		],
 		[
 			[
 				255,
+				136,
+				255
+			],
+			[
 				255,
+				221,
+				255
+			],
+			[
+				136,
+				68,
 				136
-			],
-			[
-				255,
-				255,
-				221
-			],
-			[
-				136,
-				136,
-				68
 			]
 		]
 	],
-	"image": "characters/DADDY_DEAREST",
+	"scale": 1,
+	"no_antialiasing": false,
 	"camera_position": [
 		0,
 		0
 	],
+	"image": "characters/DADDY_DEAREST",
 	"sing_duration": 6.1,
 	"healthicon": "dad",
 	"flip_x": false,
@@ -97,8 +97,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "Dad Sing Note LEFT"
+			"name": "Dad Sing Note LEFT",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -108,8 +108,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "Dad Sing Note DOWN"
+			"name": "Dad Sing Note DOWN",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -119,8 +119,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"indices": {},
-			"name": "Dad Sing Note UP"
+			"name": "Dad Sing Note UP",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -130,8 +130,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "Dad Sing Note RIGHT"
+			"name": "Dad Sing Note RIGHT",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -141,8 +141,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"indices": {},
-			"name": "Dad idle dance"
+			"name": "Dad idle dance",
+			"indices": {}
 		},
 		{
 			"loop": true,
@@ -152,13 +152,13 @@
 			],
 			"fps": 24,
 			"anim": "idle-loop",
-			"name": "Dad idle dance",
 			"indices": [
 				10,
 				11,
 				12,
 				12
-			]
+			],
+			"name": "Dad idle dance"
 		},
 		{
 			"loop": true,
@@ -168,13 +168,13 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT-loop",
-			"name": "Dad Sing Note LEFT",
 			"indices": [
 				12,
 				13,
 				14,
 				15
-			]
+			],
+			"name": "Dad Sing Note LEFT"
 		},
 		{
 			"loop": true,
@@ -184,13 +184,13 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT-loop",
-			"name": "Dad Sing Note RIGHT",
 			"indices": [
 				15,
 				16,
 				17,
 				18
-			]
+			],
+			"name": "Dad Sing Note RIGHT"
 		},
 		{
 			"loop": true,
@@ -200,13 +200,13 @@
 			],
 			"fps": 24,
 			"anim": "singUP-loop",
-			"name": "Dad Sing Note UP",
 			"indices": [
 				56,
 				57,
 				58,
 				59
-			]
+			],
+			"name": "Dad Sing Note UP"
 		}
 	]
 }

@@ -277,9 +277,9 @@ function moveColorsToCharFile()
 
                     local hexColor = getColorFromHex(color);
                     local red = runHaxeFunction('convertToRed', {hexColor});
-                    local blue = runHaxeFunction('convertToBlue', {hexColor});
                     local green = runHaxeFunction('convertToGreen', {hexColor});
-                    colorArrayButChar[i][j] = {red, blue, green};
+                    local blue = runHaxeFunction('convertToBlue', {hexColor});
+                    colorArrayButChar[i][j] = {red, green, blue};
                 end
             end
 

@@ -8,24 +8,22 @@
 		0,
 		200
 	],
-	"no_antialiasing": false,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
 				255,
-				0,
-				221
+				221,
+				0
 			],
 			[
 				255,
-				136,
-				221
+				221,
+				136
 			],
 			[
 				136,
-				0,
-				68
+				68,
+				0
 			]
 		],
 		[
@@ -48,18 +46,18 @@
 		[
 			[
 				255,
-				0,
-				221
+				221,
+				0
 			],
 			[
 				255,
-				136,
-				221
+				221,
+				136
 			],
 			[
 				136,
-				0,
-				68
+				68,
+				0
 			]
 		],
 		[
@@ -80,11 +78,13 @@
 			]
 		]
 	],
-	"image": "characters/spooky_kids_assets",
+	"scale": 1,
+	"no_antialiasing": false,
 	"camera_position": [
 		0,
 		0
 	],
+	"image": "characters/spooky_kids_assets",
 	"sing_duration": 4,
 	"healthicon": "spooky",
 	"flip_x": false,
@@ -97,8 +97,8 @@
 			],
 			"fps": 24,
 			"anim": "hey",
-			"indices": {},
-			"name": "spooky kids YEAH!!"
+			"name": "spooky kids YEAH!!",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -108,8 +108,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": {},
-			"name": "note sing left"
+			"name": "note sing left",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -119,8 +119,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": {},
-			"name": "spooky sing right"
+			"name": "spooky sing right",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -130,8 +130,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": {},
-			"name": "spooky DOWN note"
+			"name": "spooky DOWN note",
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -141,12 +141,12 @@
 			],
 			"fps": 12,
 			"anim": "danceLeft",
-			"name": "spooky dance idle",
 			"indices": [
 				0,
 				2,
 				6
-			]
+			],
+			"name": "spooky dance idle"
 		},
 		{
 			"loop": false,
@@ -156,13 +156,13 @@
 			],
 			"fps": 12,
 			"anim": "danceRight",
-			"name": "spooky dance idle",
 			"indices": [
 				8,
 				10,
 				12,
 				14
-			]
+			],
+			"name": "spooky dance idle"
 		},
 		{
 			"loop": false,
@@ -172,8 +172,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"name": "spooky UP NOTE",
-			"indices": {}
+			"indices": {},
+			"name": "spooky UP NOTE"
 		}
 	]
 }

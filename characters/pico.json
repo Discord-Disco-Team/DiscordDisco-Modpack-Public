@@ -8,83 +8,83 @@
 		0,
 		300
 	],
-	"no_antialiasing": false,
-	"scale": 1,
 	"noteColors": [
 		[
 			[
 				136,
-				136,
-				255
-			],
-			[
-				221,
-				221,
-				255
-			],
-			[
-				0,
-				0,
+				255,
 				136
+			],
+			[
+				221,
+				255,
+				221
+			],
+			[
+				0,
+				136,
+				0
 			]
 		],
 		[
 			[
 				136,
-				136,
-				255
-			],
-			[
-				221,
-				221,
-				255
-			],
-			[
-				0,
-				0,
+				255,
 				136
+			],
+			[
+				221,
+				255,
+				221
+			],
+			[
+				0,
+				136,
+				0
 			]
 		],
 		[
 			[
 				136,
-				136,
-				255
-			],
-			[
-				221,
-				221,
-				255
-			],
-			[
-				0,
-				0,
+				255,
 				136
+			],
+			[
+				221,
+				255,
+				221
+			],
+			[
+				0,
+				136,
+				0
 			]
 		],
 		[
 			[
 				136,
-				136,
-				255
-			],
-			[
-				221,
-				221,
-				255
-			],
-			[
-				0,
-				0,
+				255,
 				136
+			],
+			[
+				221,
+				255,
+				221
+			],
+			[
+				0,
+				136,
+				0
 			]
 		]
 	],
-	"image": "characters/Pico_FNF_assetss",
+	"scale": 1,
+	"no_antialiasing": false,
 	"camera_position": [
 		0,
 		0
 	],
+	"image": "characters/Pico_FNF_assetss",
 	"sing_duration": 4,
 	"healthicon": "pico",
 	"flip_x": true,
@@ -97,8 +97,8 @@
 			],
 			"fps": 24,
 			"anim": "idle",
-			"name": "Pico Idle Dance",
-			"indices": {}
+			"indices": {},
+			"name": "Pico Idle Dance"
 		},
 		{
 			"loop": false,
@@ -108,8 +108,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"name": "Pico Note Right0",
-			"indices": {}
+			"indices": {},
+			"name": "Pico Note Right0"
 		},
 		{
 			"loop": false,
@@ -119,8 +119,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"name": "Pico NOTE LEFT0",
-			"indices": {}
+			"indices": {},
+			"name": "Pico NOTE LEFT0"
 		},
 		{
 			"loop": false,
@@ -130,8 +130,8 @@
 			],
 			"fps": 24,
 			"anim": "singRIGHTmiss",
-			"name": "Pico NOTE LEFT miss",
-			"indices": {}
+			"indices": {},
+			"name": "Pico NOTE LEFT miss"
 		},
 		{
 			"loop": false,
@@ -141,8 +141,8 @@
 			],
 			"fps": 24,
 			"anim": "singLEFTmiss",
-			"name": "Pico Note Right Miss",
-			"indices": {}
+			"indices": {},
+			"name": "Pico Note Right Miss"
 		},
 		{
 			"loop": false,
@@ -152,8 +152,8 @@
 			],
 			"fps": 24,
 			"anim": "singUP",
-			"name": "pico Up note0",
-			"indices": {}
+			"indices": {},
+			"name": "pico Up note0"
 		},
 		{
 			"loop": false,
@@ -163,8 +163,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWN",
-			"name": "Pico Down Note0",
-			"indices": {}
+			"indices": {},
+			"name": "Pico Down Note0"
 		},
 		{
 			"loop": false,
@@ -174,8 +174,8 @@
 			],
 			"fps": 24,
 			"anim": "singDOWNmiss",
-			"name": "Pico Down Note MISS",
-			"indices": {}
+			"indices": {},
+			"name": "Pico Down Note MISS"
 		},
 		{
 			"loop": false,
@@ -185,8 +185,8 @@
 			],
 			"fps": 24,
 			"anim": "singUPmiss",
-			"name": "pico Up note miss",
-			"indices": {}
+			"indices": {},
+			"name": "pico Up note miss"
 		}
 	]
 }
