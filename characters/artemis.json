@@ -1,8 +1,8 @@
 {
 	"healthbar_colors": [
-		95,
 		100,
-		255
+		100,
+		100
 	],
 	"position": [
 		120,
@@ -16,7 +16,7 @@
 				0
 			],
 			[
-				255,
+				221,
 				4,
 				0
 			],
@@ -33,9 +33,9 @@
 				149
 			],
 			[
-				150,
-				167,
-				255
+				81,
+				96,
+				194
 			],
 			[
 				81,
@@ -50,7 +50,7 @@
 				0
 			],
 			[
-				255,
+				221,
 				4,
 				0
 			],
@@ -67,9 +67,9 @@
 				149
 			],
 			[
-				150,
-				167,
-				255
+				81,
+				96,
+				194
 			],
 			[
 				81,
@@ -87,7 +87,7 @@
 	"image": "characters/artemis",
 	"sing_duration": 4,
 	"vocals_file": "",
-	"healthicon": "iron",
+	"healthicon": "devart",
 	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [

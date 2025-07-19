@@ -13,6 +13,7 @@ function onBeatHit()
 end
 
 function onCreate()
+    toggleWindowTransparency(false)
     if downscroll == true then
         useY = -197
     elseif downscroll == false then

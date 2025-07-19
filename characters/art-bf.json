@@ -132,12 +132,12 @@
 		90,
 		550
 	],
-	"healthicon": "bf",
+	"healthicon": "devbf",
 	"flip_x": true,
 	"healthbar_colors": [
-		10,
 		185,
-		255
+		185,
+		185
 	],
 	"camera_position": [
 		450,

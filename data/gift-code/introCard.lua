@@ -8,6 +8,8 @@ local discordSoundVolume = 1.0 -- change this to change the notification sound v
 -- [code] --
 
 function onCreate()
+    toggleWindowTransparency(false)
+    
     makeLuaSprite("intro-notifbg", "introCard/notifBG", screenWidth + 200, screenHeight - 130)
     setObjectCamera("intro-notifbg", "other")
     addLuaSprite("intro-notifbg", false)
