@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				1222,
+				503
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				1222,
+				503
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				1222,
+				503
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1222,
+				503
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "right",
+			"indices": [
+				1,
+				2,
+				0
+			]
+		},
+		{
+			"offsets": [
+				1222,
+				503
+			],
+			"indices": [
+				0,
+				2,
+				1
+			],
+			"fps": 12,
+			"anim": "singUP",
+			"loop": false,
+			"name": "up"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/dominic",
+	"position": [
+		200,
+		410
+	],
+	"healthicon": "shade",
+	"flip_x": true,
+	"healthbar_colors": [
+		145,
+		33,
+		36
+	],
+	"characterName": null,
+	"camera_position": [
+		700,
+		-420
+	],
+	"noteColors": [],
+	"sing_duration": 6.1,
+	"scale": 0.7,
+	"_editor_isPlayer": true
+}

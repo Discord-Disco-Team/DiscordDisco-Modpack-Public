@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"position": [
+		-140,
+		250
+	],
+	"noteColors": [
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		]
+	],
+	"no_antialiasing": true,
+	"scale": 1,
+	"camera_position": [
+		-60,
+		10
+	],
+	"image": "characters/Scrimblo",
+	"sing_duration": 4,
+	"vocals_file": "Scrim",
+	"healthicon": "Scramblo",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,8 +97,8 @@
 				-1,
 				0
 			],
-			"anim": "idle",
 			"fps": 24,
+			"anim": "idle",
 			"name": "Idle",
 			"indices": [
 				1,
@@ -23,8 +114,8 @@
 				-3,
 				-3
 			],
-			"anim": "singRIGHT",
 			"fps": 24,
+			"anim": "singRIGHT",
 			"name": "singRIGHT",
 			"indices": [
 				1,
@@ -39,8 +130,8 @@
 				-3,
 				-1
 			],
-			"anim": "singUP",
 			"fps": 24,
+			"anim": "singUP",
 			"name": "singUP",
 			"indices": [
 				1,
@@ -55,8 +146,8 @@
 				-4,
 				-9
 			],
-			"anim": "singDOWN",
 			"fps": 24,
+			"anim": "singDOWN",
 			"name": "singDOWN",
 			"indices": [
 				1,
@@ -71,8 +162,8 @@
 				-2,
 				-4
 			],
-			"anim": "singLEFT",
 			"fps": 24,
+			"anim": "singLEFT",
 			"name": "singLEFT",
 			"indices": [
 				1,
@@ -81,26 +172,5 @@
 				0
 			]
 		}
-	],
-	"vocals_file": "Scrim",
-	"no_antialiasing": true,
-	"image": "characters/Scrimblo",
-	"position": [
-		-140,
-		250
-	],
-	"healthicon": "Scramblo",
-	"flip_x": false,
-	"healthbar_colors": [
-		255,
-		255,
-		255
-	],
-	"camera_position": [
-		-60,
-		10
-	],
-	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": false
+	]
 }

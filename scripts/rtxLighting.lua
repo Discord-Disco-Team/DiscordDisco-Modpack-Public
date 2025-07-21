@@ -65,6 +65,11 @@ function onEvent(tag, val1, val2)
     if tag == "Set RTX Data" then
         setRTXData(val1)
     end
+
+    if tag == "Change Character" then
+        addShaderToCharacters()
+        updateShader()
+    end
 end
 
 function onEndSong()

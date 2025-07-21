@@ -1,91 +1,161 @@
 {
-	"animations": [
-		{
-			"offsets": [
-				256,
-				171
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
-		},
-		{
-			"offsets": [
-				193,
-				130
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
-		},
-		{
-			"offsets": [
-				130,
-				238
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singUP",
-			"indices": [],
-			"name": "up"
-		},
-		{
-			"offsets": [
-				75,
-				165
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
-		},
-		{
-			"offsets": [
-				249,
-				247
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "idle",
-			"indices": [],
-			"name": "idle"
-		},
-		{
-			"offsets": [
-				221,
-				170
-			],
-			"loop": false,
-			"fps": 12,
-			"anim": "giggle",
-			"indices": [],
-			"name": "giggle"
-		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/dabcat",
-	"position": [
-		200,
-		410
-	],
-	"healthicon": "dabcat",
-	"flip_x": false,
 	"healthbar_colors": [
 		60,
 		60,
 		60
 	],
+	"position": [
+		200,
+		410
+	],
+	"noteColors": [
+		[
+			[
+				80,
+				117,
+				159
+			],
+			[
+				192,
+				211,
+				255
+			],
+			[
+				116,
+				170,
+				232
+			]
+		],
+		[
+			[
+				101,
+				101,
+				101
+			],
+			[
+				192,
+				192,
+				192
+			],
+			[
+				151,
+				151,
+				151
+			]
+		],
+		[
+			[
+				85,
+				69,
+				39
+			],
+			[
+				169,
+				139,
+				78
+			],
+			[
+				120,
+				99,
+				56
+			]
+		],
+		[
+			[
+				137,
+				137,
+				137
+			],
+			[
+				255,
+				255,
+				255
+			],
+			[
+				227,
+				227,
+				227
+			]
+		]
+	],
+	"no_antialiasing": false,
+	"scale": 1,
 	"camera_position": [
 		-110,
 		-150
 	],
+	"image": "characters/dabcat",
 	"sing_duration": 6.1,
-	"scale": 1,
-	"_editor_isPlayer": false
+	"vocals_file": "",
+	"healthicon": "dabcat",
+	"_editor_isPlayer": false,
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				256,
+				171
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": {},
+			"name": "left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				193,
+				130
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": {},
+			"name": "down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				130,
+				238
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"indices": {},
+			"name": "up"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				75,
+				165
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": {},
+			"name": "right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				249,
+				247
+			],
+			"fps": 24,
+			"anim": "idle",
+			"indices": {},
+			"name": "idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				221,
+				170
+			],
+			"fps": 12,
+			"anim": "giggle",
+			"indices": {},
+			"name": "giggle"
+		}
+	]
 }

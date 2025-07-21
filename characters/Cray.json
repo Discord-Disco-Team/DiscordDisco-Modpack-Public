@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		69,
+		69,
+		69
+	],
+	"position": [
+		0,
+		-20
+	],
+	"noteColors": [
+		[
+			[
+				62,
+				62,
+				83
+			],
+			[
+				162,
+				162,
+				235
+			],
+			[
+				102,
+				102,
+				191
+			]
+		],
+		[
+			[
+				62,
+				62,
+				83
+			],
+			[
+				162,
+				162,
+				235
+			],
+			[
+				102,
+				102,
+				191
+			]
+		],
+		[
+			[
+				68,
+				68,
+				68
+			],
+			[
+				218,
+				237,
+				253
+			],
+			[
+				122,
+				138,
+				152
+			]
+		],
+		[
+			[
+				68,
+				68,
+				68
+			],
+			[
+				218,
+				237,
+				253
+			],
+			[
+				122,
+				138,
+				152
+			]
+		]
+	],
+	"no_antialiasing": false,
+	"scale": 1,
+	"camera_position": [
+		80,
+		120
+	],
+	"image": "characters/cray",
+	"sing_duration": 6.1,
+	"vocals_file": "",
+	"healthicon": "cray",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,10 +97,10 @@
 				102,
 				-56
 			],
-			"anim": "idle",
 			"fps": 24,
+			"anim": "idle",
 			"name": "idle",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -17,10 +108,10 @@
 				109,
 				-145
 			],
-			"anim": "singLEFT",
 			"fps": 24,
+			"anim": "singLEFT",
 			"name": "left",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -28,10 +119,10 @@
 				-23,
 				-168
 			],
-			"anim": "singDOWN",
 			"fps": 24,
+			"anim": "singDOWN",
 			"name": "down",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -39,10 +130,10 @@
 				-11,
 				-115
 			],
-			"anim": "singUP",
 			"fps": 24,
+			"anim": "singUP",
 			"name": "up",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -50,31 +141,10 @@
 				43,
 				-131
 			],
-			"anim": "singRIGHT",
 			"fps": 24,
+			"anim": "singRIGHT",
 			"name": "right",
-			"indices": []
+			"indices": {}
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/cray",
-	"position": [
-		0,
-		-20
-	],
-	"healthicon": "cray",
-	"flip_x": false,
-	"healthbar_colors": [
-		69,
-		69,
-		69
-	],
-	"camera_position": [
-		80,
-		120
-	],
-	"sing_duration": 6.1,
-	"scale": 1,
-	"_editor_isPlayer": false
+	]
 }

@@ -11,5 +11,19 @@ function onCreate()
 
     addLuaSprite('alley', false);
     addLuaSprite('alley2', false);
-    close(true);
+end
+
+function onStepHit()
+    if curStep == 840 and songPath == "gift-code" then
+        doTweenY("LolTest", "alley", 800, 1, 'BackIn')
+        toggleWindowTransparency(true)
+    end
+end
+
+function onEndSong()
+    toggleWindowTransparency(false)
+end
+
+function onGameOver()
+    toggleWindowTransparency(false)
 end

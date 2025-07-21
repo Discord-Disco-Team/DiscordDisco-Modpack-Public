@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		255,
+		76,
+		240
+	],
+	"position": [
+		580,
+		200
+	],
+	"noteColors": [
+		[
+			[
+				119,
+				0,
+				0
+			],
+			[
+				240,
+				180,
+				180
+			],
+			[
+				183,
+				28,
+				111
+			]
+		],
+		[
+			[
+				119,
+				0,
+				0
+			],
+			[
+				240,
+				180,
+				180
+			],
+			[
+				183,
+				28,
+				111
+			]
+		],
+		[
+			[
+				119,
+				0,
+				0
+			],
+			[
+				240,
+				180,
+				180
+			],
+			[
+				183,
+				28,
+				111
+			]
+		],
+		[
+			[
+				119,
+				0,
+				0
+			],
+			[
+				240,
+				180,
+				180
+			],
+			[
+				183,
+				28,
+				111
+			]
+		]
+	],
+	"no_antialiasing": false,
+	"scale": 1,
+	"camera_position": [
+		-440,
+		-40
+	],
+	"image": "characters/gaylord-vc",
+	"sing_duration": 4,
+	"vocals_file": "",
+	"healthicon": "gay",
+	"_editor_isPlayer": false,
+	"flip_x": true,
 	"animations": [
 		{
 			"loop": false,
@@ -6,10 +97,10 @@
 				-1,
 				-1
 			],
+			"fps": 24,
 			"anim": "idle",
-			"fps": 24,
 			"name": "idle",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -17,10 +108,10 @@
 				0,
 				0
 			],
+			"fps": 24,
 			"anim": "singRIGHT",
-			"fps": 24,
 			"name": "left",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -28,10 +119,10 @@
 				0,
 				0
 			],
+			"fps": 24,
 			"anim": "singDOWN",
-			"fps": 24,
 			"name": "down",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -39,10 +130,10 @@
 				0,
 				0
 			],
+			"fps": 24,
 			"anim": "singUP",
-			"fps": 24,
 			"name": "up",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -50,31 +141,10 @@
 				0,
 				0
 			],
-			"anim": "singLEFT",
 			"fps": 24,
+			"anim": "singLEFT",
 			"name": "right",
-			"indices": []
+			"indices": {}
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/gaylord-vc",
-	"position": [
-		580,
-		200
-	],
-	"healthicon": "gay",
-	"flip_x": true,
-	"healthbar_colors": [
-		255,
-		76,
-		240
-	],
-	"camera_position": [
-		-440,
-		-40
-	],
-	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": false
+	]
 }

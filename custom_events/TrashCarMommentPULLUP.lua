@@ -7,7 +7,7 @@ function onCreate()
     makeLuaSprite('Carlol', 'TrashCar', CarX, CarY)
     addLuaSprite('Carlol', true)
 
-    makeLuaText('Instructions', 'PRESS SPACE TO DODGE', 0, 450, 550)
+    makeLuaText('Instructions', 'PRESS SPACE TO PARRY', 0, 450, 550)
     setTextSize('Instructions', 30);
 
     makeLuaSprite('whitebg', '', 0, 0)

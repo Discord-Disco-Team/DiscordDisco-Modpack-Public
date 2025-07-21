@@ -1,80 +1,150 @@
 {
-	"animations": [
-		{
-			"offsets": [
-				258,
-				-19
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "idle",
-			"indices": [],
-			"name": "idle"
-		},
-		{
-			"offsets": [
-				259,
-				-29
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
-		},
-		{
-			"offsets": [
-				288,
-				-17
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singUP",
-			"indices": [],
-			"name": "up"
-		},
-		{
-			"offsets": [
-				240,
-				-37
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
-		},
-		{
-			"offsets": [
-				318,
-				4
-			],
-			"loop": false,
-			"fps": 24,
-			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
-		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": true,
-	"image": "characters/face",
-	"position": [
-		575,
-		470
-	],
-	"healthicon": "furret",
-	"flip_x": false,
 	"healthbar_colors": [
 		161,
 		161,
 		161
 	],
+	"position": [
+		575,
+		470
+	],
+	"noteColors": [
+		[
+			[
+				0,
+				0,
+				0
+			],
+			[
+				200,
+				191,
+				231
+			],
+			[
+				200,
+				191,
+				231
+			]
+		],
+		[
+			[
+				0,
+				0,
+				0
+			],
+			[
+				163,
+				73,
+				164
+			],
+			[
+				163,
+				73,
+				164
+			]
+		],
+		[
+			[
+				0,
+				0,
+				0
+			],
+			[
+				63,
+				72,
+				204
+			],
+			[
+				63,
+				72,
+				204
+			]
+		],
+		[
+			[
+				0,
+				0,
+				0
+			],
+			[
+				255,
+				201,
+				14
+			],
+			[
+				255,
+				201,
+				14
+			]
+		]
+	],
+	"no_antialiasing": true,
+	"scale": 1,
 	"camera_position": [
 		-260,
 		80
 	],
+	"image": "characters/face",
 	"sing_duration": 6.1,
-	"scale": 1,
-	"_editor_isPlayer": false
+	"vocals_file": "",
+	"healthicon": "furret",
+	"_editor_isPlayer": false,
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				258,
+				-19
+			],
+			"fps": 24,
+			"anim": "idle",
+			"indices": {},
+			"name": "idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				259,
+				-29
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": {},
+			"name": "down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				288,
+				-17
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"indices": {},
+			"name": "up"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				240,
+				-37
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": {},
+			"name": "left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				318,
+				4
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": {},
+			"name": "right"
+		}
+	]
 }

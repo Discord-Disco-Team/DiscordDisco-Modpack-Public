@@ -1,4 +1,93 @@
 {
+	"healthbar_colors": [
+		121,
+		255,
+		148
+	],
+	"position": [
+		-10,
+		330
+	],
+	"noteColors": [
+		[
+			[
+				79,
+				40,
+				26
+			],
+			[
+				255,
+				162,
+				154
+			],
+			[
+				159,
+				82,
+				53
+			]
+		],
+		[
+			[
+				0,
+				62,
+				69
+			],
+			[
+				0,
+				221,
+				255
+			],
+			[
+				0,
+				130,
+				153
+			]
+		],
+		[
+			[
+				51,
+				35,
+				84
+			],
+			[
+				213,
+				190,
+				255
+			],
+			[
+				152,
+				104,
+				248
+			]
+		],
+		[
+			[
+				0,
+				71,
+				34
+			],
+			[
+				210,
+				255,
+				213
+			],
+			[
+				0,
+				248,
+				120
+			]
+		]
+	],
+	"scale": 1.2,
+	"no_antialiasing": false,
+	"camera_position": [
+		-230,
+		-20
+	],
+	"image": "characters/LuigiLore",
+	"sing_duration": 4,
+	"healthicon": "Luigilore",
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,10 +95,10 @@
 				110,
 				25
 			],
-			"anim": "idle",
 			"fps": 24,
+			"anim": "idle",
 			"name": "idle",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -17,10 +106,10 @@
 				198,
 				35
 			],
-			"anim": "singLEFT",
 			"fps": 24,
+			"anim": "singLEFT",
 			"name": "left",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -28,10 +117,10 @@
 				32,
 				8
 			],
-			"anim": "singRIGHT",
 			"fps": 24,
+			"anim": "singRIGHT",
 			"name": "right",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -39,10 +128,10 @@
 				91,
 				21
 			],
-			"anim": "singUP",
 			"fps": 24,
+			"anim": "singUP",
 			"name": "up",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -50,29 +139,10 @@
 				95,
 				21
 			],
-			"anim": "singDOWN",
 			"fps": 24,
+			"anim": "singDOWN",
 			"name": "down",
-			"indices": []
+			"indices": {}
 		}
-	],
-	"no_antialiasing": false,
-	"image": "characters/LuigiLore",
-	"position": [
-		-10,
-		330
-	],
-	"healthicon": "Luigilore",
-	"flip_x": false,
-	"healthbar_colors": [
-		121,
-		255,
-		148
-	],
-	"camera_position": [
-		-230,
-		-20
-	],
-	"sing_duration": 4,
-	"scale": 1.2
+	]
 }

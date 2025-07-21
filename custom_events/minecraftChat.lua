@@ -32,13 +32,13 @@ function onEvent(name, value1, value2)
         -- black box
         makeLuaSprite('chatBox' .. ID, nil, textCoordX, textCoordY + 3)
         makeGraphic('chatBox' .. ID, boxWidth, 36, '000000')
-        setObjectCamera('chatBox' .. ID, 'other')
+        setObjectCamera('chatBox' .. ID, 'hud')
         setProperty('chatBox' .. ID .. '.alpha', 0.4) -- Fix the quotes here
         addLuaSprite('chatBox' .. ID, true)
 
         -- Text Shadow
         makeLuaText('mcTextS' .. ID, '', boxWidth, textCoordX + 3, textCoordY + 3)
-        setObjectCamera('mcTextS' .. ID, 'other')
+        setObjectCamera('mcTextS' .. ID, 'hud')
         setTextFont('mcTextS' .. ID, 'Minecraftia.otf')
         setTextAlignment('mcTextS' .. ID, 'Left')
         addLuaText('mcTextS' .. ID)
@@ -48,7 +48,7 @@ function onEvent(name, value1, value2)
 
         -- Text (Normal)
         makeLuaText('mcText' .. ID, '', boxWidth, textCoordX, textCoordY)
-        setObjectCamera('mcText' .. ID, 'other')
+        setObjectCamera('mcText' .. ID, 'hud')
         setTextFont('mcText' .. ID, 'Minecraftia.otf')
         setTextAlignment('mcText' .. ID, 'Left')
         addLuaText('mcText' .. ID)
@@ -58,7 +58,7 @@ function onEvent(name, value1, value2)
         -- set all the shit
         setTextString('mcText' .. ID, textToWrite)
         setTextString('mcTextS' .. ID, textToWrite)
-        runTimer('mcTextTimer', 2, 0) -- Fix the timer argument
+        runTimer('mcTextTimer', 1.5, 0) -- Fix the timer argument
 
         for i = 1, tonumber(ID - 1) do
             -- Calculate the new Y position based on the iteration
@@ -70,8 +70,6 @@ function onEvent(name, value1, value2)
 
         end
 
-        cancelTimer('mcTextTimer')
-        cancelTimer('mcDeleteTimer')
     elseif name == 'clearChat' then
         for i = 0, ID do -- Fix the loop range
             cancelTimer('mcTextTimer')
@@ -86,15 +84,15 @@ function onEvent(name, value1, value2)
     end
 end
 
-function onTimerCompleted(timername)
-    if timername == 'mcTextTimer' then
+function onTimerCompleted(tag)
+    if tag == 'mcTextTimer' then
         for i = 0, ID do -- Fix the loop range
             doTweenAlpha('mcText' .. i, 'mcText' .. i, 0, 1.5, 'sineIn')
             doTweenAlpha('mcTextS' .. i, 'mcTextS' .. i, 0, 1.5, 'sineIn')
             doTweenAlpha('chatBox' .. i, 'chatBox' .. i, 0, 1.5, 'sineIn')
             runTimer('mcDeleteTimer')
         end
-    elseif timername == 'mcDeleteTimer' then
+    elseif tag == 'mcDeleteTimer' then
         for i = 0, ID do
             removeLuaSprite('mcText' .. i, true)
             removeLuaSprite('mcTextS' .. i, true)

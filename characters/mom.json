@@ -1,0 +1,148 @@
+{
+	"healthbar_colors": [
+		216,
+		85,
+		142
+	],
+	"position": [
+		0,
+		0
+	],
+	"noteColors": [
+		[
+			[
+				255,
+				136,
+				136
+			],
+			[
+				255,
+				221,
+				221
+			],
+			[
+				136,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				136,
+				136
+			],
+			[
+				255,
+				221,
+				221
+			],
+			[
+				136,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				136,
+				136
+			],
+			[
+				255,
+				221,
+				221
+			],
+			[
+				136,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				136,
+				136
+			],
+			[
+				255,
+				221,
+				221
+			],
+			[
+				136,
+				0,
+				0
+			]
+		]
+	],
+	"scale": 1,
+	"no_antialiasing": false,
+	"camera_position": [
+		0,
+		0
+	],
+	"image": "characters/Mom_Assets",
+	"sing_duration": 4,
+	"healthicon": "mom",
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"name": "Mom Idle",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				250,
+				-23
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"name": "Mom Left Pose",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				-60
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"name": "Mom Pose Left",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-160
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"name": "MOM DOWN POSE",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				14,
+				71
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"name": "Mom Up Pose",
+			"indices": {}
+		}
+	]
+}

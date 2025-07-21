@@ -1,0 +1,223 @@
+{
+	"healthbar_colors": [
+		243,
+		255,
+		110
+	],
+	"position": [
+		0,
+		130
+	],
+	"noteColors": [
+		[
+			[
+				255,
+				255,
+				136
+			],
+			[
+				255,
+				255,
+				136
+			],
+			[
+				136,
+				136,
+				68
+			]
+		],
+		[
+			[
+				255,
+				255,
+				136
+			],
+			[
+				255,
+				255,
+				136
+			],
+			[
+				136,
+				136,
+				68
+			]
+		],
+		[
+			[
+				255,
+				255,
+				136
+			],
+			[
+				255,
+				255,
+				136
+			],
+			[
+				136,
+				136,
+				68
+			]
+		],
+		[
+			[
+				255,
+				255,
+				136
+			],
+			[
+				255,
+				255,
+				136
+			],
+			[
+				136,
+				136,
+				68
+			]
+		]
+	],
+	"scale": 1,
+	"no_antialiasing": false,
+	"camera_position": [
+		0,
+		0
+	],
+	"image": "characters/monsterChristmas",
+	"sing_duration": 4,
+	"healthicon": "monster",
+	"flip_x": false,
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"indices": {},
+			"name": "monster idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				50
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"indices": {},
+			"name": "monster up note"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				0
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": {},
+			"name": "Monster left note"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-51,
+				0
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": {},
+			"name": "Monster Right note"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-40,
+				-94
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": {},
+			"name": "monster down"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-20,
+				50
+			],
+			"fps": 24,
+			"anim": "singUP-loop",
+			"indices": [
+				21,
+				22,
+				23
+			],
+			"name": "monster up note"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-40,
+				-94
+			],
+			"fps": 24,
+			"anim": "singDOWN-loop",
+			"indices": [
+				27,
+				28,
+				29
+			],
+			"name": "monster down"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-51,
+				0
+			],
+			"fps": 24,
+			"anim": "singRIGHT-loop",
+			"indices": [
+				12,
+				13,
+				14
+			],
+			"name": "Monster Right note"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-30,
+				0
+			],
+			"fps": 24,
+			"anim": "singLEFT-loop",
+			"indices": [
+				17,
+				18,
+				19
+			],
+			"name": "Monster left note"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				1,
+				0
+			],
+			"fps": 24,
+			"anim": "idle-loop",
+			"indices": [
+				12,
+				13,
+				14
+			],
+			"name": "monster idle"
+		}
+	]
+}

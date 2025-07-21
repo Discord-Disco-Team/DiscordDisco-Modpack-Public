@@ -1,55 +1,150 @@
 {
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"position": [
+		730,
+		50
+	],
+	"noteColors": [
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		]
+	],
+	"no_antialiasing": false,
+	"scale": 0.8,
+	"camera_position": [
+		830,
+		390
+	],
+	"image": "characters/scrimgoober",
+	"sing_duration": 4,
+	"vocals_file": "",
+	"healthicon": "gooblo",
+	"_editor_isPlayer": true,
+	"flip_x": true,
 	"animations": [
 		{
 			"loop": false,
-			"offsets": [741, -279],
+			"offsets": [
+				741,
+				-279
+			],
+			"fps": 24,
 			"anim": "idle",
-			"fps": 24,
 			"name": "idle",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
-			"offsets": [777, -88],
+			"offsets": [
+				777,
+				-88
+			],
+			"fps": 24,
 			"anim": "singUP",
-			"fps": 24,
 			"name": "up",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
-			"offsets": [746, -353],
-			"anim": "singDOWN",
+			"offsets": [
+				746,
+				-353
+			],
 			"fps": 24,
+			"anim": "singDOWN",
 			"name": "down",
-			"indices": []
+			"indices": {}
 		},
 		{
-			"offsets": [753, -250],
 			"loop": false,
+			"offsets": [
+				753,
+				-250
+			],
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": [],
+			"indices": {},
 			"name": "left"
 		},
 		{
-			"offsets": [767, -292],
 			"loop": false,
+			"offsets": [
+				767,
+				-292
+			],
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": [],
+			"indices": {},
 			"name": "right"
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/scrimgoober",
-	"position": [730, 50],
-	"healthicon": "gooblo",
-	"flip_x": true,
-	"healthbar_colors": [161, 161, 161],
-	"camera_position": [830, 390],
-	"sing_duration": 4,
-	"scale": 0.8,
-	"_editor_isPlayer": true
+	]
 }

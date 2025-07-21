@@ -1,11 +1,102 @@
 {
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"position": [
+		200,
+		420
+	],
+	"noteColors": [
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		],
+		[
+			[
+				255,
+				255,
+				255
+			],
+			[
+				0,
+				0,
+				0
+			],
+			[
+				0,
+				0,
+				0
+			]
+		]
+	],
+	"no_antialiasing": true,
+	"scale": 1.3,
+	"camera_position": [
+		-260,
+		-20
+	],
+	"image": "characters/furret",
+	"sing_duration": 6.1,
+	"vocals_file": "",
+	"healthicon": "paintret",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
+			"loop": true,
 			"offsets": [
 				258,
 				-19
 			],
-			"loop": true,
 			"fps": 12,
 			"anim": "idle",
 			"indices": [
@@ -20,8 +111,8 @@
 				258,
 				-19
 			],
+			"fps": 12,
 			"anim": "singLEFT",
-			"fps": 12,
 			"name": "idle",
 			"indices": [
 				0,
@@ -34,8 +125,8 @@
 				258,
 				-19
 			],
+			"fps": 12,
 			"anim": "singRIGHT",
-			"fps": 12,
 			"name": "idle",
 			"indices": [
 				0,
@@ -48,8 +139,8 @@
 				258,
 				-19
 			],
+			"fps": 12,
 			"anim": "singDOWN",
-			"fps": 12,
 			"name": "idle",
 			"indices": [
 				0,
@@ -62,34 +153,13 @@
 				258,
 				-19
 			],
-			"anim": "singUP",
 			"fps": 12,
+			"anim": "singUP",
 			"name": "idle",
 			"indices": [
 				0,
 				1
 			]
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": true,
-	"image": "characters/furret",
-	"position": [
-		200,
-		420
-	],
-	"healthicon": "paintret",
-	"flip_x": false,
-	"healthbar_colors": [
-		255,
-		255,
-		255
-	],
-	"camera_position": [
-		-260,
-		-20
-	],
-	"sing_duration": 6.1,
-	"scale": 1.3,
-	"_editor_isPlayer": false
+	]
 }

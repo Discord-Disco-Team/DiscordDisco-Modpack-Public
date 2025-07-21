@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		19,
+		147,
+		130
+	],
+	"position": [
+		40,
+		120
+	],
+	"noteColors": [
+		[
+			[
+				51,
+				35,
+				84
+			],
+			[
+				213,
+				190,
+				255
+			],
+			[
+				152,
+				104,
+				248
+			]
+		],
+		[
+			[
+				51,
+				35,
+				84
+			],
+			[
+				213,
+				190,
+				255
+			],
+			[
+				152,
+				104,
+				248
+			]
+		],
+		[
+			[
+				0,
+				71,
+				34
+			],
+			[
+				210,
+				255,
+				213
+			],
+			[
+				0,
+				248,
+				120
+			]
+		],
+		[
+			[
+				0,
+				71,
+				34
+			],
+			[
+				210,
+				255,
+				213
+			],
+			[
+				0,
+				248,
+				120
+			]
+		]
+	],
+	"no_antialiasing": false,
+	"scale": 0.9,
+	"camera_position": [
+		80,
+		10
+	],
+	"image": "characters/luigifan",
+	"sing_duration": 4,
+	"vocals_file": "Luigifan",
+	"healthicon": "luigifan",
+	"_editor_isPlayer": true,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,10 +97,10 @@
 				0,
 				0
 			],
-			"anim": "idle",
 			"fps": 24,
+			"anim": "idle",
 			"name": "idle",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -17,10 +108,10 @@
 				70,
 				-104
 			],
-			"anim": "singDOWN",
 			"fps": 24,
+			"anim": "singDOWN",
 			"name": "down",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -28,31 +119,31 @@
 				-13,
 				139
 			],
-			"anim": "singUP",
 			"fps": 24,
+			"anim": "singUP",
 			"name": "up",
-			"indices": []
+			"indices": {}
 		},
 		{
+			"loop": false,
 			"offsets": [
 				115,
 				6
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singLEFT",
-			"indices": [],
+			"indices": {},
 			"name": "right"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				34,
 				-16
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singRIGHT",
-			"indices": [],
+			"indices": {},
 			"name": "left"
 		},
 		{
@@ -61,10 +152,10 @@
 				112,
 				-150
 			],
-			"anim": "singDOWNmiss",
 			"fps": 24,
+			"anim": "singDOWNmiss",
 			"name": "dMiss",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -72,10 +163,10 @@
 				-13,
 				139
 			],
-			"anim": "singUPmiss",
 			"fps": 24,
+			"anim": "singUPmiss",
 			"name": "uMiss",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -83,10 +174,10 @@
 				115,
 				6
 			],
-			"anim": "singLEFTmiss",
 			"fps": 24,
+			"anim": "singLEFTmiss",
 			"name": "rMiss",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -94,31 +185,10 @@
 				34,
 				-16
 			],
-			"anim": "singRIGHTmiss",
 			"fps": 24,
+			"anim": "singRIGHTmiss",
 			"name": "lMiss",
-			"indices": []
+			"indices": {}
 		}
-	],
-	"vocals_file": "Luigifan",
-	"no_antialiasing": false,
-	"image": "characters/luigifan",
-	"position": [
-		40,
-		120
-	],
-	"healthicon": "luigifan",
-	"flip_x": false,
-	"healthbar_colors": [
-		19,
-		147,
-		130
-	],
-	"camera_position": [
-		80,
-		10
-	],
-	"sing_duration": 4,
-	"scale": 0.9,
-	"_editor_isPlayer": true
+	]
 }

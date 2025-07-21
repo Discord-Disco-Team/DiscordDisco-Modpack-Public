@@ -1,4 +1,95 @@
 {
+	"healthbar_colors": [
+		175,
+		235,
+		151
+	],
+	"position": [
+		130,
+		-30
+	],
+	"noteColors": [
+		[
+			[
+				100,
+				83,
+				24
+			],
+			[
+				255,
+				244,
+				27
+			],
+			[
+				227,
+				200,
+				0
+			]
+		],
+		[
+			[
+				85,
+				49,
+				103
+			],
+			[
+				212,
+				18,
+				255
+			],
+			[
+				170,
+				0,
+				221
+			]
+		],
+		[
+			[
+				44,
+				52,
+				102
+			],
+			[
+				103,
+				9,
+				255
+			],
+			[
+				44,
+				0,
+				202
+			]
+		],
+		[
+			[
+				102,
+				14,
+				13
+			],
+			[
+				255,
+				0,
+				0
+			],
+			[
+				220,
+				0,
+				0
+			]
+		]
+	],
+	"no_antialiasing": false,
+	"scale": 1,
+	"camera_position": [
+		-70,
+		170
+	],
+	"image": "characters/n-chris",
+	"sing_duration": 4,
+	"vocals_file": "Chris",
+	"healthicon": "nitrocorn",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
@@ -6,10 +97,10 @@
 				172,
 				-126
 			],
-			"anim": "singLEFT",
 			"fps": 24,
+			"anim": "singLEFT",
 			"name": "left",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -17,10 +108,10 @@
 				90,
 				-103
 			],
-			"anim": "singRIGHT",
 			"fps": 24,
+			"anim": "singRIGHT",
 			"name": "right",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -28,10 +119,10 @@
 				112,
 				-138
 			],
-			"anim": "singDOWN",
 			"fps": 24,
+			"anim": "singDOWN",
 			"name": "down",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -39,10 +130,10 @@
 				109,
 				-73
 			],
-			"anim": "singUP",
 			"fps": 24,
+			"anim": "singUP",
 			"name": "up",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": true,
@@ -50,31 +141,10 @@
 				180,
 				-70
 			],
-			"anim": "idle",
 			"fps": 24,
+			"anim": "idle",
 			"name": "idle",
-			"indices": []
+			"indices": {}
 		}
-	],
-	"vocals_file": "Chris",
-	"no_antialiasing": false,
-	"image": "characters/n-chris",
-	"position": [
-		130,
-		-30
-	],
-	"healthicon": "nitrocorn",
-	"flip_x": false,
-	"healthbar_colors": [
-		175,
-		235,
-		151
-	],
-	"camera_position": [
-		-70,
-		170
-	],
-	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": false
+	]
 }

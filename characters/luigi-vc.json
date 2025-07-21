@@ -1,36 +1,127 @@
 {
+	"healthbar_colors": [
+		19,
+		147,
+		130
+	],
+	"position": [
+		0,
+		200
+	],
+	"noteColors": [
+		[
+			[
+				51,
+				35,
+				84
+			],
+			[
+				213,
+				190,
+				255
+			],
+			[
+				152,
+				104,
+				248
+			]
+		],
+		[
+			[
+				51,
+				35,
+				84
+			],
+			[
+				213,
+				190,
+				255
+			],
+			[
+				152,
+				104,
+				248
+			]
+		],
+		[
+			[
+				0,
+				71,
+				34
+			],
+			[
+				210,
+				255,
+				213
+			],
+			[
+				0,
+				248,
+				120
+			]
+		],
+		[
+			[
+				0,
+				71,
+				34
+			],
+			[
+				210,
+				255,
+				213
+			],
+			[
+				0,
+				248,
+				120
+			]
+		]
+	],
+	"no_antialiasing": false,
+	"scale": 1,
+	"camera_position": [
+		210,
+		-40
+	],
+	"image": "characters/luigi-vc",
+	"sing_duration": 4,
+	"vocals_file": "",
+	"healthicon": "luigifan",
+	"_editor_isPlayer": false,
+	"flip_x": false,
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				-1,
 				-1
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "idle",
-			"indices": [],
+			"indices": {},
 			"name": "idle"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singDOWN",
-			"indices": [],
+			"indices": {},
 			"name": "down"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"loop": false,
 			"fps": 24,
 			"anim": "singUP",
-			"indices": [],
+			"indices": {},
 			"name": "up"
 		},
 		{
@@ -39,10 +130,10 @@
 				0,
 				0
 			],
-			"anim": "singRIGHT",
 			"fps": 24,
+			"anim": "singRIGHT",
 			"name": "right",
-			"indices": []
+			"indices": {}
 		},
 		{
 			"loop": false,
@@ -50,31 +141,10 @@
 				0,
 				0
 			],
-			"anim": "singLEFT",
 			"fps": 24,
+			"anim": "singLEFT",
 			"name": "left",
-			"indices": []
+			"indices": {}
 		}
-	],
-	"vocals_file": "",
-	"no_antialiasing": false,
-	"image": "characters/luigi-vc",
-	"position": [
-		0,
-		200
-	],
-	"healthicon": "luigifan",
-	"flip_x": false,
-	"healthbar_colors": [
-		19,
-		147,
-		130
-	],
-	"camera_position": [
-		210,
-		-40
-	],
-	"sing_duration": 4,
-	"scale": 1,
-	"_editor_isPlayer": false
+	]
 }
