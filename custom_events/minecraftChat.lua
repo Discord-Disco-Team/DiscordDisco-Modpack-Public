@@ -4,11 +4,13 @@
 local defaultCharacter = 'YourDefaultCharacter'
 local defaultText = 'YourDefaultText'
 
-local ID = 1
+local ID = 0
 local textToWrite = 'hello world!'
 local textCoordX = 0
 local textCoordY = 600
 local newY = 1
+
+luaDebugMode = true;
 
 function estimateTextWidth(text, averageLetterWidth)
     local width = string.len(text) * averageLetterWidth
@@ -58,46 +60,45 @@ function onEvent(name, value1, value2)
         -- set all the shit
         setTextString('mcText' .. ID, textToWrite)
         setTextString('mcTextS' .. ID, textToWrite)
-        runTimer('mcTextTimer', 1.5, 0) -- Fix the timer argument
+        runTimer('mcTextTimer' .. ID, 1.5) -- Fix the timer argument
+
+        debugPrint(ID);
 
         for i = 1, tonumber(ID - 1) do
             -- Calculate the new Y position based on the iteration
             newY = textCoordY - ((36 * (ID - i)) - 3)
             -- Use doTweenY to animate the Y position
-            doTweenY('mcTextS' .. i, 'mcTextS' .. i, newY, 0.001, 'linear')
-            doTweenY('mcText' .. i, 'mcText' .. i, newY, 0.001, 'linear')
-            doTweenY('chatBox' .. i, 'chatBox' .. i, newY, 0.001, 'linear')
-
+            if luaTextExists('mcTextS' .. i) then
+                setProperty('mcTextS' .. i .. '.y', newY);
+            end
+            if luaTextExists('mcText' .. i) then
+                setProperty('mcText' .. i .. '.y', newY);
+            end
+            if luaSpriteExists('chatBox' .. i) then
+                setProperty('chatBox' .. i .. '.y', newY);
+            end
         end
 
     elseif name == 'clearChat' then
         for i = 0, ID do -- Fix the loop range
-            cancelTimer('mcTextTimer')
-            cancelTimer('mcDeleteTimer')
-            if value1 == '' then
-                value1 = 0.5
-            end
-            doTweenAlpha('mcText' .. i, 'mcText' .. i, 0, value1, 'sineIn')
-            doTweenAlpha('mcTextS' .. i, 'mcTextS' .. i, 0, value1, 'sineIn')
-            doTweenAlpha('chatBox' .. i, 'chatBox' .. i, 0, value1, 'sineIn')
+            cancelTimer('mcTextTimer' .. i)
+            runTimer('mcDeleteTimer' .. i, 0.0001)
         end
     end
 end
 
 function onTimerCompleted(tag)
-    if tag == 'mcTextTimer' then
-        for i = 0, ID do -- Fix the loop range
-            doTweenAlpha('mcText' .. i, 'mcText' .. i, 0, 1.5, 'sineIn')
-            doTweenAlpha('mcTextS' .. i, 'mcTextS' .. i, 0, 1.5, 'sineIn')
-            doTweenAlpha('chatBox' .. i, 'chatBox' .. i, 0, 1.5, 'sineIn')
-            runTimer('mcDeleteTimer')
-        end
-    elseif tag == 'mcDeleteTimer' then
-        for i = 0, ID do
-            removeLuaSprite('mcText' .. i, true)
-            removeLuaSprite('mcTextS' .. i, true)
-            removeLuaSprite('chatBox' .. i, true)
-            -- for optimization purposes
-        end
+    if stringStartsWith(tag, 'mcTextTimer') then
+        local i = tonumber(string.sub(tag, string.len('mcTextTimer') + 1));
+        doTweenAlpha('mcText' .. i, 'mcText' .. i, 0, 1.5, 'sineIn')
+        doTweenAlpha('mcTextS' .. i, 'mcTextS' .. i, 0, 1.5, 'sineIn')
+        doTweenAlpha('chatBox' .. i, 'chatBox' .. i, 0, 1.5, 'sineIn')
+        runTimer('mcDeleteTimer' .. i, 1.5)
+    elseif stringStartsWith(tag, 'mcDeleteTimer') then
+        local i = tonumber(string.sub(tag, string.len('mcDeleteTimer') + 1));
+        removeLuaSprite('mcText' .. i, true)
+        removeLuaSprite('mcTextS' .. i, true)
+        removeLuaSprite('chatBox' .. i, true)
+        -- for optimization purposes
     end
 end
