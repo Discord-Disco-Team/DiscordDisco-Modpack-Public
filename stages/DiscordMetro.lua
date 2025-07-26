@@ -25,17 +25,17 @@ function onCreate()
     setLuaSpriteScrollFactor('station', 0.4, 0.4);
     scaleObject('station', 1.0, 1.0);
 
-    makeLuaSprite('tree1', 'DiscordCity/discordMetro-treeA1', -731, -770);
-    setLuaSpriteScrollFactor('tree1', 0.5, 0.5);
+    makeLuaSprite('tree1', 'DiscordCity/discordMetro-treeA1', -831, -670);
+    setLuaSpriteScrollFactor('tree1', 0.6, 0.6);
     scaleObject('tree1', 1.0, 1.0);
 
-    makeLuaSprite('tree2', 'DiscordCity/discordMetro-treeA2', 831, -770);
-    setLuaSpriteScrollFactor('tree2', 0.5, 0.5);
+    makeLuaSprite('tree2', 'DiscordCity/discordMetro-treeA2', 731, -670);
+    setLuaSpriteScrollFactor('tree2', 0.6, 0.6);
     scaleObject('tree2', 1.0, 1.0);
 
-    makeLuaSprite('metro', 'DiscordCity/discordMetro-metroPlace', -1431, -570);
+    makeLuaSprite('metro', 'DiscordCity/discordMetro-metroPlace', -1431, -470);
     setLuaSpriteScrollFactor('metro', 0.7, 0.7);
-    scaleObject('metro', 0.9, 0.9);
+    scaleObject('metro', 0.85, 0.85);
 
     makeLuaSprite('tree3', 'DiscordCity/discordMetro-treeB1', -1541, -670);
     setLuaSpriteScrollFactor('tree3', 0.85, 0.85);
@@ -53,8 +53,8 @@ function onCreate()
     addLuaSprite('back', false);
     addLuaSprite('mid', false);
     addLuaSprite('walls', false);
-    addLuaSprite('glasswalls', false);
     addLuaSprite('station', false);
+    addLuaSprite('glasswalls', false);
     addLuaSprite('tree1', false);
     addLuaSprite('tree2', false);
     addLuaSprite('metro', false);
