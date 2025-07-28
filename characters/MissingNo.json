@@ -1,0 +1,82 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-322,
+				-285
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "idle",
+			"loop": false,
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-322,
+				-285
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "left"
+		},
+		{
+			"offsets": [
+				-322,
+				-285
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "down"
+		},
+		{
+			"offsets": [
+				-322,
+				-285
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singUP",
+			"loop": false,
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-322,
+				-285
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "right"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/missingno",
+	"position": [
+		460,
+		-10
+	],
+	"healthicon": "spirit-pixel",
+	"flip_x": false,
+	"healthbar_colors": [
+		80,
+		100,
+		90
+	],
+	"characterName": "MissingNo",
+	"camera_position": [
+		-370,
+		80
+	],
+	"noteColors": [],
+	"sing_duration": 4,
+	"scale": 6,
+	"_editor_isPlayer": false
+}

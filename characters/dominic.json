@@ -76,7 +76,7 @@
 	"no_antialiasing": false,
 	"image": "characters/dominic",
 	"position": [
-		200,
+		-50,
 		410
 	],
 	"healthicon": "shade",
@@ -88,8 +88,8 @@
 	],
 	"characterName": null,
 	"camera_position": [
-		700,
-		-420
+		600,
+		-520
 	],
 	"noteColors": [],
 	"sing_duration": 6.1,
