@@ -46,7 +46,7 @@ function onStepHit()
         ]])
     end
 
-    if curStep == 1211 then
+    if curStep == 1212 then
         setSpriteShader("vhsrgb", shaderName)
         runHaxeCode([[
             var shader = game.getLuaObject("vhsrgb").shader;
