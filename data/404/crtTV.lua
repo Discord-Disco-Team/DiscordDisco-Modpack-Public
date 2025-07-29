@@ -35,9 +35,24 @@ function onUpdate(elapsed)
     if shadersEnabled == true then
         local time = os.clock()
         setShaderFloat("vhsrgb", "iTime", time)
+    end
+end
 
-        if curStep == 1212 then
-            reloadShader()
-        end
+function onStepHit()
+    if curStep == 1184 then
+        runHaxeCode([[
+            game.camHUD.filters = null;
+            game.camGame.filters = null;
+        ]])
+    end
+
+    if curStep == 1211 then
+        setSpriteShader("vhsrgb", shaderName)
+        runHaxeCode([[
+            var shader = game.getLuaObject("vhsrgb").shader;
+            var filter = new ShaderFilter(shader);
+            game.camHUD.filters = ([filter]);
+            game.camGame.filters = ([filter]);
+        ]])
     end
 end
