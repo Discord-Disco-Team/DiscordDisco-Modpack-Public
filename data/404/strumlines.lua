@@ -1,11 +1,11 @@
 function onCreate()
     OGscroll = getPropertyFromClass('backend.ClientPrefs', 'data.downScroll')
+    setProperty("skipCountdown", true)
 
     if difficultyName == "Basic" then
         setPropertyFromClass('backend.ClientPrefs', 'data.downScroll', false)
         setObjectCamera('uiGroup', "Game")
         setProperty('uiGroup.y', '200')
-        setProperty("skipCountdown", true)
     end
 end
 
