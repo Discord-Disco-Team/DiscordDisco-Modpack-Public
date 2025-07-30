@@ -1,0 +1,5 @@
+Lyrical Genius
+Put lyrics in yo song woo
+
+value1 = (icon name),(text to say)
+value2 = (text color),(length)
