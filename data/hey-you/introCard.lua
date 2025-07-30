@@ -1,5 +1,5 @@
 -- [settings] --
-local composer = "Goid & Fizzy" -- the song's composer
+local composer = "Goid & Furret" -- the song's composer
 local icon = "goid" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
 local disappearBeat = 8 -- the beat on which the card disappears
 local playDiscordSound = true -- set this to false if you dont want the notification sound to play
