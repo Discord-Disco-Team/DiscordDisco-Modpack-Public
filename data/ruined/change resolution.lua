@@ -1,91 +1,64 @@
-local lastWindowPositions = {
-    x = 0,
-    y = 0,
-    width = 0,
-    height = 0,
-    fullscreen = false,
-    maximized = false
-}
+runHaxeCode([[
+	import flixel.FlxCamera;
+	import flixel.FlxCameraFollowStyle;
+	function updateDeadzone(i:Int):Void
+	{
+		var camera:FlxCamera = FlxG.cameras.list[i];
+		switch (camera.style)
+		{
+			case FlxCameraFollowStyle.LOCKON:
+				var w:Float = 0;
+				var h:Float = 0;
+				if (camera.target != null)
+				{
+					w = camera.target.width;
+					h = camera.target.height;
+				}
 
-local widthToSet = 0;
+				camera.deadzone.set((camera.width - w) / 2, (camera.height - h) / 2 - h * 0.25, w, h);
+		}
+	}
+]]);
 
-function onCreatePost()
-    setProperty('canPause', false);
-    lastWindowPositions.x = getPropertyFromClass("openfl.Lib", "application.window.x");
-    lastWindowPositions.y = getPropertyFromClass("openfl.Lib", "application.window.y");
-    lastWindowPositions.width = getPropertyFromClass("openfl.Lib", "application.window.width");
-    lastWindowPositions.height = getPropertyFromClass("openfl.Lib", "application.window.height");
-    lastWindowPositions.fullscreen = getPropertyFromClass("openfl.Lib", "application.window.fullscreen");
-    lastWindowPositions.maximized = getPropertyFromClass("openfl.Lib", "application.window.maximized");
-
-    setPropertyFromClass("openfl.Lib", "application.window.fullscreen", false);
-    setPropertyFromClass("openfl.Lib", "application.window.maximized", false);
-    setPropertyFromClass("openfl.Lib", "application.window.resizable", false);
-
-    widthToSet = 1280 - (170 * 2);
-
-    callMethodFromClass('flixel.FlxG', 'resizeWindow', {1280 - (170 * 2), 720});
-    setPropertyFromClass('lime.app.Application', 'current.window.x', (getPropertyFromClass('flixel.FlxG',
-        'stage.window.display.bounds.width') - (1280 - (170 * 2))) / 2)
-    setPropertyFromClass('lime.app.Application', 'current.window.y',
-        (getPropertyFromClass('flixel.FlxG', 'stage.window.display.bounds.height') - 720) / 2)
-
-    -- callMethodFromClass('flixel.FlxG', 'resizeGame', {1120, 720});
-end
-
-local doCameraStuffsQueue = 2;
-
-function onUpdate()
-    if doCameraStuffsQueue > 0 then
-        callMethodFromClass('flixel.FlxG', 'scaleMode.scale.set', {1, 1});
-
-        for i, value in pairs({'camGame', 'camHUD', 'camOther'}) do
-            setProperty(value .. '.width', widthToSet);
-            runHaxeCode([[
-				game.]] .. value .. [[.onResize();
-			]]);
-        end
-
-        setPropertyFromClass('flixel.FlxG', 'game.x', 0);
-        setPropertyFromClass('flixel.FlxG', 'game.y', 0);
-
-        setProperty('camGame.deadzone.x', (getProperty('camGame.width') - getProperty('camFollow.width')) / 2);
-        setProperty('camGame.deadzone.y', (getProperty('camGame.height') - getProperty('camFollow.height')) / 2 -
-            getProperty('camFollow.height') * 0.25);
-        setProperty('camGame.deadzone.width', getProperty('camFollow.width'));
-        setProperty('camGame.deadzone.height', getProperty('camFollow.height'));
-        doCameraStuffsQueue = doCameraStuffsQueue - 1;
-
-        if doCameraStuffsQueue < 1 then
-            setProperty('canPause', true);
-        end
-    end
-    if getPropertyFromClass("openfl.Lib", "application.window.fullscreen") then
-        setPropertyFromClass("openfl.Lib", "application.window.fullscreen", false);
-        setProperty('canPause', false);
-        doCameraStuffsQueue = 2;
-    end
+function onCreate()
+    changeGameResolution(1280 - (170 * 2), 720);
 end
 
 function onDestroy()
-    revertWindow()
+    changeGameResolution(1280, 720);
 end
 
 function onGameOver()
-    revertWindow()
+    changeGameResolution(1280, 720);
 end
 
-function onEndSong()
-    revertWindow()
-end
+function changeGameResolution(width, height)
+    setPropertyFromClass('flixel.FlxG', 'width', width);
+    setPropertyFromClass('flixel.FlxG', 'height', height);
 
-function revertWindow()
-    widthToSet = 1280;
-    setPropertyFromClass("openfl.Lib", "application.window.x", lastWindowPositions.x);
-    setPropertyFromClass("openfl.Lib", "application.window.y", lastWindowPositions.y);
-    setPropertyFromClass("openfl.Lib", "application.window.width", lastWindowPositions.width);
-    setPropertyFromClass("openfl.Lib", "application.window.height", lastWindowPositions.height);
-    setPropertyFromClass("openfl.Lib", "application.window.fullscreen", lastWindowPositions.fullscreen);
-    setPropertyFromClass("openfl.Lib", "application.window.maximized", lastWindowPositions.maximized);
-    doCameraStuffsQueue = 2;
+    setPropertyFromClass('flixel.FlxG', 'initialWidth', width);
+    setPropertyFromClass('flixel.FlxG', 'initialHeight', height);
+
+    local wasInFullscreen = getPropertyFromClass('flixel.FlxG', 'stage.window.fullscreen');
+    local wasMaximized = getPropertyFromClass('flixel.FlxG', 'stage.window.maximized');
+
+    setPropertyFromClass('flixel.FlxG', 'stage.window.fullscreen', false);
+    setPropertyFromClass('flixel.FlxG', 'stage.window.maximized', false);
+
+    setPropertyFromClass('flixel.FlxG', 'stage.window.x',
+        (getPropertyFromClass('flixel.FlxG', 'stage.window.display.bounds.width') - width) / 2);
+    setPropertyFromClass('flixel.FlxG', 'stage.window.y',
+        (getPropertyFromClass('flixel.FlxG', 'stage.window.display.bounds.height') - height) / 2);
+
+    for i = 0, getPropertyFromClass('flixel.FlxG', 'cameras.list.length') - 1 do
+        setPropertyFromClass('flixel.FlxG', 'cameras.list[' .. i .. '].width', width);
+        setPropertyFromClass('flixel.FlxG', 'cameras.list[' .. i .. '].height', height);
+        runHaxeFunction('updateDeadzone', {i});
+    end
+
+    callMethodFromClass('flixel.FlxG', 'resizeWindow', {width, height});
+    callMethodFromClass('flixel.FlxG', 'resizeGame', {width, height});
+
+    -- setPropertyFromClass('flixel.FlxG', 'stage.window.fullscreen', wasInFullscreen);
+    -- setPropertyFromClass('flixel.FlxG', 'stage.window.maximized', wasMaximized);
 end
