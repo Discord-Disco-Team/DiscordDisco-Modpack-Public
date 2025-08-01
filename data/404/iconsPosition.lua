@@ -5,6 +5,7 @@ end
 
 function onSongStart()
     playSound('Disc_404_DYING', 0, "beepbeep")
+    removeHScript("scripts/catchup.hx")
 end
 
 function onStepHit()
@@ -13,4 +14,20 @@ function onStepHit()
     else
     setSoundVolume("beepbeep", 0)
     end
+end
+
+function onGameOver()
+    stopSound("beepbeep")
+end
+
+function onSongEnd()
+    stopSound("beepbeep")
+end
+
+function onPause()
+    pauseSound("beepbeep")
+end
+
+function onResume()
+    resumeSound("beepbeep")
 end
