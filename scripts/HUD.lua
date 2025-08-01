@@ -94,13 +94,6 @@ local charColors = {
     ['Hurt Note'] = {{'ff0000', '440000', '000000'}}
 }
 
-function onGameOver()
-    setProperty("defaultCamZoom", 0.6)
-    if isAchievementUnlocked('hundreddead') == false and keyJustPressed('reset') == false then
-        addAchievementScore('hundreddead')
-    end
-end
-
 -- function onEndSong()
 -- if misses == 0 and not chartingMode and not practiceMode then
 -- Truefella = true
@@ -233,6 +226,13 @@ end
 function addNoteColors(t, colors)
     noteTypeColors[t] = colors
 end]]
+function onGameOver()
+    setProperty("defaultCamZoom", 0.6)
+    if isAchievementUnlocked('hundreddead') == false and keyJustPressed('reset') == false then
+        addAchievementScore('hundreddead')
+    end
+end
+
 function onCreatePost()
     setTextColor('scoreTxt', getHealthColor('dad'));
     setTextColor('botplayTxt', getHealthColor('dad'));
