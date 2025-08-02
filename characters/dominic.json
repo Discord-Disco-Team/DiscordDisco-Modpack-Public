@@ -1,55 +1,40 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				1222,
 				503
 			],
-			"loop": false,
-			"fps": 12,
 			"anim": "idle",
-			"indices": [],
-			"name": "idle"
+			"fps": 12,
+			"name": "idle",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				1222,
 				503
 			],
-			"loop": false,
-			"fps": 12,
 			"anim": "singLEFT",
+			"fps": 12,
+			"name": "left",
 			"indices": [
 				1,
 				2,
 				0
-			],
-			"name": "left"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				1222,
 				503
 			],
-			"loop": false,
-			"fps": 12,
 			"anim": "singDOWN",
-			"indices": [
-				1,
-				2,
-				0
-			],
-			"name": "down"
-		},
-		{
-			"loop": false,
-			"offsets": [
-				1222,
-				503
-			],
-			"anim": "singRIGHT",
 			"fps": 12,
-			"name": "right",
+			"name": "down",
 			"indices": [
 				1,
 				2,
@@ -61,15 +46,30 @@
 				1222,
 				503
 			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [
+				1,
+				2,
+				0
+			],
+			"name": "right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1222,
+				503
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "up",
 			"indices": [
 				0,
 				2,
 				1
-			],
-			"fps": 12,
-			"anim": "singUP",
-			"loop": false,
-			"name": "up"
+			]
 		}
 	],
 	"vocals_file": "",
@@ -82,11 +82,11 @@
 	"healthicon": "shade",
 	"flip_x": true,
 	"healthbar_colors": [
-		145,
-		33,
-		36
+		224,
+		248,
+		207
 	],
-	"characterName": null,
+	"characterName": "Dominic",
 	"camera_position": [
 		600,
 		-520
