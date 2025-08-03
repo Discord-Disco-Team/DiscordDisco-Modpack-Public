@@ -201,12 +201,15 @@ end
 function onStepHit()
     if curStep == 672 then
         setProperty('camGame.color', 0x85C9FF)
-        --doTweenColor("colortweanthing", 'camGame', '0xFF85C9FF', 10.75, 'linear')
+        setProperty('camHUD.color', 0x85C9FF)
     elseif curStep == 952 then
         setProperty('camGame.color', 0xF785FF);
+        setProperty('camHUD.color', 0xF785FF);
     elseif curStep == 978 then
         setProperty('camGame.color', 0xFF85C6);
+        setProperty('camHUD.color', 0xFF85C6);
     elseif curStep == 978 then
         setProperty('camGame.color', 0xFF8585);
+        setProperty('camHUD.color', 0xFF8585);
     end
 end
