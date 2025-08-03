@@ -54,7 +54,7 @@ end
 
 function onStepHit()
     if curStep == 776 then
-        triggerEvent('Camera Follow Pos', '600', '350')
+        triggerEvent('Camera Follow Pos', '900', '350')
         setProperty('boyfriend.alpha', 0)
         setProperty('dad.alpha', 0)
         addLuaSprite('Black')
@@ -70,6 +70,7 @@ function onStepHit()
     end
 
     if curStep == 1028 then
+        triggerEvent('Camera Follow Pos', '', '')
         doTweenAlpha("tweenthinglol", "health", 1, 0.5, "Linear")
         doTweenAlpha("tweenthing2", "textWarning", 1, 0.5, "Linear")
     end
@@ -89,7 +90,6 @@ function onStepHit()
         removeLuaSprite('BlackCube')
         removeLuaSprite('health')
         removeLuaText('textWarning')
-        triggerEvent('Camera Follow Pos', '', '')
         setProperty('dad.alpha', 1)
         setProperty('health', 1)
         if getProperty("boyfriend.curCharacter") == 'luifann-player' then
