@@ -142,5 +142,6 @@
 	],
 	"sing_duration": 6.1,
 	"scale": 0.75,
-	"_editor_isPlayer": true
+	"_editor_isPlayer": true,
+	"characterName": "Ritz"
 }

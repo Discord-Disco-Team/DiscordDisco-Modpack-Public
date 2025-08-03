@@ -144,5 +144,6 @@
 	],
 	"sing_duration": 4,
 	"scale": 0.4,
-	"_editor_isPlayer": true
+	"_editor_isPlayer": true,
+	"characterName": "Goid"
 }

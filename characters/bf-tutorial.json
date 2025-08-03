@@ -131,5 +131,6 @@
 	],
 	"sing_duration": 6.1,
 	"scale": 1.2,
-	"_editor_isPlayer": true
+	"_editor_isPlayer": true,
+	"characterName": "Boyfriend"
 }
