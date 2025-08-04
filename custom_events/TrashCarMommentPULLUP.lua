@@ -1,11 +1,11 @@
 function onCreate()
-    CarX = -1000
+    CarX = 1500
     CarY = 300
-    CarFlingX = -800
-    CarFlingY = -1000
+    CarFlingX = getProperty("dad.x")
 
     makeLuaSprite('Carlol', 'TrashCar', CarX, CarY)
-    addLuaSprite('Carlol', true)
+    addLuaSprite('Carlol', false)
+    setObjectOrder('Carlol', 15)
 
     makeLuaText('Instructions', 'PRESS SPACE TO PARRY', 0, 450, 550)
     setTextSize('Instructions', 30);
@@ -17,7 +17,6 @@ function onCreate()
     setProperty('whitebg.alpha', 0)
     screenCenter('whitebg', 'xy')
 
-    Zoom = getProperty('defaultCamZoom')
     PlayerX = getProperty("boyfriend.x") - 100
     PlayerY = getProperty("boyfriend.y") - 100
 end
@@ -52,8 +51,6 @@ function onUpdate()
         setProperty('dad.color', FlxColor('BLACK'))
         setProperty('Carlol.color', FlxColor('RED'))
         setProperty('whitebg.alpha', 1)
-        setProperty('defaultCamZoom', 1.5)
-        triggerEvent('Camera Follow Pos', PlayerX + 50, PlayerY)
         runTimer('Parry', 0.5)
         removeLuaText('Instructions', false)
         window = false;
@@ -67,7 +64,6 @@ function onUpdate()
             playSound('Boom', 0.6)
         end
 
-        doTweenAlpha('Car4', 'Carlol', 0, 1, 'QuadInOut')
         setProperty('health', getProperty('health') - 1);
         runTimer('Reset', 1.5)
         cookCheck = false;
@@ -80,9 +76,6 @@ function onUpdate()
         setProperty('gf.color', FlxColor('BLACK'))
         setProperty('dad.color', FlxColor('BLACK'))
         setProperty('Carlol.color', FlxColor('RED'))
-        setProperty('whitebg.alpha', 1)
-        setProperty('defaultCamZoom', 1.5)
-        triggerEvent('Camera Follow Pos', PlayerX + 50, PlayerY)
         runTimer('Parry', 0.5)
         removeLuaText('Instructions', false)
         cookCheck = false;
@@ -92,17 +85,12 @@ end
 function onTimerCompleted(tag)
     if tag == "Parry" then
         playSound('Boom', 0.6)
-        triggerEvent('Camera Follow Pos')
-        setProperty('defaultCamZoom', Zoom)
         setProperty('whitebg.alpha', 0)
         doTweenColor('Lolsilly', 'boyfriend', 'FFFFFF', 0.5, 'QuadInOut', 2)
         doTweenColor('Lolsilly1', 'gf', 'FFFFFF', 0.5, 'QuadInOut', 2)
         doTweenColor('Lolsilly2', 'dad', 'FFFFFF', 0.5, 'QuadInOut', 2)
         doTweenColor('Lolsilly3', 'Carlol', 'FFFFFF', 0.5, 'QuadInOut', 2)
-        doTweenAngle('Car1', 'Carlol', 360, 0.75, 'Linear')
-        doTweenX('Car2', 'Carlol', CarFlingX, 0.75, 'Linear')
-        doTweenY('Car3', 'Carlol', CarFlingY, 0.75, 'Linear')
-        doTweenAlpha('Car4', 'Carlol', 0, 0.75, 'Linear')
+        doTweenX('Car2', 'Carlol', CarFlingX, 0.1, 'Linear')
         runTimer('Reset', 1.5)
     end
 

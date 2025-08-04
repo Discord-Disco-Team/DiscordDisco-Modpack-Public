@@ -10,15 +10,17 @@ function onUpdatePost(elapsed)
 end
 
 function onUpdate()
-    if curStep == 560 then
-        triggerEvent('Change Character', 'dad', 'capycara')
-        setProperty('dad.y', -600)
-        setProperty('dad.alpha', 0)
+    if curStep == 562 then
+        triggerEvent('Play Animation', "bum", "dad")
+        doTweenY('Car', 'dad', -500, 1.2, 'QuadInOut')
+        doTweenX('Car1', 'dad', -2000, 1.2, 'QuadInOut')
+        doTweenAngle('Car3', 'dad', 360, 1.2, 'QuadInOut')
     end
 
     if curStep == 568 then
-        doTweenY('Car', 'dad', Land, 0.5, 'ExpoInOut')
-        doTweenAlpha('Car1', 'dad', 1, 0.5, 'ExpoInOut')
+        setProperty('dad.y', Land)
+        triggerEvent('Change Character', 'dad', 'capycara')
+        removeLuaSprite('Carlol')
     end
 
     if curStep == 824 then

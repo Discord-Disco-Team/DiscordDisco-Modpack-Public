@@ -1,48 +1,59 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				-20,
 				102
 			],
-			"indices": [],
-			"fps": 12,
 			"anim": "idle",
-			"loop": false,
-			"name": "Idle"
+			"fps": 12,
+			"name": "Idle",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-20,
 				102
 			],
-			"indices": [],
-			"fps": 12,
 			"anim": "singLEFT",
-			"loop": false,
-			"name": "singLEFT"
+			"fps": 12,
+			"name": "singLEFT",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-20,
 				102
 			],
-			"indices": [],
-			"fps": 12,
 			"anim": "singRIGHT",
-			"loop": false,
-			"name": "singRIGHT"
+			"fps": 12,
+			"name": "singRIGHT",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				-20,
 				102
 			],
-			"indices": [],
-			"fps": 12,
 			"anim": "singUP",
+			"fps": 12,
+			"name": "singUP",
+			"indices": []
+		},
+		{
 			"loop": false,
-			"name": "singUP"
+			"offsets": [
+				-20,
+				102
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "singDOWN",
+			"indices": []
 		},
 		{
 			"offsets": [
@@ -50,10 +61,10 @@
 				102
 			],
 			"indices": [],
-			"fps": 12,
-			"anim": "singDOWN",
+			"fps": 24,
+			"anim": "bum",
 			"loop": false,
-			"name": "singDOWN"
+			"name": "bum"
 		}
 	],
 	"vocals_file": "",
@@ -77,72 +88,24 @@
 	],
 	"noteColors": [
 		[
-			[
-				62,
-				62,
-				83
-			],
-			[
-				162,
-				162,
-				235
-			],
-			[
-				102,
-				102,
-				191
-			]
+			-12698029,
+			-6118677,
+			-10066241
 		],
 		[
-			[
-				62,
-				62,
-				83
-			],
-			[
-				162,
-				162,
-				235
-			],
-			[
-				102,
-				102,
-				191
-			]
+			-12698029,
+			-6118677,
+			-10066241
 		],
 		[
-			[
-				68,
-				68,
-				68
-			],
-			[
-				218,
-				237,
-				253
-			],
-			[
-				122,
-				138,
-				152
-			]
+			-12303292,
+			-2429443,
+			-8746344
 		],
 		[
-			[
-				68,
-				68,
-				68
-			],
-			[
-				218,
-				237,
-				253
-			],
-			[
-				122,
-				138,
-				152
-			]
+			-12303292,
+			-2429443,
+			-8746344
 		]
 	],
 	"sing_duration": 4,
