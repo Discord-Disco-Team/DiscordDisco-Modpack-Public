@@ -22,11 +22,11 @@ function onUpdate()
     end
 
     if curStep == 824 then
-        doTweenX('Car2', 'dad', -1500, 0.5, 'QuadInOut')
+        doTweenX('Car2', 'dad', -2000, 0.5, 'QuadInOut')
     end
 
     if curStep == 831 then
-        triggerEvent('Change Character', 'dad', 'Trash')
+        triggerEvent('Change Character', 'dad', 'Trashboat')
         setProperty('dad.y', ResetY)
         setProperty('dad.x', ResetX)
         setProperty('dad.alpha', 0)

@@ -1,0 +1,151 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-20,
+				102
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "idle",
+			"loop": false,
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				-20,
+				102
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "singLEFT"
+		},
+		{
+			"offsets": [
+				-20,
+				102
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "singRIGHT"
+		},
+		{
+			"offsets": [
+				-20,
+				102
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singUP",
+			"loop": false,
+			"name": "singUP"
+		},
+		{
+			"offsets": [
+				-20,
+				102
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "singDOWN"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/Trashboat",
+	"position": [
+		-140,
+		160
+	],
+	"healthicon": "Trashboat",
+	"flip_x": false,
+	"healthbar_colors": [
+		34,
+		131,
+		21
+	],
+	"characterName": null,
+	"camera_position": [
+		-60,
+		10
+	],
+	"noteColors": [
+		[
+			[
+				62,
+				62,
+				83
+			],
+			[
+				162,
+				162,
+				235
+			],
+			[
+				102,
+				102,
+				191
+			]
+		],
+		[
+			[
+				62,
+				62,
+				83
+			],
+			[
+				162,
+				162,
+				235
+			],
+			[
+				102,
+				102,
+				191
+			]
+		],
+		[
+			[
+				68,
+				68,
+				68
+			],
+			[
+				218,
+				237,
+				253
+			],
+			[
+				122,
+				138,
+				152
+			]
+		],
+		[
+			[
+				68,
+				68,
+				68
+			],
+			[
+				218,
+				237,
+				253
+			],
+			[
+				122,
+				138,
+				152
+			]
+		]
+	],
+	"sing_duration": 4,
+	"scale": 1.2,
+	"_editor_isPlayer": false
+}
