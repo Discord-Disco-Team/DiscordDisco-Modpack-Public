@@ -1,28 +1,29 @@
 Disco Team
 FurretWithATophat::credit-furret::Director / Programmer / Composer / VA / Artist / Certified Loser::https://twitter.com/FurretTophat::4595ff
 Luigifan122::credit-luigi::Co-Director / OG Creator Of DD / Programmer / Charter / Animator / VA / Owner of Luigifan::youtube.com/@Luigifan122::35b851
-Nina.Northen::credit-nina::Co-Director / Programmer / Composer / Artist / Animator / Misty's Hunny::https://twitter.com/NinaNorthenFNF::cb63ff
+Nina.Northen::credit-nina::Co-Director / Programmer / Composer / Artist / Animator::https://twitter.com/NinaNorthenFNF::cb63ff
 
 SE-Ironed::credit-iron::VA / Owner of Ironed::https://twitter.com/SEironed::3affff
 Cornstarch Crusader::credit-chris::VA / Owner of Cornstarch::https://twitter.com/DanteWacky::ffffff
 Trashboat::credit-trash::VA / Owner of Trashboat::::3affff
 Landon::credit-cray::VA / Owner of Cray::::ffffff
 Dabcat::credit-cat::VA / Owner of Dabcat::::3affff
+Dominic::credit-cat::VA / Owner of Dominic::::3affff
 
 Abicus_NULL::credit-abicus::Programmer / Composer / Artist / Animator::https://twitter.com/AnilmkyNikko::ff1566
 Blakkr::credit-blake::Programmer::https://x.com/blakrrlmao::1d9e4a
 Uraysan::credit-uray::Musician / Chromatic Maker::https://twitter.com/uraysan::3755aa
+Cinder::credit-eliza::Musician::https://bsky.app/profile/did:plc:3pusnhclaib4unpne6tjhcnn::ffffff
 Fizzysoda::credit-fizzzy::Musician::https://www.youtube.com/channel/UCGgZuwJaOaiTYkUCZnhbZcw::e8384f
 Bl!ndsxnse::credit-xenon::Musician::https://twitter.com/Xenonirl::501a9b
 Amirz::credit-amirz::Musician::https://twitter.com/IzAybs::64ffc3
 ItzJake::credit-jake::Musician::::35e3de
 Buddy_Meko::credit-meko::Artist / Animator::https://twitter.com/buddy_meko::8146cf
-MissMisty11::credit-misty::Artist / Animator / Nina's Bunny::https://twitter.com/MrMisty11::ffc078
+MissMisty11::credit-misty::Artist / Animator::https://twitter.com/MrMisty11::ffc078
 NiceSuperdash::credit-nice::Moral Support / Artist / Video Editor::https://twitter.com/NiceSuperdashT::9dd9ff
 GoidSliver::credit-goid::Funny Fella / Composer / Artist / Video Maker::https://x.com/GoidSliver::ffffff
 DevilishFox_::credit-devilish::Charter / Programmer::https://twitter.com/DevilishFox82::4f3fc9
 TechnikTil::credit-til::Programmer::https://twitter.com/TechnikTil::ffff00
-Lime_Glitch::credit-lime::BG Artist::https://twitter.com/AzaleaTransfem::ffffff
 Elizabeth::credit-eliza::BG Artist::https://twitter.com/ShatteredS0u1::ffffff
 PlatexReal::credit-platex::Musician::https://twitter.com/platexreal::96d7db
 ScreenTheGoo::credit-screen::Artist / Fella::https://twitter.com/ScreenTheGoo::58e8ff
@@ -30,8 +31,10 @@ AidenDrawzStuff::credit-aiden::Artist::https://x.com/AidenDrawzStuff::0c50d8
 _Alex_::credit-alex::Artist / Animator / Character Designer::https://twitter.com/succeroni11::f9e78c
 Chibi::credit-chibi::Artist / Animator::https://twitter.com/ChibiShibi_::ff8a31
 Jasper::credit-jasp::Girlfriend VA::https://youtube.com/@rosie_was_here_?si=yD5754tX_fZ4tq-a::d80c6f
-Fredeels::credit-freddy::Girlfriend Spriter::https://x.com/fredeels::ce4f28
-lazibones::credit-lazi::Charter::https://x.com/lazibones73::829199
+Fredeels::credit-freddy::Guest Sprite Artist::https://x.com/fredeels::ce4f28
+Paytronis::credit-eliza::Guest Musician::https://twitter.com/Paytronis::ffffff
+SariBasics::credit-eliza::Guest Sprite Artist::https://twitter.com/SariBasics2006::ffffff
+lazibones::credit-lazi::Charter / Super Queer::https://x.com/lazibones73::829199
 
 DD Collaborators
 Middest Crew::credit-none::Team Collab for Midcord::https://gamebanana.com/mods/576975::ffffff
