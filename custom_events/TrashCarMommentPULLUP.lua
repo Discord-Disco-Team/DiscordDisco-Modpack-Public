@@ -29,9 +29,7 @@ function onEvent(n, v1, v2)
             Success = false;
 
             playSound('Honk', 1)
-            if (botPlay == true or noGimmickMode == true) then
             addLuaText('Instructions')
-            end
             doTweenX('Car', 'Carlol', PlayerX, 1, 'QuadInOut', 2)
 
         elseif v1 == "close" then
@@ -59,7 +57,7 @@ function onUpdate()
         Success = true;
     end
 
-    if botPlay == false and noGimmickMode == false and cookCheck == true and Success == false then
+    if botPlay == false and cookCheck == true and Success == false then
         cancelTween('Car')
 
         if Check == nil or Check == '' then
@@ -71,7 +69,7 @@ function onUpdate()
         cookCheck = false;
     end
 
-    if (botPlay == true or noGimmickMode == true) and cookCheck == true then
+    if botPlay == true and cookCheck == true then
         cancelTween('Car')
         doTweenX('CarZoom', 'Carlol', PlayerX, 0.1, 'QuadInOut')
         setProperty('boyfriend.color', FlxColor('BLACK'))
