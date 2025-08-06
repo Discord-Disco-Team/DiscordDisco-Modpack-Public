@@ -1,15 +1,15 @@
 function onCreate()
     for i = 0, getProperty('unspawnNotes.length') - 1 do
         if getPropertyFromGroup('unspawnNotes', i, 'noteType') == 'Bullet Note' then
-            setPropertyFromGroup('unspawnNotes', i, 'texture', 'NOTE_test_assets'); -- Change texture
-            setPropertyFromGroup('unspawnNotes', i, 'hitHealth', '0'); -- Default value is: -0.5, health gained on hit
-            setPropertyFromGroup('unspawnNotes', i, 'missHealth', '500'); -- Default value is: 0.0475, health lost on miss
+            if noGimmickMode == true then
+                setPropertyFromGroup('unspawnNotes', i, 'texture', 'NOTE_test_assets'); -- Change texture
+                setPropertyFromGroup('unspawnNotes', i, 'missHealth', 1);
+            else
+                setPropertyFromGroup('unspawnNotes', i, 'missHealth', 0.0475); -- Change amount of health to take when you miss like a fucking moron
+            end
             setPropertyFromGroup('unspawnNotes', i, 'hitCausesMiss', false);
             setPropertyFromGroup('unspawnNotes', i, 'noAnimation', true);
-
-            if getPropertyFromGroup('unspawnNotes', i, 'mustPress') then -- Doesn't let Dad/Opponent notes get ignored
-                setPropertyFromGroup('unspawnNotes', i, 'ignoreNote', false); -- Miss has no penalties
-            end
+            setPropertyFromGroup('unspawnNotes', i, 'ignoreNote', false);
         end
     end
     -- debugPrint('Script started!')
