@@ -13,7 +13,7 @@ Dominic::credit-cat::VA / Owner of Dominic::::3affff
 Abicus_NULL::credit-abicus::Programmer / Composer / Artist / Animator::https://twitter.com/AnilmkyNikko::ff1566
 Blakkr::credit-blake::Programmer::https://x.com/blakrrlmao::1d9e4a
 Uraysan::credit-uray::Musician / Chromatic Maker::https://twitter.com/uraysan::3755aa
-Cinder::credit-eliza::Musician::https://bsky.app/profile/did:plc:3pusnhclaib4unpne6tjhcnn::ffffff
+CitricCinder::credit-eliza::Musician::https://bsky.app/profile/did:plc:3pusnhclaib4unpne6tjhcnn::ffffff
 Fizzysoda::credit-fizzzy::Musician::https://www.youtube.com/channel/UCGgZuwJaOaiTYkUCZnhbZcw::e8384f
 Bl!ndsxnse::credit-xenon::Musician::https://twitter.com/Xenonirl::501a9b
 Amirz::credit-amirz::Musician::https://twitter.com/IzAybs::64ffc3
