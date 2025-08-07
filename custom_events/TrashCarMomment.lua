@@ -4,7 +4,7 @@ function onCreate()
     CarFlingX = -800
     CarFlingY = -400
 
-    makeLuaSprite('Carlol', 'TrashCar', CarX, CarY)
+    makeLuaSprite('Carlol', 'katamariidle', CarX, CarY)
     addLuaSprite('Carlol', true)
 
     makeLuaText('Instructions', 'PRESS SPACE TO PARRY', 0, 450, 550)

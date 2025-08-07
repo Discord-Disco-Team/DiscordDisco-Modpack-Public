@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Trashboat.png">
+<SubTexture name="Idle0000" x="464" y="1056" width="459" height="479" frameX="-77" frameY="-153" frameWidth="640" frameHeight="640" />
+<SubTexture name="Idle0001" x="1739" y="476" width="427" height="467" frameX="-95" frameY="-165" frameWidth="640" frameHeight="640" />
+<SubTexture name="Idle0002" x="1739" y="943" width="443" height="461" frameX="-88" frameY="-171" frameWidth="640" frameHeight="640" />
+<SubTexture name="Idle0003" x="1739" y="0" width="456" height="476" frameX="-78" frameY="-156" frameWidth="640" frameHeight="640" />
+<SubTexture name="Idle0004" x="0" y="1056" width="464" height="480" frameX="-74" frameY="-152" frameWidth="640" frameHeight="640" />
+<SubTexture name="singLEFT0000" x="0" y="531" width="438" height="525" frameX="-148" frameY="-113" frameWidth="640" frameHeight="640" />
+<SubTexture name="singLEFT0001" x="438" y="531" width="439" height="521" frameX="-148" frameY="-117" frameWidth="640" frameHeight="640" />
+<SubTexture name="singDOWN0000" x="578" y="0" width="613" height="527" frameX="-35" frameY="-115" frameWidth="640" frameHeight="640" />
+<SubTexture name="singDOWN0001" x="0" y="0" width="578" height="531" frameX="-53" frameY="-111" frameWidth="640" frameHeight="640" />
+<SubTexture name="singUP0000" x="923" y="1056" width="488" height="479" frameX="-80" frameY="-151" frameWidth="640" frameHeight="640" />
+<SubTexture name="singUP0001" x="1191" y="491" width="491" height="482" frameX="-83" frameY="-148" frameWidth="640" frameHeight="640" />
+<SubTexture name="singRIGHT0000" x="483" y="1536" width="496" height="458" frameX="-82" frameY="-173" frameWidth="640" frameHeight="640" />
+<SubTexture name="singRIGHT0001" x="0" y="1536" width="483" height="462" frameX="-88" frameY="-169" frameWidth="640" frameHeight="640" />
+<SubTexture name="bum0000" x="1191" y="0" width="548" height="491" frameX="-59" frameY="-112" frameWidth="640" frameHeight="640" />
+</TextureAtlas>
