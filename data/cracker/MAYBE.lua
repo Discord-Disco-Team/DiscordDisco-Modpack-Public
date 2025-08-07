@@ -1,12 +1,10 @@
-function onCreate()
+function onEndSong()
     if isStoryMode then
-        callMethodFromClass("states.PlayState", "storyPlaylist.insert", {1, "Gaylord"});
-    end
-end
-
-function noteMiss()
-    if misses > 10 and isStoryMode then
-        setPropertyFromClass("states.PlayState", "storyPlaylist[1]", "Moderator");
+        if misses > 10 then
+            callMethodFromClass("states.PlayState", "storyPlaylist.insert", {1, "Moderator"});
+        else
+            callMethodFromClass("states.PlayState", "storyPlaylist.insert", {1, "Gaylord"});
+        end
     end
 end
 
