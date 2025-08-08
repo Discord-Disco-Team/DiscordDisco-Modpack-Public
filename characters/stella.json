@@ -1,24 +1,25 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
-				0,
-				0
+				-21,
+				-4
 			],
-			"anim": "Hey",
+			"loop": false,
 			"fps": 24,
-			"name": "hey",
-			"indices": []
+			"anim": "Hey",
+			"indices": [],
+			"name": "hey"
 		},
 		{
+			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "danceLeft",
+			"fps": 24,
+			"name": "idle",
 			"indices": [
 				1,
 				2,
@@ -34,17 +35,17 @@
 				12,
 				13,
 				14
-			],
-			"name": "idle"
+			]
 		},
 		{
+			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "danceRight",
+			"fps": 24,
+			"name": "idle",
 			"indices": [
 				15,
 				16,
@@ -62,18 +63,16 @@
 				28,
 				29,
 				30
-			],
-			"name": "idle"
+			]
 		},
 		{
-			"loop": false,
 			"offsets": [
-				0,
-				0
+				-19,
+				-4
 			],
-			"anim": "Sad",
+			"loop": false,
 			"fps": 24,
-			"name": "sad",
+			"anim": "Sad",
 			"indices": [
 				0,
 				1,
@@ -95,14 +94,15 @@
 				14,
 				14,
 				14
-			]
+			],
+			"name": "sad"
 		}
 	],
 	"vocals_file": "",
 	"no_antialiasing": false,
-	"image": "characters/stella",
+	"image": "characters/stella2",
 	"position": [
-		-70,
+		-50,
 		90
 	],
 	"healthicon": "stellatoriel",
@@ -117,6 +117,6 @@
 		0
 	],
 	"sing_duration": 6.1,
-	"scale": 1,
+	"scale": 1.1,
 	"_editor_isPlayer": false
 }
