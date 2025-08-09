@@ -8,29 +8,33 @@ local discordSoundVolume = 1.0 -- change this to change the notification sound v
 -- [code] --
 
 function onCreate()
-    makeLuaSprite("intro-notifbg", "introCard/notifBG", screenWidth + 200 - (170 * 2), screenHeight - 130)
+    makeLuaSprite("intro-notifbg", "introCard/notifBG", screenWidth + 200, screenHeight - 130)
     setObjectCamera("intro-notifbg", "other")
     addLuaSprite("intro-notifbg", false)
+    setObjectOrder('intro-notifbg', 1)
 
-    makeLuaSprite("intro-icon", "introCard/icons/" .. icon, screenWidth + 200 - (170 * 2), screenHeight - 86)
+    makeLuaSprite("intro-icon", "introCard/icons/" .. icon, screenWidth + 200, screenHeight - 86)
     setObjectCamera("intro-icon", "other")
     updateHitbox("intro-icon")
     addLuaSprite("intro-icon", false)
+    setObjectOrder('intro-icon', 2)
 
-    makeLuaText("intro-composer", composer, 1280, screenWidth - (170 * 2), screenHeight - 77)
+    makeLuaText("intro-composer", composer, 1280, screenWidth, screenHeight - 77)
     setTextSize("intro-composer", 16)
     setObjectCamera("intro-composer", "other")
     setTextAlignment("intro-composer", "left")
     screenCenter("intro-composer", "x")
     addLuaText("intro-composer")
+    setObjectOrder('intro-composer', 3)
 
-    makeLuaText("intro-songname", songName, 1280, screenWidth - (170 * 2), screenHeight - 57)
+    makeLuaText("intro-songname", songName, 1280, screenWidth, screenHeight - 57)
     setTextSize("intro-songname", 16)
     setTextColor("intro-songname", "939393")
     setObjectCamera("intro-songname", "other")
     setTextAlignment("intro-songname", "left")
     screenCenter("intro-songname", "x")
     addLuaText("intro-songname")
+    setObjectOrder('intro-songname', 4)
 end
 
 function onSongStart()
