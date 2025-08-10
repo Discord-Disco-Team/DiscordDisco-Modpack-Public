@@ -10,8 +10,6 @@ local textCoordX = 0
 local textCoordY = 600
 local newY = 1
 
-luaDebugMode = true;
-
 function estimateTextWidth(text, averageLetterWidth)
     local width = string.len(text) * averageLetterWidth
     return width
@@ -61,8 +59,6 @@ function onEvent(name, value1, value2)
         setTextString('mcText' .. ID, textToWrite)
         setTextString('mcTextS' .. ID, textToWrite)
         runTimer('mcTextTimer' .. ID, 1.5) -- Fix the timer argument
-
-        debugPrint(ID);
 
         for i = 1, tonumber(ID - 1) do
             -- Calculate the new Y position based on the iteration

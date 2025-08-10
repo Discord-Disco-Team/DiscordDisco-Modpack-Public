@@ -5279,7 +5279,7 @@
 			]
 		],
 		"player2": "MissingNo",
-		"disableNoteRGB": true,
+		"arrowSkin": "NOTE_assets_GAMEBOY",
 		"gameOverChar": "dd-death",
 		"song": "404",
 		"stage": "PixelZonw",

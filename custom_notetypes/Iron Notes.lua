@@ -9,15 +9,3 @@ function onCreate()
     end
     -- debugPrint('Script started!')
 end
-
-function badNoteHit(id, noteData, noteType, isSustainNote)
-    if noteType == 'Iron Notes' then
-        -- if gameGimmicks == false then
-        setProperty('health', getProperty('health') - 0.5);
-        characterPlayAnim('boyfriend', 'hurt', true);
-        setProperty('boyfriend.specialAnim', true);
-        ghostmisses = ghostmisses + 1;
-        ghostmisses = ghostmisses + 1;
-        -- end
-    end
-end

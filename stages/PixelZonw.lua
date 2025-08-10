@@ -1,20 +1,6 @@
-local backroundRandomEX = 
-{'AlleyBg',
-'antichrisroom',
-'barn',
-'chrisroom',
-'crayroom',
-'feddyland',
-'ironscave',
-'midbg',
-'Scimblstage',
-'ChrisStuff/Room',
-'DiscordCity/discordCity-sky',
-'GenericStage/sky',
-'Minecraft/nether',
-'Minecraft/sunset',
-'NeonStage/Luigisky',
-'SamZone/SamBG'}
+local backroundRandomEX = {'AlleyBg', 'antichrisroom', 'barn', 'chrisroom', 'crayroom', 'feddyland', 'ironscave',
+                           'midbg', 'Scimblstage', 'ChrisStuff/Room', 'DiscordCity/discordCity-sky', 'GenericStage/sky',
+                           'Minecraft/nether', 'Minecraft/sunset', 'NeonStage/Luigisky', 'SamZone/SamBG'}
 
 local barX = 968
 local barY = 800
@@ -88,7 +74,9 @@ function onCreate()
         setObjectOrder('blaxck', 1)
         screenCenter("blaxck")
 
-        makeLuaText('yappin', '-= MASSIVE EPILEPSY WARNING =-\n\nThis song contains a lot of flashing images and rapidly changing UI elements. If you have Epilepsy, please go into the settings and disable the "Enable Flashing Lights" button for your own safety.', 900, 0, 0)
+        makeLuaText('yappin',
+            '-= EXTREME EPILEPSY WARNING =-\n\nThis song contains a lot of flashing images and rapidly changing UI elements. If you have Epilepsy, please go into the settings and disable the "Enable Flashing Lights" button for your own safety.',
+            900, 0, 0)
         setTextFont('yappin', 'vcr.ttf')
         setTextColor('yappin', '0xffffff')
         setTextSize('yappin', 40)
@@ -109,18 +97,14 @@ end
 
 function onCreatePost()
     if difficultyName == "Basic" then
-        for _, obj in ipairs({
-            'scoreTxt', 'timeBar', 'timeBarBG', 'timeTxt', 'healthBar', 'healthBarBG'
-        }) do
+        for _, obj in ipairs({'scoreTxt', 'timeBar', 'timeBarBG', 'timeTxt', 'healthBar', 'healthBarBG'}) do
             if getProperty(obj .. '.visible') ~= nil then
                 setProperty(obj .. '.visible', false)
             end
         end
     end
 
-    for _, obj in ipairs({
-        'iconP1', 'iconP2'
-    }) do
+    for _, obj in ipairs({'iconP1', 'iconP2'}) do
         if getProperty(obj .. '.visible') ~= nil then
             setProperty(obj .. '.visible', false)
         end
@@ -135,19 +119,19 @@ end
 
 function lerpColor(color1, color2, t)
     local function hexToRGB(hex)
-        hex = hex:gsub("#","")
-        return tonumber(hex:sub(1,2),16), tonumber(hex:sub(3,4),16), tonumber(hex:sub(5,6),16)
+        hex = hex:gsub("#", "")
+        return tonumber(hex:sub(1, 2), 16), tonumber(hex:sub(3, 4), 16), tonumber(hex:sub(5, 6), 16)
     end
-    local function rgbToHex(r,g,b)
+    local function rgbToHex(r, g, b)
         return string.format("%02X%02X%02X", r, g, b)
     end
 
-    local r1,g1,b1 = hexToRGB(color1)
-    local r2,g2,b2 = hexToRGB(color2)
+    local r1, g1, b1 = hexToRGB(color1)
+    local r2, g2, b2 = hexToRGB(color2)
     local r = math.floor(r1 + (r2 - r1) * t)
     local g = math.floor(g1 + (g2 - g1) * t)
     local b = math.floor(b1 + (b2 - b1) * t)
-    return rgbToHex(r,g,b)
+    return rgbToHex(r, g, b)
 end
 
 function onUpdatePost(elapsed)
@@ -174,11 +158,11 @@ function onUpdatePost(elapsed)
     if health > 0.25 then
         local t = (health - 0.5) * 2 -- normaliza 0 a 1
         local color = lerpColor(baseColor, "e0f8cf", t)
-        setProperty('customHealthBarFG.color', tonumber("0x"..color))
+        setProperty('customHealthBarFG.color', tonumber("0x" .. color))
     else
         local t = health * 2
         local color = lerpColor("FF0000", baseColor, t)
-        setProperty('customHealthBarFG.color', tonumber("0x"..color))
+        setProperty('customHealthBarFG.color', tonumber("0x" .. color))
     end
 end
 
@@ -191,7 +175,7 @@ end
 
 function onEvent(name)
     if (name == 'NoteXY' or name == 'CameraRotato') and curStep < 1184 and flashingLights == true then
-        loadGraphic('back', "pokemon/back"..getRandomInt(1, 8));
+        loadGraphic('back', "pokemon/back" .. getRandomInt(1, 8));
         setProperty('back.velocity.y', getRandomInt(-60, 60, "0"));
         setProperty('back.velocity.x', getRandomInt(-60, 60, "0"));
         scaleObject('back', 6, 6);

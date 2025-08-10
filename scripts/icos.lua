@@ -5,22 +5,23 @@ end
 local flip = false
 local percent = 50
 function onUpdatePost(e)
-    flip =
-        getProperty('healthBar.flipX') or getProperty('healthBar.angle') == 180 or getProperty('healthBar.scale.x') ==
-            -1
+    if getProperty('healthBar.enabled') then
+        flip = getProperty('healthBar.flipX') or getProperty('healthBar.angle') == 180 or
+                   getProperty('healthBar.scale.x') == -1
 
-    percent = math.lerp(percent, math.max((getProperty('health') * 50), 0), (e * 10))
-    setProperty('healthBar.percent', percent)
-    if percent > 100 then
-        percent = 100
-    end
+        percent = math.lerp(percent, math.max((getProperty('health') * 50), 0), (e * 10))
+        setProperty('healthBar.percent', percent)
+        if percent > 100 then
+            percent = 100
+        end
 
-    local usePer = (flip and percent or remap(percent, 0, 100, 100, 0)) * 0.01
-    local part1 = getProperty('healthBar.x') + ((getProperty('healthBar.width')) * usePer)
+        local usePer = (flip and percent or remap(percent, 0, 100, 100, 0)) * 0.01
+        local part1 = getProperty('healthBar.x') + ((getProperty('healthBar.width')) * usePer)
 
-    for i = 1, 2 do
-        setProperty('iconP' .. i .. '.x', iconParts[flip and ((i % 2) + 1) or i])
-        setProperty('iconP' .. i .. '.flipX', flip)
+        for i = 1, 2 do
+            setProperty('iconP' .. i .. '.x', iconParts[flip and ((i % 2) + 1) or i])
+            setProperty('iconP' .. i .. '.flipX', flip)
+        end
     end
 end
 

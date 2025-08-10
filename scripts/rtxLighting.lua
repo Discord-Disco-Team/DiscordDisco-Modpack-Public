@@ -6,15 +6,19 @@ local sliders = { -- name     val  x   y   wid  hei  min  max  dragging  color
 {'overlayB', 0, 50, 150, 200, 10, 0, 1, false, "0xFF0000FF"},
 {'overlayA', 0, 50, 200, 200, 10, 0, 1, false, "0xFFAAAAAA"},
 
-{'satinR', 0, 300, 50, 200, 10, 0, 1, false, "0xFFFF0000"}, {'satinG', 0, 300, 100, 200, 10, 0, 1, false, "0xFF00FF00"},
+{'satinR', 0, 300, 50, 200, 10, 0, 1, false, "0xFFFF0000"},
+{'satinG', 0, 300, 100, 200, 10, 0, 1, false, "0xFF00FF00"},
 {'satinB', 0, 300, 150, 200, 10, 0, 1, false, "0xFF0000FF"},
-{'satinA', 0, 300, 200, 200, 10, 0, 1, false, "0xFFAAAAAA"}, {'innerR', 0, 550, 50, 200, 10, 0, 1, false, "0xFFFF0000"},
+{'satinA', 0, 300, 200, 200, 10, 0, 1, false, "0xFFAAAAAA"},
+
+{'innerR', 0, 550, 50, 200, 10, 0, 1, false, "0xFFFF0000"},
 {'innerG', 0, 550, 100, 200, 10, 0, 1, false, "0xFF00FF00"},
 {'innerB', 0, 550, 150, 200, 10, 0, 1, false, "0xFF0000FF"},
 {'innerA', 0, 550, 200, 200, 10, 0, 1, false, "0xFFAAAAAA"},
 
 {'innerAngle', 0, 800, 50, 200, 10, 0, 360, false, "0xFFAAAAAA"},
-{'innerDistance', 20, 800, 100, 200, 10, 0, 50, false, "0xFFCCCCCC"}}
+{'innerDistance', 20, 800, 100, 200, 10, 0, 50, false, "0xFFCCCCCC"}
+}
 
 function onCreate()
     if shadersEnabled == false then

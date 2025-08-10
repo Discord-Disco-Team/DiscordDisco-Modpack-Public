@@ -38,7 +38,7 @@ function onCreate()
 end
 
 function onSongStart()
-    doTweenX("intro-tween", "intro-notifbg", screenWidth - 360 - (170 * 2), 0.5, "circOut")
+    doTweenX("intro-tween", "intro-notifbg", screenWidth - 360, 0.5, "circOut")
     if playDiscordSound == true then
         playSound("intro-discord", discordSoundVolume)
     end

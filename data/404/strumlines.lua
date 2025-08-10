@@ -22,7 +22,21 @@ function onSongStart()
 
     for strumLineNotes = 0, 3 do
         setPropertyFromGroup('playerStrums', strumLineNotes, 'downScroll', false)
+        setPropertyFromGroup('playerStrums', strumLineNotes, 'rgbShader.r', getColorFromHex('FF0000'));
+        setPropertyFromGroup('playerStrums', strumLineNotes, 'rgbShader.g', getColorFromHex('00FF00'));
+        setPropertyFromGroup('playerStrums', strumLineNotes, 'rgbShader.b', getColorFromHex('0000FF'));
         setPropertyFromGroup('opponentStrums', strumLineNotes, 'downScroll', true)
+    end
+
+    for i = 0, getProperty('unspawnNotes.length') - 1 do
+        if getProperty('unspawnNotes[' .. i .. '].isSustainNote') then
+            setProperty('unspawnNotes[' .. i .. '].flipY', not getProperty('unspawnNotes[' .. i .. '].mustPress'));
+        end
+        setProperty('unspawnNotes[' .. i .. '].rgbShader.r', getColorFromHex('FF0000'));
+        setProperty('unspawnNotes[' .. i .. '].rgbShader.g', getColorFromHex('00FF00'));
+        setProperty('unspawnNotes[' .. i .. '].rgbShader.b', getColorFromHex('0000FF'));
+        setProperty('unspawnNotes[' .. i .. '].noteSplashData.r', getColorFromHex('306850'));
+        setProperty('unspawnNotes[' .. i .. '].noteSplashData.g', getColorFromHex('87c06c'));
     end
 
     -- *your notes* --

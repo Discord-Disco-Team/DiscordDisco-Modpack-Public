@@ -34,6 +34,19 @@ function onEvent(name)
             for i = 0, 7 do
                 setPropertyFromGroup('playerStrums', i, 'downScroll', true);
             end
+
+            for i = 0, getProperty('notes.length') - 1 do
+                if getProperty('notes.members[' .. i .. '].isSustainNote') then
+                    setProperty('notes.members[' .. i .. '].flipY', true);
+                end
+            end
+
+            for i = 0, getProperty('unspawnNotes.length') - 1 do
+                if getProperty('unspawnNotes[' .. i .. '].isSustainNote') then
+                    setProperty('unspawnNotes[' .. i .. '].flipY', true);
+                end
+            end
+
         elseif ly < 315 then
             local dyl = ly + getRandomInt(-100, 50);
             local uyl = ly + getRandomInt(-100, 50);
@@ -44,6 +57,18 @@ function onEvent(name)
             noteTweenY('NoteMove14', 7, ryl, 0.0001, cubeInOut);
             for i = 0, 7 do
                 setPropertyFromGroup('playerStrums', i, 'downScroll', false);
+            end
+
+            for i = 0, getProperty('notes.length') - 1 do
+                if getProperty('notes.members[' .. i .. '].isSustainNote') then
+                    setProperty('notes.members[' .. i .. '].flipY', false);
+                end
+            end
+
+            for i = 0, getProperty('unspawnNotes.length') - 1 do
+                if getProperty('unspawnNotes[' .. i .. '].isSustainNote') then
+                    setProperty('unspawnNotes[' .. i .. '].flipY', false);
+                end
             end
         end
     end
