@@ -1,0 +1,3 @@
+Value 1: name ("energy" or "bar")
+
+Value 2: time it takes to change

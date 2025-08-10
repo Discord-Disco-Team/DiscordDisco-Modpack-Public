@@ -7,10 +7,25 @@ function onCreatePost()
     --missesLeftHealth = 10
     --maxMissesHealth = 15
 
-    makeLuaSprite('barUseThing', 'bar-default', 0, screenHeight + 10);
+    if getPropertyFromClass('backend.ClientPrefs', 'data.downScroll') == true then
+        BarThingStartY = -115
+        BarThingAngle = 180
+    else
+        BarThingStartY = screenHeight + 10
+        BarThingAngle = 0
+    end
+
+    makeLuaSprite('iconUseThing', 'heartico', 0, BarThingStartY);
+    scaleObject('iconUseThing', 1.7, 1.7);
+    setObjectCamera("iconUseThing", "camHUD")
+    screenCenter("iconUseThing", "x")
+    setProperty('iconUseThing.antialiasing', false)
+
+    makeLuaSprite('barUseThing', 'bar-default', 0, BarThingStartY);
     scaleObject('barUseThing', 1.3, 1.3);
     setObjectCamera("barUseThing", "camHUD")
     screenCenter("barUseThing", "x")
+    setProperty('barUseThing.angle', BarThingAngle)
 
     makeLuaText('barUseText', '0', 100, 0, getProperty('barUseThing.y') + 25);
     setTextSize('barUseText', 40)
@@ -22,21 +37,42 @@ function onCreatePost()
     runHaxeCode([[
         var barUseThing = game.getLuaObject("barUseThing", true);
         var barUseText = game.getLuaObject("barUseText", true);
-        game.uiGroup.insert(game.uiGroup.members.indexOf(game.healthBar) + 1, barUseThing);
-        game.uiGroup.insert(game.uiGroup.members.indexOf(game.healthBar) + 2, barUseText);
+        var iconUseThing = game.getLuaObject("iconUseThing", true);
+        game.uiGroup.insert(game.uiGroup.members.indexOf(game.healthBar) + 1, iconUseThing);
+        game.uiGroup.insert(game.uiGroup.members.indexOf(game.healthBar) + 2, barUseThing);
+        game.uiGroup.insert(game.uiGroup.members.indexOf(game.healthBar) + 3, barUseText);
     ]]);
 end
 
-function _switchHealthStyle(name, time, image)
+function _switchHealthStyle(name, time, image, icon)
+    if getPropertyFromClass('backend.ClientPrefs', 'data.downScroll') == true then
+        BarThingEndY = screenHeight
+        BarTextEndY = BarThingEndY - 45
+        BarIconEndY = BarThingEndY - 115
+    else
+        BarThingEndY = getProperty('barUseThing.height')
+        BarTextEndY = BarThingEndY - 25
+        BarIconEndY = BarThingEndY + 95
+    end
+
+    if image ~= nil or '' then
+        loadGraphic('barUseThing', image)
+        scaleObject('barUseThing', 1.3, 1.3);
+    end
+
+    if icon ~= nil or '' then
+        loadGraphic('iconUseThing', icon)
+        scaleObject('iconUseThing', 1.7, 1.7);
+    end
 
     if name == "energy" then
         setProperty('healthBar.enabled', false);
         doTweenColor('healthBarColorTweenLeft1', 'healthBar.leftBar', 'black', time);
         doTweenColor('healthBarColorTweenRight1', 'healthBar.rightBar', 'black', time);
 
-        doTweenY('energyBarComesIn1', 'barUseThing', screenHeight - getProperty('barUseThing.height'), time, 'cubeInOut');
-        doTweenY('energyBarTextComesIn1', 'barUseText', screenHeight - getProperty('barUseThing.height') + 25, time,
-            'cubeInOut');
+        doTweenY('energyBarComesIn1', 'barUseThing', screenHeight - BarThingEndY, time, 'cubeInOut');
+        doTweenY('energyBarTextComesIn1', 'barUseText', screenHeight - BarTextEndY, time,'cubeInOut');
+        doTweenY('energyBarIconComesIn1', 'iconUseThing', screenHeight - BarIconEndY, time,'cubeInOut');
         oldHealth = getHealth();
 
         doTweenAlpha('energyBarDontNeedIconP1', 'iconP1', 0, time, 'quartInOut');
@@ -49,8 +85,9 @@ function _switchHealthStyle(name, time, image)
         doTweenColor('healthBarColorTweenLeft2', 'healthBar.leftBar', leftColor, time);
         doTweenColor('healthBarColorTweenRight2', 'healthBar.rightBar', rightColor, time);
 
-        doTweenY('energyBarComesIn2', 'barUseThing', screenHeight + 10, time, 'cubeInOut');
-        doTweenY('energyBarTextsComesIn2', 'barUseText', screenHeight + 20, time, 'cubeInOut');
+        doTweenY('energyBarComesIn2', 'barUseThing', BarThingStartY, time, 'cubeInOut');
+        doTweenY('energyBarTextsComesIn2', 'barUseText', BarThingStartY + 10, time, 'cubeInOut');
+        doTweenY('energyBarIconComesIn2', 'iconUseThing', BarThingStartY, time, 'cubeInOut');
 
         doTweenAlpha('normalBarNeedsIconP1', 'iconP1', 1, time, 'quartInOut');
         doTweenAlpha('normalBarNeedsIconP2', 'iconP2', 1, time, 'quartInOut');
@@ -69,14 +106,6 @@ function onUpdate(elapsed)
     if curHealthStyle == 'energy' then
         if getHealth() ~= 1 and HADDIED == false then
         setHealth(1);
-        end
-
-        if getProperty("healthBar.leftBar.color") ~= "0" then
-        setProperty("healthBar.leftBar.color", "FlxColor.BLACK")
-        end
-
-        if getProperty("healthBar.rightBar.color") ~= "0" then
-        setProperty("healthBar.rightBar.color", "FlxColor.BLACK")
         end
 
         setTextString('barUseText', missesLeftHealth)
@@ -99,9 +128,21 @@ function noteMiss()
     end
 end
 
+function onSongStart()
+    if curHealthStyle == 'energy' then
+        if getProperty("healthBar.leftBar.color") ~= "0" then
+        setProperty("healthBar.leftBar.color", "FlxColor.BLACK")
+        end
+
+        if getProperty("healthBar.rightBar.color") ~= "0" then
+        setProperty("healthBar.rightBar.color", "FlxColor.BLACK")
+        end
+    end
+end
+
 runHaxeCode([[
-	createGlobalCallback("switchHealthStyle", function(name:String, time:Float, ?image:String) {
-        parentLua.call("_switchHealthStyle", [name, time, image]);
+	createGlobalCallback("switchHealthStyle", function(name:String, time:Float, ?image:String, ?icon:String) {
+        parentLua.call("_switchHealthStyle", [name, time, image, icon]);
     });
 ]])
 

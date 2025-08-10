@@ -15,6 +15,7 @@ function onEvent(name, value1, value2)
         setTextAlignment('yappin', 'center')
         setObjectCamera("yappin", 'camOther');
         runTimer('lyricalTho', length, 1)
+        setObjectOrder('yappin', 1)
         -- removeLuaText('yappin', true)
 
     end

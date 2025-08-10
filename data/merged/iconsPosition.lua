@@ -6,5 +6,5 @@ end
 function onCreatePost()
     setOnLuas("missesLeftHealth", 15)
     setOnLuas("maxMissesHealth", 25)
-    switchHealthStyle('energy', 0.6);
+    switchHealthStyle('energy', 0.6, '', 'energyico');
 end

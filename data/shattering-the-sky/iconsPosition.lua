@@ -25,6 +25,9 @@ function onCreate()
     scaleObject("Goop", 1.2, 1.2)
     setProperty('Goop.antialiasing', false)
     setScrollFactor("Goop", 0, 0)
+
+    setOnLuas("missesLeftHealth", 20)
+    setOnLuas("maxMissesHealth", 25)
 end
 
 function onStepHit()
