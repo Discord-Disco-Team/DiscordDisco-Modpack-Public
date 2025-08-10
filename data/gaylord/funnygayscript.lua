@@ -3,8 +3,8 @@ function onCreatePost()
         setPropertyFromGroup('strumLineNotes', strumLineNotes, 'visible', false)
     end
 
-    setOnLuas("missesLeftHealth", 10)
-    setOnLuas("maxMissesHealth", 15)
+    setOnLuas("missesLeftHealth", 15)
+    setOnLuas("maxMissesHealth", 20)
     switchHealthStyle('energy', 0.6);
 end
 
