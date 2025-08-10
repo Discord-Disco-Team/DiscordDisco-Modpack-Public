@@ -98,7 +98,8 @@ function _switchHealthStyle(name, time, image, icon)
         end
     end
 
-    curHealthStyle = name;
+    curHealthStyle = name
+    setOnScripts('curHealthStyle', name);
     debugPrint('im being called, so crazy');
 end
 
@@ -112,14 +113,18 @@ function onUpdate(elapsed)
     end
 end
 
-function noteMiss()
+function noteMiss(id, noteData, noteType, isSustainNote)
     if curHealthStyle == 'energy' then
         if missesLeftHealth <= 1 then
             missesLeftHealth = 0
             HADDIED = true
             setHealth(0);
         else
-            missesLeftHealth = missesLeftHealth - 1
+            if noteType == 'Iron Notes' then
+                missesLeftHealth = missesLeftHealth - 3
+            else
+                missesLeftHealth = missesLeftHealth - 1
+            end
         end
 
         cancelTween("fadeawayRED")

@@ -17,9 +17,9 @@ function onStepHit()
         makeGraphic('FearBarBar', getProperty('FearBarBg.width') / 2, getProperty('FearBarBg.height'), 'FFFFFF')
 
         addLuaSprite('FearBarBar', false)
-        doTweenY('fear1', 'FearBarBg', (screenWidth - 80) + 15, 0.6,'cubeInOut');
-        doTweenY('fear2', 'FearBarBar', (screenWidth - 80) + 20, 0.6,'cubeInOut');
-        doTweenY('fear3', 'FearBarImage', screenWidth - 80, 0.6,'cubeInOut');
+        doTweenX('fear1', 'FearBarBg', (screenWidth - 80) + 15, 0.6,'cubeInOut');
+        doTweenX('fear2', 'FearBarBar', (screenWidth - 80) + 20, 0.6,'cubeInOut');
+        doTweenX('fear3', 'FearBarImage', screenWidth - 80, 0.6,'cubeInOut');
     elseif curStep == 1024 then
         removeLuaSprite('FearBarImage')
         removeLuaSprite('FearBarBg')
@@ -35,14 +35,14 @@ function onUpdate()
             if currentBarPorcent >= 0.965 then
                 setProperty('health', health - 500);
             else
-                currentBarPorcent = currentBarPorcent + 0.025
+                currentBarPorcent = currentBarPorcent + 0.15
             end
         end
 
         if steelSoulMode == true then
-            currentBarPorcent = currentBarPorcent - 0.0004
+            currentBarPorcent = currentBarPorcent - 0.001
         else
-            currentBarPorcent = currentBarPorcent - 0.0002
+            currentBarPorcent = currentBarPorcent - 0.0005
         end
 
         if currentBarPorcent > 1 then

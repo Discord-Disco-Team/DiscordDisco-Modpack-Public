@@ -23,15 +23,15 @@ end
 -- isSustainNote: If it's a hold note, can be either true or false
 function noteMiss(id, noteData, noteType, isSustainNote)
     if noteType == 'Ban Notes' then
-        -- if gameGimmicks == false then
-        if steelSoulMode == true then
-            setProperty('health', getProperty('health') - 1);
-        else
-            setProperty('health', getProperty('health') - 0.5);
+        if curHealthStyle ~= 'energy' then
+            if steelSoulMode == true then
+                setProperty('health', getProperty('health') - 1);
+            else
+                setProperty('health', getProperty('health') - 0.5);
+            end
+            characterPlayAnim('boyfriend', 'hurt', true);
+            setProperty('boyfriend.specialAnim', true);
+            ghostmisses = ghostmisses + 1;
         end
-        characterPlayAnim('boyfriend', 'hurt', true);
-        setProperty('boyfriend.specialAnim', true);
-        ghostmisses = ghostmisses + 1;
-        -- end
     end
 end

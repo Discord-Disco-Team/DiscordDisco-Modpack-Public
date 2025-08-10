@@ -64,7 +64,7 @@ function onUpdate()
             playSound('Boom', 0.6)
         end
 
-        setProperty('health', getProperty('health') - 1);
+        setProperty('health', -5);
         runTimer('Reset', 1.5)
         cookCheck = false;
     end
