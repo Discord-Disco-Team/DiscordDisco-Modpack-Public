@@ -71,6 +71,14 @@ function onUpdate(elapsed)
         setHealth(1);
         end
 
+        if getProperty("healthBar.leftBar.color") ~= "0" then
+        setProperty("healthBar.leftBar.color", "FlxColor.BLACK")
+        end
+
+        if getProperty("healthBar.rightBar.color") ~= "0" then
+        setProperty("healthBar.rightBar.color", "FlxColor.BLACK")
+        end
+
         setTextString('barUseText', missesLeftHealth)
     end
 end
