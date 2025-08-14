@@ -4,8 +4,8 @@ local curHealthStyle = nil;
 local oldHealth = nil;
 
 function onCreatePost()
-    --missesLeftHealth = 10
-    --maxMissesHealth = 15
+    -- missesLeftHealth = 10
+    -- maxMissesHealth = 15
 
     if getPropertyFromClass('backend.ClientPrefs', 'data.downScroll') == true then
         BarThingStartY = -115
@@ -71,8 +71,8 @@ function _switchHealthStyle(name, time, image, icon)
         doTweenColor('healthBarColorTweenRight1', 'healthBar.rightBar', 'black', time);
 
         doTweenY('energyBarComesIn1', 'barUseThing', screenHeight - BarThingEndY, time, 'cubeInOut');
-        doTweenY('energyBarTextComesIn1', 'barUseText', screenHeight - BarTextEndY, time,'cubeInOut');
-        doTweenY('energyBarIconComesIn1', 'iconUseThing', screenHeight - BarIconEndY, time,'cubeInOut');
+        doTweenY('energyBarTextComesIn1', 'barUseText', screenHeight - BarTextEndY, time, 'cubeInOut');
+        doTweenY('energyBarIconComesIn1', 'iconUseThing', screenHeight - BarIconEndY, time, 'cubeInOut');
         oldHealth = getHealth();
 
         doTweenAlpha('energyBarDontNeedIconP1', 'iconP1', 0, time, 'quartInOut');
@@ -100,13 +100,12 @@ function _switchHealthStyle(name, time, image, icon)
 
     curHealthStyle = name
     setOnScripts('curHealthStyle', name);
-    debugPrint('im being called, so crazy');
 end
 
 function onUpdate(elapsed)
     if curHealthStyle == 'energy' then
         if getHealth() ~= 1 and HADDIED == false then
-        setHealth(1);
+            setHealth(1);
         end
 
         setTextString('barUseText', missesLeftHealth)
@@ -136,11 +135,11 @@ end
 function onSongStart()
     if curHealthStyle == 'energy' then
         if getProperty("healthBar.leftBar.color") ~= "0" then
-        setProperty("healthBar.leftBar.color", "FlxColor.BLACK")
+            setProperty("healthBar.leftBar.color", "FlxColor.BLACK")
         end
 
         if getProperty("healthBar.rightBar.color") ~= "0" then
-        setProperty("healthBar.rightBar.color", "FlxColor.BLACK")
+            setProperty("healthBar.rightBar.color", "FlxColor.BLACK")
         end
     end
 end
