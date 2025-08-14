@@ -1,9 +1,6 @@
--- [settings] --
--- put your videoname here to cache it
--- example: {'videoname','videoname2'}
--- or leave it like that if you do not want to cache it.
-local composer = "Nina.Northen & FizzySoda" -- the song's composer
-local icon = "sodanina" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
+
+local composer = "Nina.Northen" -- the song's composer
+local icon = "nina" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
 local disappearBeat = 172 -- the beat on which the card disappears
 local playDiscordSound = true -- set this to false if you dont want the notification sound to play
 local discordSoundVolume = 1.0 -- change this to change the notification sound volume
@@ -40,15 +37,12 @@ function onCreate()
     setObjectOrder('intro-songname', 4)
 end
 
-function onStepHit()
-    if curStep == 656 then
-        doTweenX("intro-tween", "intro-notifbg", screenWidth - 360, 0.5, "circOut")
-        if playDiscordSound == true then
-            playSound("intro-discord", discordSoundVolume)
-        end
+function onSongStart()
+    doTweenX("intro-tween", "intro-notifbg", screenWidth - 360, 0.5, "circOut")
+    if playDiscordSound == true then
+        playSound("intro-discord", discordSoundVolume)
     end
 end
-
 function onUpdate(elapsed)
     setProperty("intro-icon.x", getProperty("intro-notifbg.x") + 17)
     setProperty("intro-composer.x", getProperty("intro-notifbg.x") + 89)

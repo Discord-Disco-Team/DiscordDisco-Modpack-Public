@@ -1,6 +1,6 @@
 function onCreate()
     -- background shit
-    if songPath == "moderator" then
+    if songPath == "moderator" or songPath == "moderator-nitro" then
         makeLuaSprite('outside', 'ChrisStuff/outsideSunset', -500, -310);
         setLuaSpriteScrollFactor('outside', 1.08, 1.0);
         scaleObject('outside', 1.1, 1.1);
