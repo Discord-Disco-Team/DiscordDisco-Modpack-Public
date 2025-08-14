@@ -127,7 +127,7 @@ function noteMiss(id, noteData, noteType, isSustainNote)
         end
 
         cancelTween("fadeawayRED")
-        setProperty('barUseText.color', '0xFF8787')
+        setTextColor('barUseText', 'FF8787');
         doTweenColor("fadeawayRED", "barUseText", 'white', 0.2, 'QuadOut')
     end
 end
