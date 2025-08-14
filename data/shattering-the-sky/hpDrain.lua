@@ -1,4 +1,4 @@
-local currentBarPorcent = 0.5
+local currentBarPorcent = 0.75
 
 function onStepHit()
     if curStep == 896 then

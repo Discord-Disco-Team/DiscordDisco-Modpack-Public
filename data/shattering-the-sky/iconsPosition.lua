@@ -13,6 +13,8 @@ function onBeatHit()
 end
 
 function onCreate()
+    setProperty("skipCountdown", true)
+
     toggleWindowTransparency(false)
     if downscroll == true then
         useY = -197
@@ -50,6 +52,11 @@ function onStepHit()
 end
 
 function onUpdate()
+    if curStep < 245 and keyJustPressed('alt_act') then
+        setPropertyFromClass('states.PlayState', 'startOnTime', 19500) 
+        restartSong(true)
+    end
+
     if curStep > 1536 then
         for notesLength = 0, getProperty('notes.length') do
             if getPropertyFromGroup('notes', notesLength, 'hitHealth') > 0 and getProperty('health') > 1 then

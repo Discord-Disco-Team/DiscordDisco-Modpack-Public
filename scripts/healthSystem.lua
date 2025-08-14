@@ -45,16 +45,6 @@ function onCreatePost()
 end
 
 function _switchHealthStyle(name, time, image, icon)
-    if getPropertyFromClass('backend.ClientPrefs', 'data.downScroll') == true then
-        BarThingEndY = screenHeight
-        BarTextEndY = BarThingEndY - 45
-        BarIconEndY = BarThingEndY - 115
-    else
-        BarThingEndY = getProperty('barUseThing.height')
-        BarTextEndY = BarThingEndY - 25
-        BarIconEndY = BarThingEndY + 95
-    end
-
     if image ~= nil or '' then
         loadGraphic('barUseThing', image)
         scaleObject('barUseThing', 1.3, 1.3);
@@ -63,6 +53,16 @@ function _switchHealthStyle(name, time, image, icon)
     if icon ~= nil or '' then
         loadGraphic('iconUseThing', icon)
         scaleObject('iconUseThing', 1.7, 1.7);
+    end
+    
+    if getPropertyFromClass('backend.ClientPrefs', 'data.downScroll') == true then
+        BarThingEndY = screenHeight
+        BarTextEndY = screenHeight - 45
+        BarIconEndY = screenHeight - 115
+    else
+        BarThingEndY = getProperty('barUseThing.height')
+        BarTextEndY = getProperty('barUseThing.height') - 25
+        BarIconEndY = getProperty('barUseThing.height') + 95
     end
 
     if name == "energy" then
