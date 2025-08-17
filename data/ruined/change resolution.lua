@@ -32,6 +32,10 @@ function onGameOver()
     changeGameResolution(1280, 720);
 end
 
+function onEndSong()
+    changeGameResolution(1280, 720);
+end
+
 function changeGameResolution(width, height)
     setPropertyFromClass('flixel.FlxG', 'width', width);
     setPropertyFromClass('flixel.FlxG', 'height', height);
