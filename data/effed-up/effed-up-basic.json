@@ -10490,6 +10490,7 @@
 		"stage": "lotuszone",
 		"validScore": true,
 		"bpm": 172,
-		"speed": 2.8
+		"speed": 2.8,
+		"gameOverChar": "dd-death"
 	}
 }

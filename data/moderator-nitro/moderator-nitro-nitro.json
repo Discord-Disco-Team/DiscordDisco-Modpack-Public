@@ -5793,6 +5793,7 @@
 		"stage": "CornRoomNew",
 		"validScore": true,
 		"bpm": 168,
-		"speed": 2.9
+		"speed": 2.9,
+		"gameOverChar": "dd-death"
 	}
 }

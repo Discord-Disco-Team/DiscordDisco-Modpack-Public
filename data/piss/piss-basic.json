@@ -3458,6 +3458,7 @@
 		"needsVoices": true,
 		"stage": "Scramblestage",
 		"speed": 2.7,
-		"bpm": 185.3
+		"bpm": 185.3,
+		"gameOverChar": "dd-death"
 	}
 }

@@ -5350,6 +5350,7 @@
 		"needsVoices": true,
 		"stage": "Barn",
 		"speed": 2.9,
-		"bpm": 180
+		"bpm": 180,
+		"gameOverChar": "dd-death"
 	}
 }

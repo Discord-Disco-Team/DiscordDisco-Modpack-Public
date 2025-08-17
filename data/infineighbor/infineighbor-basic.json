@@ -10669,6 +10669,7 @@
 		"needsVoices": true,
 		"stage": "bonus",
 		"bpm": 220,
-		"speed": 3
+		"speed": 3,
+		"gameOverChar": "dd-death"
 	}
 }

@@ -9105,6 +9105,7 @@
 		"needsVoices": true,
 		"stage": "Shattering",
 		"speed": 3.1,
-		"bpm": 193
+		"bpm": 193,
+		"gameOverChar": "dd-death"
 	}
 }

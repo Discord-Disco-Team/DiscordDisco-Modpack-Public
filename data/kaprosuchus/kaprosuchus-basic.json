@@ -5083,6 +5083,7 @@
 		"needsVoices": true,
 		"stage": "kapland",
 		"speed": 2.7,
-		"bpm": 180
+		"bpm": 180,
+		"gameOverChar": "dd-death"
 	}
 }

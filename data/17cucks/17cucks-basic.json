@@ -6054,6 +6054,7 @@
 		"arrowSkin": "",
 		"needsVoices": true,
 		"speed": 2.6,
-		"bpm": 188
+		"bpm": 188,
+		"gameOverChar": "dd-death"
 	}
 }

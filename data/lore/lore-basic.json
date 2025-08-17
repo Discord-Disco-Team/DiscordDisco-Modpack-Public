@@ -9332,6 +9332,7 @@
 		"stage": "stage",
 		"arrowSkin": "",
 		"speed": 3,
-		"bpm": 210
+		"bpm": 210,
+		"gameOverChar": "dd-death"
 	}
 }

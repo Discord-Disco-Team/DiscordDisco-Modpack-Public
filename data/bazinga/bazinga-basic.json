@@ -4586,6 +4586,7 @@
 		"stage": "luigiStageLUIPLAYER",
 		"validScore": true,
 		"speed": 2.3,
-		"bpm": 155
+		"bpm": 155,
+		"gameOverChar": "dd-death"
 	}
 }

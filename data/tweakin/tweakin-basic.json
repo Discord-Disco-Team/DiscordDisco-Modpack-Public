@@ -6619,6 +6619,7 @@
 		"stage": "DiscordMetro",
 		"needsVoices": true,
 		"bpm": 179,
-		"speed": 3
+		"speed": 3,
+		"gameOverChar": "dd-death"
 	}
 }

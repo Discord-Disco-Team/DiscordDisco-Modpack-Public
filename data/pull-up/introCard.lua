@@ -1,7 +1,7 @@
 
 local composer = "Nina.Northen" -- the song's composer
 local icon = "nina" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
-local disappearBeat = 172 -- the beat on which the card disappears
+local disappearBeat = 8 -- the beat on which the card disappears
 local playDiscordSound = true -- set this to false if you dont want the notification sound to play
 local discordSoundVolume = 1.0 -- change this to change the notification sound volume
 
@@ -43,6 +43,7 @@ function onSongStart()
         playSound("intro-discord", discordSoundVolume)
     end
 end
+
 function onUpdate(elapsed)
     setProperty("intro-icon.x", getProperty("intro-notifbg.x") + 17)
     setProperty("intro-composer.x", getProperty("intro-notifbg.x") + 89)

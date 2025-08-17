@@ -7437,6 +7437,7 @@
 		"stage": "crayroomLOL",
 		"validScore": true,
 		"speed": 2.7,
-		"bpm": 135
+		"bpm": 135,
+		"gameOverChar": "dd-death"
 	}
 }

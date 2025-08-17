@@ -3824,6 +3824,7 @@
 		"stage": "DiscordCitty",
 		"validScore": true,
 		"speed": 2.2,
-		"bpm": 163
+		"bpm": 163,
+		"gameOverChar": "dd-death"
 	}
 }

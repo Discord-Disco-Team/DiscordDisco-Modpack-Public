@@ -3187,6 +3187,7 @@
 		"needsVoices": true,
 		"stage": "17buck",
 		"speed": 3.1,
-		"bpm": 154
+		"bpm": 154,
+		"gameOverChar": "dd-death"
 	}
 }

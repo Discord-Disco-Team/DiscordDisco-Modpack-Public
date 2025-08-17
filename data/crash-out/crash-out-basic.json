@@ -6973,6 +6973,7 @@
 		"needsVoices": true,
 		"stage": "DiscordMetro",
 		"speed": 3,
-		"bpm": 180
+		"bpm": 180,
+		"gameOverChar": "dd-death"
 	}
 }

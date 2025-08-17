@@ -5941,6 +5941,7 @@
 		"needsVoices": true,
 		"stage": "alleysam",
 		"bpm": 187,
-		"speed": 2.8
+		"speed": 2.8,
+		"gameOverChar": "dd-death"
 	}
 }

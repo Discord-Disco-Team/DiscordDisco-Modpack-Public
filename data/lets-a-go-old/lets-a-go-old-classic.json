@@ -5080,6 +5080,7 @@
 		"needsVoices": true,
 		"stage": "OLDneonsunset",
 		"bpm": 110,
-		"speed": 2.4
+		"speed": 2.4,
+		"gameOverChar": "dd-death"
 	}
 }

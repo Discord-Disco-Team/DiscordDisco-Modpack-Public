@@ -5889,6 +5889,7 @@
 		"needsVoices": true,
 		"stage": "CornRoomNew",
 		"bpm": 140,
-		"speed": 2.8
+		"speed": 2.8,
+		"gameOverChar": "dd-death"
 	}
 }

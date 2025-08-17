@@ -4448,6 +4448,7 @@
 		"validScore": true,
 		"needsVoices": true,
 		"bpm": 145,
-		"speed": 2.6
+		"speed": 2.6,
+		"gameOverChar": "dd-death"
 	}
 }

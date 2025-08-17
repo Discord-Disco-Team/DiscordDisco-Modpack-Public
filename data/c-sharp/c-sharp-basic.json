@@ -3377,6 +3377,7 @@
 		"needsVoices": true,
 		"stage": "Alley",
 		"bpm": 140,
-		"speed": 2.5
+		"speed": 2.5,
+		"gameOverChar": "dd-death"
 	}
 }

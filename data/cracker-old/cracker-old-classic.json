@@ -4347,6 +4347,7 @@
 		"validScore": true,
 		"stage": "OLDchrisroom",
 		"bpm": 140,
-		"speed": 2.6
+		"speed": 2.6,
+		"gameOverChar": "dd-death"
 	}
 }

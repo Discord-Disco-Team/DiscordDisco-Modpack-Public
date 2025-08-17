@@ -5213,6 +5213,7 @@
 		"needsVoices": true,
 		"stage": "OLDchrisroom",
 		"speed": 3,
-		"bpm": 179
+		"bpm": 179,
+		"gameOverChar": "dd-death"
 	}
 }

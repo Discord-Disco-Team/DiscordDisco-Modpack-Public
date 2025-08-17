@@ -4900,6 +4900,7 @@
 		"stage": "Alley",
 		"validScore": true,
 		"bpm": 130,
-		"speed": 2.7
+		"speed": 2.7,
+		"gameOverChar": "dd-death"
 	}
 }

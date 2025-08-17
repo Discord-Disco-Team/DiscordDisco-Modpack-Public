@@ -5181,6 +5181,7 @@
 		"sections": 0,
 		"needsVoices": true,
 		"speed": 2.8,
-		"bpm": 149
+		"bpm": 149,
+		"gameOverChar": "dd-death"
 	}
 }
