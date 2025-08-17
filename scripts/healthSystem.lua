@@ -34,6 +34,10 @@ function onCreatePost()
     screenCenter("barUseText", "x")
     setProperty('barUseText.antialiasing', false)
 
+    setProperty('barUseThing.visible', false);
+    setProperty('barUseText.visible', false);
+    setProperty('iconUseThing.visible', false);
+
     runHaxeCode([[
         var barUseThing = game.getLuaObject("barUseThing", true);
         var barUseText = game.getLuaObject("barUseText", true);
@@ -66,9 +70,14 @@ function _switchHealthStyle(name, time, image, icon)
     end
 
     if name == "energy" then
+        cancelTimer("Thing")
         setProperty('healthBar.enabled', false);
         doTweenColor('healthBarColorTweenLeft1', 'healthBar.leftBar', 'black', time);
         doTweenColor('healthBarColorTweenRight1', 'healthBar.rightBar', 'black', time);
+
+        setProperty('barUseThing.visible', true);
+        setProperty('barUseText.visible', true);
+        setProperty('iconUseThing.visible', true);
 
         doTweenY('energyBarComesIn1', 'barUseThing', screenHeight - BarThingEndY, time, 'cubeInOut');
         doTweenY('energyBarTextComesIn1', 'barUseText', screenHeight - BarTextEndY, time, 'cubeInOut');
@@ -88,6 +97,8 @@ function _switchHealthStyle(name, time, image, icon)
         doTweenY('energyBarComesIn2', 'barUseThing', BarThingStartY, time, 'cubeInOut');
         doTweenY('energyBarTextsComesIn2', 'barUseText', BarThingStartY + 10, time, 'cubeInOut');
         doTweenY('energyBarIconComesIn2', 'iconUseThing', BarThingStartY, time, 'cubeInOut');
+
+        runTimer("Thing", time)
 
         doTweenAlpha('normalBarNeedsIconP1', 'iconP1', 1, time, 'quartInOut');
         doTweenAlpha('normalBarNeedsIconP2', 'iconP2', 1, time, 'quartInOut');
@@ -109,6 +120,14 @@ function onUpdate(elapsed)
         end
 
         setTextString('barUseText', missesLeftHealth)
+    end
+end
+
+function onTimerCompleted(tag)
+    if tag == "Thing" then
+        setProperty('barUseThing.visible', false);
+        setProperty('barUseText.visible', false);
+        setProperty('iconUseThing.visible', false);
     end
 end
 
