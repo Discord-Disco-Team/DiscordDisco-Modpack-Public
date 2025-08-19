@@ -3,7 +3,7 @@ function onEvent(name, value1, value2)
     string = (value1)
     local var
     length = tonumber(0 + value2)
-    if name == "artlyrics" then
+    if name == "bflyrics" then
 
         makeLuaText('captions', 'Lyrics go here', 1000, 150, 500)
         setTextString('captions', '' .. string)
@@ -15,7 +15,7 @@ function onEvent(name, value1, value2)
         setTextAlignment('captions', 'center')
         runTimer('lyricalTho', length, 1)
         -- removeLuaText('captions', true)
-        makeLuaSprite('image', 'BF', 570, 365, 500);
+        makeLuaSprite('image', 'lyricicons/BF', 570, 365, 500);
         addLuaSprite('image', true);
         setObjectCamera('image', 'other');
     end
