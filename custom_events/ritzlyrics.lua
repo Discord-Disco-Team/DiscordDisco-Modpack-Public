@@ -8,7 +8,7 @@ function onEvent(name, value1, value2)
         makeLuaText('captions', 'Lyrics go here', 1000, 150, 500)
         setTextString('captions', '' .. string)
         setTextFont('captions', 'vcr.ttf')
-        setTextColor('captions', '0x0abaff')
+        setTextColor('captions', '0xfe8e1e')
         setTextSize('captions', 30);
         addLuaText('captions')
         setObjectCamera('captions', 'other');
