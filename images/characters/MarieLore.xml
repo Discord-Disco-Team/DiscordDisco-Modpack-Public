@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TextureAtlas imagePath="ChrisLore.png">
+<TextureAtlas imagePath="MarieLore.png">
 	<!-- Created with Adobe Animate version 22.0.0.93 -->
 	<!-- http://www.adobe.com/products/animate.html -->
 	<SubTexture name="down 20000" x="0" y="0" width="630" height="152" frameX="-86" frameY="-376" frameWidth="821" frameHeight="528"/>

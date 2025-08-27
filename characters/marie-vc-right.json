@@ -2,11 +2,11 @@
 	"healthbar_colors": [
 		255,
 		218,
-		91
+		71
 	],
 	"position": [
-		250,
-		30
+		580,
+		200
 	],
 	"noteColors": [
 		[
@@ -78,24 +78,35 @@
 			]
 		]
 	],
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"scale": 1,
 	"camera_position": [
-		230,
-		50
+		-440,
+		-40
 	],
-	"image": "characters/chris",
+	"image": "characters/marie-vc",
 	"sing_duration": 4,
 	"vocals_file": "",
-	"healthicon": "corn",
-	"_editor_isPlayer": true,
-	"flip_x": false,
+	"healthicon": "cornnormal",
+	"_editor_isPlayer": false,
+	"flip_x": true,
 	"animations": [
 		{
 			"loop": false,
 			"offsets": [
-				254,
-				-80
+				0,
+				-1
+			],
+			"fps": 24,
+			"anim": "idle",
+			"name": "idle",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
@@ -105,19 +116,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				315,
-				-68
-			],
-			"fps": 24,
-			"anim": "singLEFT",
-			"name": "right",
-			"indices": {}
-		},
-		{
-			"loop": false,
-			"offsets": [
-				179,
-				-90
+				0,
+				0
 			],
 			"fps": 24,
 			"anim": "singDOWN",
@@ -127,8 +127,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				154,
-				-74
+				0,
+				0
 			],
 			"fps": 24,
 			"anim": "singUP",
@@ -138,14 +138,13 @@
 		{
 			"loop": false,
 			"offsets": [
-				179,
-				-68
+				0,
+				0
 			],
 			"fps": 24,
-			"anim": "idle",
-			"name": "idle",
+			"anim": "singLEFT",
+			"name": "right",
 			"indices": {}
 		}
-	],
-	"characterName": "Marie"
+	]
 }

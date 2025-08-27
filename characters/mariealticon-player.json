@@ -2,11 +2,11 @@
 	"healthbar_colors": [
 		255,
 		218,
-		71
+		91
 	],
 	"position": [
-		900,
-		50
+		250,
+		30
 	],
 	"noteColors": [
 		[
@@ -81,21 +81,21 @@
 	"no_antialiasing": false,
 	"scale": 1,
 	"camera_position": [
-		-400,
+		230,
 		50
 	],
-	"image": "characters/chris",
+	"image": "characters/marie",
 	"sing_duration": 4,
 	"vocals_file": "",
 	"healthicon": "corn",
-	"_editor_isPlayer": false,
-	"flip_x": true,
+	"_editor_isPlayer": true,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
 			"offsets": [
-				245,
-				-86
+				254,
+				-80
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
@@ -105,8 +105,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				310,
-				-70
+				315,
+				-68
 			],
 			"fps": 24,
 			"anim": "singLEFT",
@@ -116,8 +116,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				180,
-				-92
+				179,
+				-90
 			],
 			"fps": 24,
 			"anim": "singDOWN",
@@ -127,7 +127,7 @@
 		{
 			"loop": false,
 			"offsets": [
-				166,
+				154,
 				-74
 			],
 			"fps": 24,
@@ -138,13 +138,14 @@
 		{
 			"loop": false,
 			"offsets": [
-				180,
-				-70
+				179,
+				-68
 			],
 			"fps": 24,
 			"anim": "idle",
 			"name": "idle",
 			"indices": {}
 		}
-	]
+	],
+	"characterName": "Marie"
 }

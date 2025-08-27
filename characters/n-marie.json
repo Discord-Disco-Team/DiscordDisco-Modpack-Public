@@ -1,123 +1,123 @@
 {
 	"healthbar_colors": [
-		255,
-		218,
-		71
+		175,
+		235,
+		151
 	],
 	"position": [
-		-90,
-		200
+		130,
+		-30
 	],
 	"noteColors": [
 		[
 			[
-				125,
-				125,
-				125
+				100,
+				83,
+				24
 			],
 			[
 				255,
-				255,
+				244,
+				27
+			],
+			[
+				227,
+				200,
+				0
+			]
+		],
+		[
+			[
+				85,
+				49,
+				103
+			],
+			[
+				212,
+				18,
 				255
 			],
 			[
-				236,
-				236,
-				236
+				170,
+				0,
+				221
 			]
 		],
 		[
 			[
-				16,
-				16,
-				16
+				44,
+				52,
+				102
 			],
 			[
-				86,
-				86,
-				86
+				103,
+				9,
+				255
 			],
 			[
-				48,
-				48,
-				48
+				44,
+				0,
+				202
 			]
 		],
 		[
 			[
-				30,
-				38,
-				64
-			],
-			[
-				91,
-				117,
-				193
-			],
-			[
-				56,
-				70,
-				118
-			]
-		],
-		[
-			[
-				220,
-				109,
-				28
+				102,
+				14,
+				13
 			],
 			[
 				255,
-				240,
-				159
+				0,
+				0
 			],
 			[
-				229,
-				200,
-				45
+				220,
+				0,
+				0
 			]
 		]
 	],
 	"no_antialiasing": false,
 	"scale": 1,
 	"camera_position": [
-		120,
-		-40
+		-70,
+		170
 	],
-	"image": "characters/chris-vc",
+	"image": "characters/n-marie",
 	"sing_duration": 4,
-	"vocals_file": "",
-	"healthicon": "cornnormal",
-	"_editor_isPlayer": true,
+	"vocals_file": "Marie",
+	"healthicon": "nitrocorn",
+	"_editor_isPlayer": false,
 	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
 			"offsets": [
-				1,
-				-1
+				172,
+				-126
 			],
 			"fps": 24,
-			"anim": "idle",
-			"name": "idle",
-			"indices": {}
-		},
-		{
-			"loop": false,
-			"offsets": [
-				0,
-				0
-			],
-			"fps": 24,
-			"anim": "singRIGHT",
+			"anim": "singLEFT",
 			"name": "left",
 			"indices": {}
 		},
 		{
 			"loop": false,
 			"offsets": [
-				0,
-				0
+				90,
+				-103
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"name": "right",
+			"indices": {}
+		},
+		{
+			"loop": false,
+			"offsets": [
+				112,
+				-138
 			],
 			"fps": 24,
 			"anim": "singDOWN",
@@ -127,8 +127,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				0,
-				0
+				109,
+				-73
 			],
 			"fps": 24,
 			"anim": "singUP",
@@ -136,16 +136,15 @@
 			"indices": {}
 		},
 		{
-			"loop": false,
+			"loop": true,
 			"offsets": [
-				0,
-				0
+				180,
+				-70
 			],
 			"fps": 24,
-			"anim": "singLEFT",
-			"name": "right",
+			"anim": "idle",
+			"name": "idle",
 			"indices": {}
 		}
-	],
-	"characterName": "Marie"
+	]
 }

@@ -5,7 +5,7 @@
 		71
 	],
 	"position": [
-		580,
+		-90,
 		200
 	],
 	"noteColors": [
@@ -78,23 +78,23 @@
 			]
 		]
 	],
-	"no_antialiasing": true,
+	"no_antialiasing": false,
 	"scale": 1,
 	"camera_position": [
-		-440,
+		120,
 		-40
 	],
-	"image": "characters/chris-vc",
+	"image": "characters/marie-vc",
 	"sing_duration": 4,
 	"vocals_file": "",
 	"healthicon": "cornnormal",
-	"_editor_isPlayer": false,
-	"flip_x": true,
+	"_editor_isPlayer": true,
+	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
 			"offsets": [
-				0,
+				1,
 				-1
 			],
 			"fps": 24,
@@ -146,5 +146,6 @@
 			"name": "right",
 			"indices": {}
 		}
-	]
+	],
+	"characterName": "Marie"
 }
