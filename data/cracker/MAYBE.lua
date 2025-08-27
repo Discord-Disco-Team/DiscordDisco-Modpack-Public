@@ -9,7 +9,7 @@ function onEndSong()
 end
 
 function opponentNoteHit()
-    if curStep > 944 and misses <= 10 then
+    if curStep > 870 and misses <= 10 then
         health = getProperty('health')
         if getProperty('health') > 0.1 then
             setProperty('health', health - 0.01);
