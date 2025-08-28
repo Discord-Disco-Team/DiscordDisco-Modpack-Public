@@ -31,6 +31,9 @@ var ddHold:Float = 0;
 
 function onResume()
 {
+	if (game.videoCutscene != null)
+		return;
+
 	compNumTween(subPauseSpeed);
 
 	if (Conductor.songPosition > curPosition)
