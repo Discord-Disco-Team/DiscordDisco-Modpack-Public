@@ -4,9 +4,11 @@ function onCreate()
     makeLuaSprite('Sunset', 'Minecraft/Sunset', -200, -400);
     setLuaSpriteScrollFactor('Sunset', 1.1, 1);
     scaleObject('Sunset', 2, 2);
+    setProperty('Sunset.antialiasing', false);
     makeLuaSprite('Cave', 'Minecraft/Foreground', -800, -375);
     setLuaSpriteScrollFactor('Cave', 1, 1);
     scaleObject('Cave', 3, 3);
+    setProperty('Cave.antialiasing', false);
 
     makeLuaSprite('ShadowIron', 'Minecraft/Shadow', 10, 610);
     setLuaSpriteScrollFactor('ShadowIron', 1, 1);
