@@ -1,5 +1,3 @@
-luaDebugMode = true;
-
 local curHealthStyle = nil;
 local oldHealth = nil;
 

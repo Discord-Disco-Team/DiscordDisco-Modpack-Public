@@ -241,8 +241,6 @@ function onCreatePost()
 end
 
 function moveColorsToCharFile()
-    luaDebugMode = true;
-
     runHaxeCode([[
         function convertToRed(color:Int):Int
         {

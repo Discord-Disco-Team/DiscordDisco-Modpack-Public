@@ -2,8 +2,6 @@ function onCreatePost()
     setProperty('allowDebugKeys', false);
 end
 
-luaDebugMode = true
-
 function onUpdate()
     if not isStoryMode then
         if keyJustPressed('debug_1') and keyPressed('up') or keyJustPressed('debug_2') and keyPressed('up') then

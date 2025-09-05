@@ -2,8 +2,6 @@ selectedChar = false;
 curSelected = 1;
 thingiePosition = {};
 
--- luaDebugMode = true;
-
 --[[
     goes like:
     {

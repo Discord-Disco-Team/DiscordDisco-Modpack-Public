@@ -55,7 +55,6 @@ function onStartCountdown()
         createEditorHUD()
         setProperty('cpuControlled', true)
         setProperty('camHUD.visible', false)
-        -- luaDebugMode = true
 
         -- setProperty('lime.system.Clipboard.text', "hi")
         addHaxeLibrary('Clipboard', 'lime.system')
