@@ -17,6 +17,11 @@ function onCreate()
     scaleObject('crayytable', 1.7, 1.7);
     addLuaSprite('crayytable', true);
 
+    if shadersEnabled == true then
+        setProperty('crayytable.color', getColorFromHex("444444"))
+        setProperty('room.color', getColorFromHex("444444"))
+    end
+
     makeLuaSprite('jackieHitbox', nil, -600 + 231 * 1.7, -400 + 369 * 1.7);
     makeGraphic('jackieHitbox', 81 * 1.7, 91 * 1.7, '000000');
 end
