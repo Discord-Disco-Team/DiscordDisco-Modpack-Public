@@ -36,6 +36,7 @@ Paytronis::credit-eliza::Guest Musician::https://twitter.com/Paytronis::ffffff
 JayTheeAmazing::credit-eliza::Guest Musician::https://www.youtube.com/channel/UCuYuB68l3rQR12Rhs6lEQpA::ffffff
 SariBasics::credit-eliza::Guest Sprite Artist::https://twitter.com/SariBasics2006::ffffff
 lazibones::credit-lazi::Charter / Super Queer::https://x.com/lazibones73::829199
+steventeeyny::credit-steven::Playtester::https://www.twitch.tv/steventeeyny::543916
 
 DD Collaborators
 Middest Crew::credit-none::Team Collab for Midcord::https://gamebanana.com/mods/576975::ffffff
