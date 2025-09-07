@@ -46,7 +46,7 @@ DD Special Thanks
 El_Diegito::credit-none::MissingNo Glitch Event::https://gamebanana.com/members/1875666::ffffff
 SquidBowl::credit-none::Base Gallery Creator::https://gamebanana.com/tools/13883::ffffff
 SillyGeese::credit-geese::Character Select Script Creator::https://www.youtube.com/channel/UCyokSQHhXm_92CG2k2DzJXg::35e3de
-HattyVA::credit-hatty::Anti-Chris VA::https://twitter.com/HattyVA::393b4f
+HattyVA::credit-hatty::Anti VA::https://twitter.com/HattyVA::393b4f
 DanyGZ::credit-dany::Artist::https://twitter.com/DanyTheGamer7::2287bd
 Chemax::credit-cheems::Artist / Animator::https://twitter.com/chemaxgod::14db53
 Kidemon::credit-kide::Animator::https://gamebanana.com/mods/440294::ff8e0d
