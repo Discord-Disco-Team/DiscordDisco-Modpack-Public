@@ -35,22 +35,8 @@ function tablelength(T)
 end
 
 local SecretKey = executeSplit(Data.SecretKey:upper());
-local PrevHealth = 1;
 
 MaxKeys = tablelength(SecretKey) + 1
-
-function onGameOver() -- Stops the GameOver function from triggering
-    if PrevHealth > 0 and GameOverKeyPressed == true then
-        if canType then
-            setProperty('health', PrevHealth);
-            return Function_Stop;
-        end
-    else
-        if canType then
-            return Function_Continue;
-        end
-    end
-end
 
 function CheckKey()
     if KeyPressed == MaxKeys then
@@ -67,14 +53,6 @@ function onCreate()
     if Data.StepActivation == true then
         canType = false;
     end
-end
-
-function goodNoteHit()
-    PrevHealth = getProperty('health');
-end
-
-function noteMiss()
-    PrevHealth = getProperty('health');
 end
 
 function onTimerCompleted(tag)
@@ -94,11 +72,6 @@ end
 
 function onUpdate()
     if keyboardJustPressed(SecretKey[1]) and canType then -- CREDITS TO CAPTAIN BALDI FOR MAKING A SIMPLE VERSION!!!!
-        if keyJustPressed('reset') then
-            GameOverKeyPressed = true;
-        else
-            GameOverKeyPressed = false;
-        end
         KeyPressed = KeyPressed + 1;
         table.remove(SecretKey, 1);
         CheckKey();
