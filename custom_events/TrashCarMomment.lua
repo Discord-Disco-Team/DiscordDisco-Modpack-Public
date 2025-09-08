@@ -8,8 +8,8 @@ function onCreate()
     addLuaSprite('Carlol', true)
 
     makeLuaText('Instructions', 'PRESS SPACE TO PARRY', 0, 450, 550)
+    setTextSize('Instructions', 50);
     screenCenter('Instructions')
-    setTextSize('Instructions', 40);
 
     Zoom = getProperty('defaultCamZoom')
     PlayerX = getProperty("boyfriend.x") - 100

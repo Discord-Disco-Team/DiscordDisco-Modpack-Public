@@ -8,8 +8,8 @@ function onCreate()
     setObjectOrder('Carlol', 15)
 
     makeLuaText('Instructions', 'PRESS SPACE TO PARRY', 0, 450, 550)
+    setTextSize('Instructions', 50);
     screenCenter('Instructions')
-    setTextSize('Instructions', 40);
 
     makeLuaSprite('whitebg', '', 0, 0)
     setScrollFactor('whitebg', 0, 0)
