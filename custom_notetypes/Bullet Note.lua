@@ -21,21 +21,9 @@ end
 -- noteType: The note type string/tag
 -- isSustainNote: If it's a hold note, can be either true or false
 function goodNoteHit(id, noteData, noteType, isSustainNote)
-    if noteData == 0 and noteType == 'Bullet Note ' then
-        characterPlayAnim('boyfriend', 'dodge', false);
-        setProperty('boyfriend.specialAnim', false)
-    elseif noteData == 1 and noteType == 'Bullet Note ' then
-        characterPlayAnim('boyfriend', 'dodge', false);
-        setProperty('boyfriend.specialAnim', false)
-    elseif noteData == 2 and noteType == 'Bullet Note ' then
-        characterPlayAnim('boyfriend', 'dodge', false);
-        setProperty('boyfriend.specialAnim', false)
-    elseif noteData == 3 and noteType == 'Bullet Note ' then
-        characterPlayAnim('boyfriend', 'dodge', false);
-        setProperty('boyfriend.specialAnim', false)
-    end
     if noteType == 'Bullet Note' then
         cameraShake('game', '0.03', '0.05');
+        playAnim('boyfriend', 'shoot', true);
     end
 end
 
