@@ -86,7 +86,7 @@
 	],
 	"image": "characters/GF_assets",
 	"sing_duration": 4,
-	"healthicon": "gf",
+	"healthicon": "gfbase",
 	"flip_x": false,
 	"animations": [
 		{

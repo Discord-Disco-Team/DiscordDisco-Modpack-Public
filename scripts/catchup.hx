@@ -31,7 +31,7 @@ var ddHold:Float = 0;
 
 function onResume()
 {
-	if (game.videoCutscene != null)
+	if (game.videoPauser)
 		return;
 
 	compNumTween(subPauseSpeed);
