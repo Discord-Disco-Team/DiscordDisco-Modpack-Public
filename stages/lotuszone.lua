@@ -54,7 +54,7 @@ function onStepHit()
         Checker1 = true
     end
 
-    if curStep == 1824 then
+    if curStep == 1820 then
         Checker1 = false
         setProperty('camGame.angle', 0)
         setProperty("camGame.zoom", 0.7)
@@ -63,11 +63,6 @@ function onStepHit()
     if curStep == 1952 then
         setProperty('camGame.angle', getRandomInt(0, 360))
         doTweenAngle('turn', 'camGame', 0, 4, 'expoOut')
-    end
-
-    if curStep == 2220 then
-        cancelTween('sky2')
-        cancelTween('sky2again')
     end
 
     if curStep == 2224 then

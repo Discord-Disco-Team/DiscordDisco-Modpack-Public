@@ -6,7 +6,7 @@
 				376,
 				476
 			],
-			"fps": 24,
+			"fps": 12,
 			"anim": "singLEFT",
 			"indices": {},
 			"name": "left"
@@ -17,7 +17,7 @@
 				354,
 				470
 			],
-			"fps": 24,
+			"fps": 12,
 			"anim": "singDOWN",
 			"indices": {},
 			"name": "down"
@@ -28,7 +28,7 @@
 				350,
 				474
 			],
-			"fps": 24,
+			"fps": 12,
 			"anim": "singUP",
 			"indices": {},
 			"name": "up"
@@ -39,7 +39,7 @@
 				346,
 				474
 			],
-			"fps": 24,
+			"fps": 12,
 			"anim": "singRIGHT",
 			"indices": {},
 			"name": "right"
@@ -50,7 +50,7 @@
 				373,
 				475
 			],
-			"fps": 24,
+			"fps": 12,
 			"anim": "idle",
 			"indices": {},
 			"name": "idle"
@@ -71,8 +71,8 @@
 	"no_antialiasing": false,
 	"image": "characters/lotus",
 	"position": [
-		-100,
-		300
+		-120,
+		280
 	],
 	"healthicon": "lotus",
 	"flip_x": false,
@@ -82,10 +82,10 @@
 		255
 	],
 	"camera_position": [
-		-50,
+		-20,
 		-150
 	],
 	"sing_duration": 6.1,
-	"scale": 0.5,
+	"scale": 0.48,
 	"_editor_isPlayer": false
 }

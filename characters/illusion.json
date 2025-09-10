@@ -60,8 +60,8 @@
 	"no_antialiasing": false,
 	"image": "characters/illusion",
 	"position": [
-		-300,
-		100
+		-280,
+		80
 	],
 	"healthicon": "Illusion",
 	"flip_x": false,
