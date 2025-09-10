@@ -1,101 +1,10 @@
 {
-	"healthbar_colors": [
-		121,
-		121,
-		261
-	],
-	"position": [
-		200,
-		410
-	],
-	"noteColors": [
-		[
-			[
-				40,
-				45,
-				121
-			],
-			[
-				125,
-				254,
-				255
-			],
-			[
-				12,
-				127,
-				226
-			]
-		],
-		[
-			[
-				31,
-				50,
-				118
-			],
-			[
-				80,
-				83,
-				255
-			],
-			[
-				131,
-				218,
-				235
-			]
-		],
-		[
-			[
-				40,
-				45,
-				121
-			],
-			[
-				125,
-				254,
-				255
-			],
-			[
-				12,
-				127,
-				226
-			]
-		],
-		[
-			[
-				31,
-				50,
-				118
-			],
-			[
-				80,
-				83,
-				255
-			],
-			[
-				131,
-				218,
-				235
-			]
-		]
-	],
-	"no_antialiasing": false,
-	"scale": 0.6,
-	"camera_position": [
-		-100,
-		-230
-	],
-	"image": "characters/lotus",
-	"sing_duration": 6.1,
-	"vocals_file": "",
-	"healthicon": "lotus",
-	"_editor_isPlayer": false,
-	"flip_x": false,
 	"animations": [
 		{
 			"loop": false,
 			"offsets": [
-				434,
-				484
+				376,
+				476
 			],
 			"fps": 24,
 			"anim": "singLEFT",
@@ -105,8 +14,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				334,
-				360
+				354,
+				470
 			],
 			"fps": 24,
 			"anim": "singDOWN",
@@ -116,8 +25,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				329,
-				509
+				350,
+				474
 			],
 			"fps": 24,
 			"anim": "singUP",
@@ -127,8 +36,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				323,
-				431
+				346,
+				474
 			],
 			"fps": 24,
 			"anim": "singRIGHT",
@@ -150,12 +59,33 @@
 			"loop": false,
 			"offsets": [
 				373,
-				474
+				475
 			],
-			"fps": 24,
+			"fps": 12,
 			"anim": "look",
 			"indices": {},
-			"name": "look"
+			"name": "wtf"
 		}
-	]
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/lotus",
+	"position": [
+		-100,
+		300
+	],
+	"healthicon": "lotus",
+	"flip_x": false,
+	"healthbar_colors": [
+		88,
+		232,
+		255
+	],
+	"camera_position": [
+		-50,
+		-150
+	],
+	"sing_duration": 6.1,
+	"scale": 0.5,
+	"_editor_isPlayer": false
 }

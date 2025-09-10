@@ -3,8 +3,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				379,
-				288
+				164,
+				299
 			],
 			"anim": "singLEFT",
 			"fps": 24,
@@ -14,8 +14,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				259,
-				178
+				156,
+				295
 			],
 			"anim": "singDOWN",
 			"fps": 24,
@@ -25,8 +25,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				231,
-				362
+				146,
+				312
 			],
 			"anim": "singUP",
 			"fps": 24,
@@ -36,8 +36,8 @@
 		{
 			"loop": false,
 			"offsets": [
-				117,
-				310
+				107,
+				290
 			],
 			"anim": "singRIGHT",
 			"fps": 24,
@@ -60,8 +60,8 @@
 	"no_antialiasing": false,
 	"image": "characters/illusion",
 	"position": [
-		200,
-		410
+		-300,
+		100
 	],
 	"healthicon": "Illusion",
 	"flip_x": false,
@@ -71,10 +71,10 @@
 		251
 	],
 	"camera_position": [
-		-100,
-		-230
+		100,
+		-50
 	],
 	"sing_duration": 6.1,
-	"scale": 1,
+	"scale": 0.6,
 	"_editor_isPlayer": false
 }
