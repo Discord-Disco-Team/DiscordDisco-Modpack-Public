@@ -81,8 +81,8 @@
 	"no_antialiasing": false,
 	"scale": 0.9,
 	"camera_position": [
-		80,
-		10
+		200,
+		50
 	],
 	"image": "characters/luigifan",
 	"sing_duration": 4,

@@ -77,3 +77,7 @@ function onUpdate()
         CheckKey();
     end
 end
+
+function onGameOver()
+    close()
+end
