@@ -6,10 +6,10 @@ function onCreate()
             setPropertyFromGroup('unspawnNotes', i, 'missHealth', '500'); -- Default value is: 0.0475, health lost on miss
             setPropertyFromGroup('unspawnNotes', i, 'hitCausesMiss', false);
             setPropertyFromGroup('unspawnNotes', i, 'noAnimation', true);
-
-            if getPropertyFromGroup('unspawnNotes', i, 'mustPress') then -- Doesn't let Dad/Opponent notes get ignored
-                setPropertyFromGroup('unspawnNotes', i, 'ignoreNote', false); -- Miss has no penalties
-            end
+            setPropertyFromGroup('unspawnNotes', i, 'rgbShader.r', getColorFromName("WHITE"));
+            setPropertyFromGroup('unspawnNotes', i, 'rgbShader.g', getColorFromName("WHITE"));
+            setPropertyFromGroup('unspawnNotes', i, 'rgbShader.b', getColorFromName("WHITE"));
+            setPropertyFromGroup('unspawnNotes', i, 'rgbShader.enabled', false);
         end
     end
     -- debugPrint('Script started!')
@@ -24,6 +24,7 @@ function goodNoteHit(id, noteData, noteType, isSustainNote)
     if noteType == 'Bullet Note' then
         cameraShake('game', '0.03', '0.05');
         playAnim('boyfriend', 'shoot', true);
+        setProperty('boyfriend.specialAnim', true);
     end
 end
 
