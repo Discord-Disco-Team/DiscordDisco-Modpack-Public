@@ -24,7 +24,7 @@ NiceSuperdash::credit-nice::Moral Support / Artist / Video Editor::https://twitt
 GoidSliver::credit-goid::Funny Fella / Composer / Artist / Video Maker::https://x.com/GoidSliver::ffffff
 DevilishFox_::credit-devilish::Charter / Programmer / VA::https://twitter.com/DevilishFox82::4f3fc9
 BeetleBlush (Jackie)::credit-jackie::Artist::https://x.com/beetleblush::6402a6
-TechnikTil::credit-til::Programmer::https://twitter.com/TechnikTil::ffff00
+TechnikTil::credit-til::Programmer::https://techniktil.tilnotdrip.org/::ffff00
 Elizabeth::credit-eliza::BG Artist::https://twitter.com/ShatteredS0u1::ffffff
 PlatexReal::credit-platex::Musician::https://twitter.com/platexreal::96d7db
 ScreenTheGoo::credit-screen::Artist / Fella::https://twitter.com/ScreenTheGoo::58e8ff
