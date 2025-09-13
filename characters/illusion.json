@@ -7,7 +7,7 @@
 				299
 			],
 			"anim": "singLEFT",
-			"fps": 24,
+			"fps": 7,
 			"name": "left",
 			"indices": []
 		},
@@ -18,7 +18,7 @@
 				295
 			],
 			"anim": "singDOWN",
-			"fps": 24,
+			"fps": 7,
 			"name": "down",
 			"indices": []
 		},
@@ -29,7 +29,7 @@
 				312
 			],
 			"anim": "singUP",
-			"fps": 24,
+			"fps": 7,
 			"name": "up",
 			"indices": []
 		},
@@ -40,7 +40,7 @@
 				290
 			],
 			"anim": "singRIGHT",
-			"fps": 24,
+			"fps": 7,
 			"name": "right",
 			"indices": []
 		},
@@ -51,13 +51,13 @@
 				297
 			],
 			"anim": "idle",
-			"fps": 12,
+			"fps": 7,
 			"name": "idle",
 			"indices": []
 		}
 	],
 	"vocals_file": "",
-	"no_antialiasing": false,
+	"no_antialiasing": true,
 	"image": "characters/illusion",
 	"position": [
 		-280,
