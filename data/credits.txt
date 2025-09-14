@@ -8,7 +8,7 @@ Cornstarch Crusader::credit-chris::VA / Owner of Cornstarch::https://twitter.com
 Trashboat::credit-trash::VA / Owner of Trashboat::::3affff
 Landon::credit-cray::VA / Owner of Cray::::ffffff
 Dabcat::credit-cat::VA / Owner of Dabcat::::3affff
-Dominic::credit-cat::VA / Owner of Dominic::::3affff
+Dominic::credit-none::VA / Owner of Dominic::::3affff
 
 Abicus_NULL::credit-abicus::Programmer / Composer / Artist / Animator::https://twitter.com/AnilmkyNikko::ff1566
 Blakkr::credit-blake::Programmer::https://x.com/blakrrlmao::1d9e4a
