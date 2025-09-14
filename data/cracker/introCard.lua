@@ -1,6 +1,6 @@
 -- [settings] --
 local composer = "Paytronis" -- the song's composer
-local icon = "" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
+local icon = "pay" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
 local disappearBeat = 8 -- the beat on which the card disappears
 local playDiscordSound = true -- set this to false if you dont want the notification sound to play
 local discordSoundVolume = 1.0 -- change this to change the notification sound volume
