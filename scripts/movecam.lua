@@ -1,7 +1,7 @@
 -- Script by Teniente Mantequilla#0139--
 function onCreate()
     local songArray = {'catharsis', 'c-sharp', 'crash-out', 'crayzy', 'infineighbor', 'pull-up', 'ruined', 'tweakin',
-                       'voice-chat', 'minecraft', 'crayzy-old', 'pull-up-old', 'greater-evil', 'kaprosuchus'}
+                       'voice-chat', 'minecraft', 'crayzy-old', 'pull-up-old', 'greater-evil', 'kaprosuchus', '17cucks'}
 
     for i, checker in ipairs(songArray) do
         if cameraEase ~= "Classic" or checker == songPath then
