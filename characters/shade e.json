@@ -1,59 +1,59 @@
 {
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				310,
 				206
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singLEFT",
-			"indices": [],
-			"name": "left"
+			"fps": 24,
+			"name": "left",
+			"indices": []
 		},
 		{
+			"loop": false,
 			"offsets": [
 				239,
 				131
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "singDOWN",
-			"indices": [],
-			"name": "down"
+			"fps": 24,
+			"name": "down",
+			"indices": []
 		},
 		{
-			"offsets": [
-				236,
-				416
-			],
 			"loop": false,
-			"fps": 24,
+			"offsets": [
+				226,
+				386
+			],
 			"anim": "singUP",
-			"indices": [],
-			"name": "up"
-		},
-		{
-			"offsets": [
-				174,
-				228
-			],
-			"loop": false,
 			"fps": 24,
-			"anim": "singRIGHT",
-			"indices": [],
-			"name": "right"
+			"name": "up",
+			"indices": []
 		},
 		{
+			"loop": false,
+			"offsets": [
+				144,
+				218
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
 			"offsets": [
 				167,
 				198
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
-			"indices": [],
-			"name": "idle"
+			"fps": 24,
+			"name": "idle",
+			"indices": []
 		}
 	],
 	"vocals_file": "",
@@ -61,7 +61,7 @@
 	"image": "characters/shade_e",
 	"position": [
 		200,
-		410
+		450
 	],
 	"healthicon": "shade",
 	"flip_x": false,
@@ -71,8 +71,8 @@
 		36
 	],
 	"camera_position": [
-		-130,
-		-230
+		-150,
+		-150
 	],
 	"sing_duration": 6.1,
 	"scale": 0.8,

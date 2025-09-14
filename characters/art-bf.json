@@ -1,128 +1,128 @@
 {
 	"animations": [
 		{
-			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"anim": "idle",
+			"loop": false,
 			"fps": 12,
-			"name": "idle",
+			"anim": "idle",
 			"indices": [
 				2,
 				1,
 				0
-			]
+			],
+			"name": "idle"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"anim": "singLEFT",
+			"loop": false,
 			"fps": 12,
-			"name": "singLEFT",
-			"indices": [
-				0,
-				1
-			]
-		},
-		{
-			"loop": false,
-			"offsets": [
-				540,
-				881
-			],
 			"anim": "singLEFTmiss",
-			"fps": 12,
-			"name": "singLEFTmiss",
-			"indices": []
+			"indices": [],
+			"name": "singLEFTmiss"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
+			"loop": false,
+			"fps": 12,
 			"anim": "singUP",
-			"fps": 12,
-			"name": "singUP",
 			"indices": [
 				0,
 				1
-			]
+			],
+			"name": "singUP"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
+			"loop": false,
+			"fps": 12,
 			"anim": "singUPmiss",
-			"fps": 12,
-			"name": "singUPmiss",
 			"indices": [
 				1,
 				0
-			]
+			],
+			"name": "singUPmiss"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
+			"loop": false,
+			"fps": 12,
 			"anim": "singDOWN",
-			"fps": 12,
-			"name": "singDOWN",
 			"indices": [
 				0,
 				1
-			]
+			],
+			"name": "singDOWN"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
+			"loop": false,
+			"fps": 12,
 			"anim": "singDOWNmiss",
-			"fps": 12,
-			"name": "singDOWNmiss",
 			"indices": [
 				1,
 				0
-			]
+			],
+			"name": "singDOWNmiss"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"anim": "singRIGHT",
+			"loop": false,
 			"fps": 12,
-			"name": "singRIGHT",
+			"anim": "singRIGHT",
 			"indices": [
 				0,
 				1
-			]
+			],
+			"name": "singRIGHT"
 		},
 		{
-			"loop": false,
 			"offsets": [
 				540,
 				881
 			],
-			"anim": "singRIGHTmiss",
+			"loop": false,
 			"fps": 12,
-			"name": "singRIGHTmiss",
+			"anim": "singRIGHTmiss",
 			"indices": [
 				1,
 				0
-			]
+			],
+			"name": "singRIGHTmiss"
+		},
+		{
+			"offsets": [
+				540,
+				881
+			],
+			"indices": [
+				1,
+				0
+			],
+			"fps": 12,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "singLEFT"
 		}
 	],
 	"vocals_file": "BF",
@@ -145,6 +145,5 @@
 	],
 	"sing_duration": 6.1,
 	"scale": 0.8,
-	"_editor_isPlayer": true,
-	"characterName": "Boyfriend (Core)"
+	"_editor_isPlayer": true
 }

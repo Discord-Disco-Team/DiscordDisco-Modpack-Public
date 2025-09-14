@@ -17,32 +17,42 @@
 				581,
 				628
 			],
-			"anim": "danceLeft",
-			"fps": 24,
-			"name": "left",
-			"indices": []
-		},
-		{
-			"loop": false,
-			"offsets": [
-				581,
-				628
-			],
-			"anim": "danceRight",
-			"fps": 24,
-			"name": "right",
-			"indices": []
-		},
-		{
-			"loop": false,
-			"offsets": [
-				581,
-				628
-			],
 			"anim": "cheer",
 			"fps": 24,
 			"name": "cheer",
 			"indices": []
+		},
+		{
+			"offsets": [
+				581,
+				628
+			],
+			"indices": [
+				1,
+				2,
+				2,
+				0
+			],
+			"fps": 24,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "left"
+		},
+		{
+			"offsets": [
+				581,
+				628
+			],
+			"indices": [
+				1,
+				2,
+				2,
+				0
+			],
+			"fps": 24,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "right"
 		}
 	],
 	"vocals_file": "",
