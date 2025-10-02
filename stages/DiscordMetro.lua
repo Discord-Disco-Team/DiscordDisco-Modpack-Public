@@ -37,6 +37,11 @@ function onCreate()
     setLuaSpriteScrollFactor('metro', 0.7, 0.7);
     scaleObject('metro', 0.85, 0.85);
 
+    makeAnimatedLuaSprite('people', 'DiscordCity/people--tweakin', 231, 290);
+    addAnimationByPrefix('people', 'people', 'people', 24, false)
+    setLuaSpriteScrollFactor('people', 0.7, 0.7);
+    scaleObject('people', 0.85, 0.85);
+
     makeLuaSprite('tree3', 'DiscordCity/discordMetro-treeB1', -1541, -670);
     setLuaSpriteScrollFactor('tree3', 0.85, 0.85);
     scaleObject('tree3', 1.0, 1.0);
@@ -45,7 +50,7 @@ function onCreate()
     setLuaSpriteScrollFactor('tree4', 0.85, 0.85);
     scaleObject('tree4', 1.0, 1.0);
 
-    makeLuaSprite('ground', 'DiscordCity/discordMetro-ground', -1731, 530);
+    makeLuaSprite('ground', 'DiscordCity/discordMetro-ground', -1731, 560);
     setLuaSpriteScrollFactor('ground', 1, 1);
     scaleObject('ground', 1, 1);
 
@@ -58,7 +63,12 @@ function onCreate()
     addLuaSprite('tree1', false);
     addLuaSprite('tree2', false);
     addLuaSprite('metro', false);
+    addLuaSprite('people', false);
     addLuaSprite('tree3', false);
     addLuaSprite('tree4', false);
     addLuaSprite('ground', false);
+end
+
+function onBeatHit()
+    playAnim('people', 'people', false)
 end
