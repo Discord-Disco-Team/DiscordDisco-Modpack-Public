@@ -25,6 +25,11 @@ function onCreate()
     setLuaSpriteScrollFactor('road', 0.95, 0.95);
     scaleObject('road', 1.0, 1.0);
 
+    makeAnimatedLuaSprite('move', 'DiscordCity/crowdPull', -1251, 129);
+    addAnimationByPrefix('move', 'move', 'move', 8, false)
+    setLuaSpriteScrollFactor('move', 0.95, 0.95);
+    scaleObject('move', 2.3, 2.3);
+
     makeLuaSprite('parking1', 'DiscordCity/discordCity-roadthingA', -1858, 820);
     setLuaSpriteScrollFactor('parking1', 1.05, 1.05);
     scaleObject('parking1', 1.0, 1.0);
@@ -51,6 +56,7 @@ function onCreate()
     addLuaSprite('window', false);
     addLuaSprite('front', false);
     addLuaSprite('road', false);
+    addLuaSprite('move', false);
     addLuaSprite('parking1', false);
     addLuaSprite('parking2', false);
     addLuaSprite('car1', true);
@@ -58,32 +64,8 @@ function onCreate()
     addLuaSprite('fence', true);
 end
 
-function onStepHit()
-    if songPath == "crash-out" then
-        if curStep == 776 then
-            doTweenAlpha('tweenIN', 'car1', 0, 1, 'linear')
-            doTweenAlpha('tweenIN1', 'car2', 0, 1, 'linear')
-            doTweenAlpha('tweenIN2', 'fence', 0, 1, 'linear')
-        end
-
-        if curStep == 1000 then
-            doTweenAlpha('tweenOUT', 'car1', 1, 1, 'linear')
-            doTweenAlpha('tweenOUT1', 'car2', 1, 1, 'linear')
-            doTweenAlpha('tweenOUT2', 'fence', 1, 1, 'linear')
-        end
-    end
-
-    if songPath == "tweakin" then
-        if curStep == 776 then
-            doTweenAlpha('tweenIN', 'car1', 0, 1, 'linear')
-            doTweenAlpha('tweenIN1', 'car2', 0, 1, 'linear')
-            doTweenAlpha('tweenIN2', 'fence', 0, 1, 'linear')
-        end
-
-        if curStep == 1048 then
-            doTweenAlpha('tweenOUT', 'car1', 1, 1, 'linear')
-            doTweenAlpha('tweenOUT1', 'car2', 1, 1, 'linear')
-            doTweenAlpha('tweenOUT2', 'fence', 1, 1, 'linear')
-        end
+function onBeatHit()
+    if curBeat % 2 == 0 then
+        playAnim('move', 'move', true)
     end
 end
