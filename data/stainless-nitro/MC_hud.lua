@@ -218,3 +218,7 @@ function disableHUD() -- hopefully reduces lag from existing components
         setProperty(hudspr .. ".active", false)
     end
 end
+
+function onGameOver()
+    close()
+end

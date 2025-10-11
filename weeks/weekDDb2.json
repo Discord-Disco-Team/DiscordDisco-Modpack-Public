@@ -3,7 +3,7 @@
 	"difficulties": "Basic",
 	"hideFreeplay": true,
 	"weekBackground": "MWEEK2",
-	"weekBefore": "WeekDDb1",
+	"weekBefore": "weekDDb1",
 	"freeplayColor": [
 		146,
 		113,
