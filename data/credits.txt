@@ -14,7 +14,7 @@ Abicus_NULL::credit-abicus::Programmer / Composer / Artist / Animator::https://t
 Blakkr::credit-blake::Programmer::https://x.com/blakrrlmao::1d9e4a
 Uraysan::credit-uray::Musician / Chromatic Maker::https://twitter.com/uraysan::3755aa
 CitricCinder::credit-cinder::Musician::https://bsky.app/profile/did:plc:3pusnhclaib4unpne6tjhcnn::ffffff
-Fizzysoda::credit-fizzzy::Musician::https://www.youtube.com/channel/UCGgZuwJaOaiTYkUCZnhbZcw::e8384f
+Garden::credit-fizzzy::Musician::https://www.youtube.com/channel/UCGgZuwJaOaiTYkUCZnhbZcw::e8384f
 Bl!ndsxnse::credit-xenon::Musician::https://twitter.com/Xenonirl::501a9b
 Amirz::credit-amirz::Musician::https://twitter.com/IzAybs::64ffc3
 ItzJake::credit-jake::Musician::::35e3de

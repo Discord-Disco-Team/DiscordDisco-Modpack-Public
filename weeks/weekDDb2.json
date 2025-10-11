@@ -3,13 +3,13 @@
 	"difficulties": "Basic",
 	"hideFreeplay": true,
 	"weekBackground": "MWEEK2",
-	"weekBefore": "WeekDD2",
+	"weekBefore": "WeekDDb1",
 	"freeplayColor": [
 		146,
 		113,
 		253
 	],
-	"startUnlocked": true,
+	"startUnlocked": false,
 	"hideStoryMode": false,
 	"songs": [
 		[

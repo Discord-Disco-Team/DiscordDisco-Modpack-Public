@@ -2,7 +2,7 @@
 -- put your videoname here to cache it
 -- example: {'videoname','videoname2'}
 -- or leave it like that if you do not want to cache it.
-local composer = "Nina.Northen & FizzySoda" -- the song's composer
+local composer = "Nina.Northen & Garden" -- the song's composer
 local icon = "sodanina" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
 local disappearBeat = 172 -- the beat on which the card disappears
 local playDiscordSound = true -- set this to false if you dont want the notification sound to play

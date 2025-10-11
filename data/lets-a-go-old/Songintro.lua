@@ -28,7 +28,7 @@ function onCreate()
     addLuaText('JukeBoxSubText')
 
     -- text for the artist name
-    makeLuaText('JukeBoxSubText2', 'By Bl!ndsxnse & Fizzysoda', 300, -305 - IntroTagWidth, 260)
+    makeLuaText('JukeBoxSubText2', 'By Bl!ndsxnse & Garden', 300, -305 - IntroTagWidth, 260)
     setTextAlignment('JukeBoxSubText2', 'left')
     setObjectCamera('JukeBoxSubText2', 'other')
     setTextSize('JukeBoxSubText2', IntroSubText2Size)
