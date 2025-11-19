@@ -1,0 +1,34 @@
+{
+	"storyName": "",
+	"difficulties": "Basic",
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "weekDD1",
+	"startUnlocked": true,
+	"songs": [
+		[
+			"Goated",
+			"dad",
+			[
+				160,
+				120,
+				160
+			],
+			"Dev Only",
+			"Dev Only"
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hideStoryMode": true,
+	"weekName": "free shit",
+	"hiddenUntilUnlocked": false
+}

@@ -1,7 +1,7 @@
 -- [settings] --
 local composer = "FurretWithATophat" -- the song's composer
 local icon = "furret" --  the composer's icon, put it in "images/introCard/icons" (has to be 56x56)
-local disappearBeat = 576 -- the beat on which the card disappears
+local disappearBeat = 148 -- the beat on which the card disappears
 local playDiscordSound = true -- set this to false if you dont want the notification sound to play
 local discordSoundVolume = 1.0 -- change this to change the notification sound volume
 
@@ -38,7 +38,7 @@ function onCreate()
 end
 
 function onStepHit()
-    if curStep == 554 then
+    if curStep == 544 then
         doTweenX("intro-tween", "intro-notifbg", screenWidth - 360, 0.5, "circOut")
         if playDiscordSound == true then
             playSound("intro-discord", discordSoundVolume)

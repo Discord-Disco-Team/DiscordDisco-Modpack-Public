@@ -1,6 +1,6 @@
 {
 	"song": {
-		"player1": "bf",
+		"player1": "bf-discord",
 		"gfVersion": "gf",
 		"notes": [
 			{
@@ -11308,11 +11308,11 @@
 			}
 		],
 		"events": [],
+		"player2": "Nina",
 		"gameOverChar": "dd-death",
-		"player2": "pico",
 		"song": "Goated",
 		"needsVoices": true,
-		"stage": "DDbg",
+		"stage": "rooftop",
 		"speed": 3.3,
 		"bpm": 197
 	}

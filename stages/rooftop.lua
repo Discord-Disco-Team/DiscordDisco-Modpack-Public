@@ -63,15 +63,15 @@ function onCreatePost()
 end
 
 function onStepHit()
-    if curStep == 784 then
+    if curStep == 2848 then
         triggerEvent("Camera Follow Pos", 550, 600)
         setProperty("defaultCamZoom", 0.65)
-    elseif curStep == 816 then
+    elseif curStep == 2864 then
         fadeAway()
-    elseif curStep == 1296 then
+    elseif curStep == 3632 then
         triggerEvent("Camera Follow Pos", 550, 600)
         setProperty("defaultCamZoom", 0.65)
-    elseif curStep == 1328 then
+    elseif curStep == 3664 then
         fadeBackIn()
     end
 end
