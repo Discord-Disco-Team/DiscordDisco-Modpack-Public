@@ -39,8 +39,7 @@ end
 
 function onUpdatePost(elapsed)
     if mouseClicked() and runHaxeFunction('jackieHitboxOverlap', {}) and startedCountdown and not getProperty('inCutscene') then
-        -- as per lazis request (please dont kill me)
-
+        unlockAchievement("sorry")
         setProperty('canPause', false);
         setProperty('paused', true);
         callMethodFromClass('flixel.FlxG', 'sound.music.pause', {});
